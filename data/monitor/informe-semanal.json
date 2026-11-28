@@ -1,118 +1,37 @@
 {
- "gerado_em": "2026-11-27 16:01",
+ "gerado_em": "2026-11-28 14:35",
  "periodo": {
-  "inicio": "2026-11-20",
-  "fim": "2026-11-26"
+  "inicio": "2026-11-21",
+  "fim": "2026-11-27"
  },
- "total": 11,
+ "total": 7,
  "por_casa": {
-  "Câmara": 9,
-  "Senado": 2
+  "Câmara": 6,
+  "Senado": 1
  },
  "por_tipo": {
-  "PL": 10,
-  "PEC": 1
+  "PL": 7
  },
  "apresentadas_na_semana": 7,
  "natureza": {
-  "Processo penal": 3,
-  "Aumenta pena": 5,
-  "Cria ou altera tipo penal": 3,
-  "Hediondez": 1,
-  "Execução penal": 1,
+  "Processo penal": 1,
+  "Aumenta pena": 4,
+  "Cria ou altera tipo penal": 2,
   "Reduz ou descriminaliza": 1
  },
  "diplomas": {
-  "Código de Processo Penal": 2,
-  "Código Penal": 1,
-  "Lei de Drogas": 1,
-  "Crimes hediondos": 1,
+  "Código de Processo Penal": 1,
   "ECA (crimes)": 1
  },
  "partidos": {
-  "MISSÃO": 2,
-  "PT": 1,
-  "UNIÃO": 1,
   "REPUBLIC": 1,
+  "MISSÃO": 1,
   "PCdoB": 1,
   "PSD": 1,
   "PSOL": 1,
-  "PL": 2
+  "PL": 1
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 5907,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para conferir celeridade à expedição de mandados de busca domiciliar e pessoal, e legitimidade para seu requerimento por órgãos de segurança pública e guardas municipais.",
-   "apresentacao": "2026-11-19",
-   "aut": [
-    [
-     "Kim Kataguiri",
-     "MISSÃO",
-     "SP"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655533",
-   "natureza": [
-    "Processo penal"
-   ],
-   "diplomas": [
-    "Código de Processo Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 5910,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 11.350, de 5 de outubro de 2006, para agravar a pena dos crimes praticados contra agentes comunitários de saúde e agentes de combate às endemias em razão do exercício da função e para dispor sobre a proteção desses profissionais.",
-   "apresentacao": "2026-11-19",
-   "aut": [
-    [
-     "Rubens Pereira Júnior",
-     "PT",
-     "MA"
-    ]
-   ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655542",
-   "natureza": [
-    "Aumenta pena",
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 5916,
-   "ano": 2026,
-   "ementa": "Altera o parágrafo único do art. 1º da Lei nº 8.072, de 25 de julho de 1990, para considerar hediondo o homicídio praticado na direção de veículo automotor, quando praticado em concurso com a condução de veículo com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência (art. 306 do CTB) ou com a participação em corrida, disputa ou competição automobilística não autorizada (art. 308 do CTB), vedando fiança, anistia, graça e indulto e impondo cumprimento inicial da pena em regime fechado.",
-   "apresentacao": "2026-11-19",
-   "aut": [
-    [
-     "Silvye Alves",
-     "UNIÃO",
-     "GO"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655664",
-   "natureza": [
-    "Hediondez",
-    "Processo penal",
-    "Execução penal"
-   ],
-   "diplomas": [
-    "Lei de Drogas",
-    "Crimes hediondos"
-   ]
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -127,7 +46,7 @@
      "TO"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2656745",
    "natureza": [],
    "diplomas": []
@@ -190,7 +109,7 @@
      "RS"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658842",
    "natureza": [
     "Aumenta pena",
@@ -242,160 +161,6 @@
    "natureza": [
     "Aumenta pena"
    ],
-   "diplomas": []
-  },
-  {
-   "casa": "Senado",
-   "sigla": "PEC",
-   "numero": 24,
-   "ano": 2026,
-   "ementa": "Altera o inciso I, alínea b, do art. 102 e insere a alínea j no inciso I do art. 105 da Constituição Federal de 1988.",
-   "apresentacao": "2026-11-18",
-   "aut": [
-    [
-     "Astronauta Marcos Pontes",
-     "PL",
-     "SP"
-    ],
-    [
-     "Lucas Barreto",
-     "PSD",
-     "AP"
-    ],
-    [
-     "Hamilton Mourão",
-     "REPUBLICANOS",
-     "RS"
-    ],
-    [
-     "Damares Alves",
-     "REPUBLICANOS",
-     "DF"
-    ],
-    [
-     "Izalci Lucas",
-     "PL",
-     "DF"
-    ],
-    [
-     "Plínio Valério",
-     "PSDB",
-     "AM"
-    ],
-    [
-     "Marcos Rogério",
-     "PL",
-     "RO"
-    ],
-    [
-     "Cleitinho",
-     "REPUBLICANOS",
-     "MG"
-    ],
-    [
-     "Jaime Bagattoli",
-     "PL",
-     "RO"
-    ],
-    [
-     "Confúcio Moura",
-     "MDB",
-     "RO"
-    ],
-    [
-     "Wilder Morais",
-     "PL",
-     "GO"
-    ],
-    [
-     "Chico Rodrigues",
-     "PSB",
-     "RR"
-    ],
-    [
-     "Oriovisto Guimarães",
-     "PODE",
-     "PR"
-    ],
-    [
-     "Jorge Seif",
-     "PL",
-     "SC"
-    ],
-    [
-     "Dr. Hiran",
-     "PP",
-     "RR"
-    ],
-    [
-     "Eduardo Gomes",
-     "PL",
-     "TO"
-    ],
-    [
-     "Eduardo Girão",
-     "NOVO",
-     "CE"
-    ],
-    [
-     "Marcio Bittar",
-     "UNIÃO",
-     "AC"
-    ],
-    [
-     "Jayme Campos",
-     "UNIÃO",
-     "MT"
-    ],
-    [
-     "Luis Carlos Heinze",
-     "PP",
-     "RS"
-    ],
-    [
-     "Carlos Portinho",
-     "PL",
-     "RJ"
-    ],
-    [
-     "Tereza Cristina",
-     "PP",
-     "MS"
-    ],
-    [
-     "Magno Malta",
-     "PL",
-     "ES"
-    ],
-    [
-     "Marcos do Val",
-     "AVANTE",
-     "ES"
-    ],
-    [
-     "Zequinha Marinho",
-     "PODE",
-     "PA"
-    ],
-    [
-     "Sargento Reginauro",
-     "PSDB",
-     "CE"
-    ],
-    [
-     "Wellington Fagundes",
-     "PL",
-     "MT"
-    ],
-    [
-     "Esperidião Amin",
-     "PP",
-     "SC"
-    ]
-   ],
-   "situacao": "Aguardando despacho",
-   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176489",
-   "natureza": [],
    "diplomas": []
   },
   {
