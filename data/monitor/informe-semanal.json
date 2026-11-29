@@ -1,27 +1,28 @@
 {
- "gerado_em": "2026-11-28 14:35",
+ "gerado_em": "2026-11-29 14:53",
  "periodo": {
-  "inicio": "2026-11-21",
-  "fim": "2026-11-27"
+  "inicio": "2026-11-22",
+  "fim": "2026-11-28"
  },
- "total": 7,
+ "total": 8,
  "por_casa": {
-  "Câmara": 6,
+  "Câmara": 7,
   "Senado": 1
  },
  "por_tipo": {
-  "PL": 7
+  "PL": 8
  },
- "apresentadas_na_semana": 7,
+ "apresentadas_na_semana": 8,
  "natureza": {
-  "Processo penal": 1,
+  "Processo penal": 2,
   "Aumenta pena": 4,
   "Cria ou altera tipo penal": 2,
   "Reduz ou descriminaliza": 1
  },
  "diplomas": {
-  "Código de Processo Penal": 1,
-  "ECA (crimes)": 1
+  "Código de Processo Penal": 2,
+  "ECA (crimes)": 1,
+  "Código Penal": 1
  },
  "partidos": {
   "REPUBLIC": 1,
@@ -29,7 +30,7 @@
   "PCdoB": 1,
   "PSD": 1,
   "PSOL": 1,
-  "PL": 1
+  "PL": 2
  },
  "itens": [
   {
@@ -162,6 +163,30 @@
     "Aumenta pena"
    ],
    "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 5994,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 — Código de Processo Penal, e a Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil, para disciplinar o emprego de dispositivos defensivos na proteção da propriedade privada, estabelecer presunção relativa de finalidade defensiva em caso de invasão ilícita, assegurar proteção jurídica ao proprietário, possuidor ou morador, disciplinar a utilização de registros audiovisuais como meio de prova e estabelecer regras para a reparação dos danos causados pelo invasor.",
+   "apresentacao": "2026-11-27",
+   "aut": [
+    [
+     "Capitão Alden",
+     "PL",
+     "BA"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660396",
+   "natureza": [
+    "Processo penal"
+   ],
+   "diplomas": [
+    "Código Penal",
+    "Código de Processo Penal"
+   ]
   },
   {
    "casa": "Senado",
