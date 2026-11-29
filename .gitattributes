@@ -1,0 +1,5 @@
+# Fim de linha LF em todo arquivo de texto, para o repositório não registrar como alteração
+# a conversão para CRLF feita no Windows ou pela sincronização do Drive.
+* text=auto eol=lf
+# O CSV do Mapa da OAB é gerado com CRLF (abre direto no Excel): manter como está.
+*.csv -text
