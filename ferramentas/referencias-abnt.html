@@ -114,7 +114,7 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-
 
 <div class="metodo">
   <h2 style="font-size:20px;color:var(--fg)">Nota de método</h2>
-  <p>Os modelos seguem a estrutura da ABNT NBR 6023:2018 (Informação e documentação: referências), com elementos essenciais e alguns complementares, e a chamada no texto segue o sistema autor-data da ABNT NBR 10520:2023 (citações), em que o sobrenome aparece com inicial maiúscula dentro dos parênteses. O destaque tipográfico é o negrito, aplicado ao título do livro, ao nome do periódico, à epígrafe da legislação e à identificação da decisão judicial.</p>
+  <p>Os modelos seguem a estrutura da ABNT NBR 6023:2018 (Informação e documentação: referências), com elementos essenciais e alguns complementares, e a chamada no texto segue o sistema autor-data da ABNT NBR 10520:2023 (citações), em que o sobrenome aparece com inicial maiúscula dentro dos parênteses. O destaque tipográfico é o negrito, aplicado ao título do livro e ao nome do periódico; na legislação e na jurisprudência (seção 7.11 da norma), recai sobre a epígrafe da lei ou a identificação da decisão quando o documento é consultado on-line, e sobre o título da publicação (Diário Oficial, Diário da Justiça, repertório) quando se informa a publicação impressa. Na jurisprudência, a ementa vem logo depois da identificação da decisão, antes das partes e do relator, e a data do julgamento vem precedida de "julgado em", em forma abreviada, como passou a exigir a terceira edição da norma (ABNT NBR 6023:2025, item 7.11.3), aplicada aqui a partir de material de divulgação da Biblioteca da ECA/USP, sem consulta direta ao texto da edição de 2025; nos demais pontos, os modelos seguem a edição de 2018. A Constituição tem forma própria, não coberta pelo formulário: BRASIL. [Constituição (1988)]. Constituição da República Federativa do Brasil de 1988. Brasília, DF: Presidência da República, [ano]. Disponível em: endereço. Acesso em: data.</p>
   <p>Limitações: a ferramenta não cobre todos os casos da norma (por exemplo, autoria com indicação de responsabilidade diversa, documentos em suporte físico especial, eventos e patentes) e não confere os dados informados. No modo "Só citação no texto", aplicam-se as regras da NBR 10520:2023: sobrenome com inicial maiúscula; até três autores separados por ponto e vírgula e, a partir de quatro, o primeiro seguido de et al.; entidade com as iniciais maiúsculas; vários anos do mesmo autor separados por vírgula; iniciais do prenome quando houver autores com o mesmo sobrenome; e "[s. d.]" quando não houver data. A extração a partir de referência pronta pressupõe referência no padrão ABNT e deve ser conferida. Nomes com partículas e sufixos (Júnior, Filho, Neto, Sobrinho) são tratados automaticamente; para formas não usuais, digite o nome já invertido ("SOBRENOME, Prenome"). Confira sempre o resultado com a norma e com as regras da instituição ou da revista, que podem adotar variações.</p>
   <p>Os dados digitados não saem do navegador; a lista fica guardada só neste dispositivo.</p>
 </div>
@@ -134,8 +134,8 @@ const T={
  capitulo:{nome:'Capítulo de livro',campos:[['autores','Autores do capítulo (um por linha)','','','area'],['titulo','Título do capítulo',''],['subtitulo','Subtítulo do capítulo','m'],['org','Organizadores do livro (um por linha)','','Deixe vazio se for o mesmo autor do capítulo','area'],['papel','Responsabilidade','p','','sel'],['tlivro','Título do livro','m'],['sublivro','Subtítulo do livro','m'],['edicao','Edição','p'],['local','Local','p'],['editora','Editora','p'],['ano','Ano','p'],['vol','Volume','p','Opcional'],['pags','Páginas do capítulo','p','Ex.: 117-138'],['url','Endereço eletrônico','','Opcional'],['acesso','Data de acesso','m','','date']]},
  artigo:{nome:'Artigo de periódico',campos:[['autores','Autores (um por linha)','','','area'],['titulo','Título do artigo',''],['subtitulo','Subtítulo','m'],['periodico','Nome do periódico','m'],['local','Local de publicação','p'],['vol','Volume','p'],['num','Número','p'],['pags','Páginas','p','Ex.: 45-78'],['mes','Mês ou período','p','Ex.: jan./jun.'],['ano','Ano','p'],['doi','DOI','m','Ex.: 10.1234/abcd'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]},
  tese:{nome:'Tese, dissertação ou TCC',campos:[['autores','Autor','','','area'],['titulo','Título',''],['subtitulo','Subtítulo','m'],['orientador','Orientador','m','Nome completo'],['ano','Ano de depósito','p'],['folhas','Número de folhas','p'],['grau','Tipo de trabalho','p','','sel'],['area','Área','p','Ex.: Direito'],['inst','Instituição (e unidade)','','Ex.: Centro de Ciências Jurídicas, Universidade Federal de Santa Catarina'],['local','Local','m'],['ano2','Ano da defesa','p'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]},
- lei:{nome:'Legislação',campos:[['jur','Jurisdição','m','Ex.: BRASIL; SANTA CATARINA'],['especie','Espécie e número','m','Ex.: Lei nº 9.099'],['data','Data do ato','m','','date'],['ementa','Ementa','','Texto da ementa, como no Diário Oficial','area'],['publicacao','Publicação','','Opcional. Ex.: Diário Oficial da União: seção 1, Brasília, DF, p. 1, 27 set. 1995'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]},
- juris:{nome:'Jurisprudência',campos:[['jur','Jurisdição','p','Ex.: BRASIL'],['tribunal','Tribunal','m','Ex.: Superior Tribunal de Justiça'],['orgao','Órgão julgador','m','Opcional. Ex.: Sexta Turma'],['decisao','Tipo e número da decisão','m','Ex.: Habeas Corpus 123.456/SC; Súmula 542'],['partes','Partes','','Opcional. Ex.: Impetrante: X. Paciente: Y'],['relator','Relator','m','Ex.: Min. Rogerio Schietti Cruz'],['data','Data do julgamento','m','','date'],['ementa','Ementa','','Opcional; pode ser abreviada','area'],['publicacao','Publicação','','Opcional. Ex.: Diário da Justiça Eletrônico, Brasília, DF, 1 fev. 2016'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]},
+ lei:{nome:'Legislação',campos:[['jur','Jurisdição','m','Ex.: BRASIL; SANTA CATARINA'],['especie','Espécie e número','m','Ex.: Lei nº 9.099'],['data','Data do ato','m','','date'],['ementa','Ementa','','Texto da ementa, como no Diário Oficial','area'],['localorg','Local, órgão e ano (documento on-line)','','Ex.: Brasília, DF: Presidência da República, [1995]'],['publicacao','Publicação impressa','','Opcional. Ex.: Diário Oficial da União: seção 1, Brasília, DF, p. 1, 27 set. 1995'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]},
+ juris:{nome:'Jurisprudência',campos:[['jur','Jurisdição','p','Ex.: BRASIL'],['tribunal','Tribunal','m','Ex.: Superior Tribunal de Justiça'],['orgao','Órgão julgador','m','Opcional. Ex.: 6. Turma'],['decisao','Tipo e número da decisão','m','Ex.: Habeas Corpus 123.456/SC; Súmula 542'],['partes','Partes','','Opcional. Ex.: Impetrante: X. Paciente: Y'],['relator','Relator','m','Ex.: Min. Rogerio Schietti Cruz'],['data','Data do julgamento','m','','date'],['ementa','Ementa','','Opcional; pode ser abreviada','area'],['localorg','Local, órgão e ano (documento on-line)','','Opcional. Ex.: Brasília, DF: Superior Tribunal de Justiça, [2007]'],['publicacao','Publicação impressa','','Opcional. Ex.: Diário da Justiça: seção 1, Brasília, DF, ano 82, n. 32, p. 246, 14 fev. 2007'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]},
  cit:{nome:'Só citação no texto',campos:[['colar','Referência pronta (opcional)','','Cole uma referência ABNT já montada: autores e ano são extraídos dela. Ou preencha os campos abaixo.','area'],['autores','Autores (um por linha)','','Nome e sobrenome, ou SOBRENOME, Prenome; entidade em maiúsculas (ex.: BRASIL)','area'],['anos','Ano ou anos','m','Vários anos do mesmo autor: 2010, 2015. Vazio: sem data'],['pagina','Página (citação direta)','m','Ex.: 15 ou 15-17'],['iniciais','Há outro autor citado com o mesmo sobrenome (acrescenta as iniciais do prenome)','','','chk']]},
  online:{nome:'Documento on-line',campos:[['autores','Autores (um por linha)','','Pessoa ou entidade','area'],['titulo','Título',''],['subtitulo','Subtítulo','m'],['local','Local','p','Opcional'],['data','Data de publicação','p','Ex.: 5 out. 2026 ou 2026'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]}
 };
@@ -206,6 +206,7 @@ function dataAcesso(v){if(!v)return '';const [y,m,d]=v.split('-');return (+d)+' 
 function dataExt(v){if(!v)return '';const [y,m,d]=v.split('-');return (+d===1?'1º':+d)+' de '+MESES_EXT[+m-1]+' de '+y;}
 function dataCurta(v){if(!v)return '';const [y,m,d]=v.split('-');return (+d)+' '+MESES[+m-1]+' '+y;}
 function tit(t,s){t=(t||'').trim();s=(s||'').trim();return t?(s?[t,s]:[t,'']):['',''];}
+function pubDest(p){p=fim(p.trim());const m=p.match(/^([^:,]+)([:,].*)$/);return m?'<strong>'+esc(m[1])+'</strong>'+esc(m[2]):'<strong>'+esc(p)+'</strong>';}
 function fim(s){s=s.trim();return s&&!/[.?!]$/.test(s)?s+'.':s;}
 function online(v){let o='';if(v.doi)o+=' DOI: '+esc(v.doi.trim().replace(/^https?:\/\/doi\.org\//,''))+'.';if(v.url)o+=' Disponível em: '+esc(v.url.trim())+'.';if(v.url&&v.acesso)o+=' Acesso em: '+dataAcesso(v.acesso)+'.';return o;}
 function ed(e){e=(e||'').trim();if(!e||e==='1')return '';return /ed/.test(e)?' '+esc(fim(e)):' '+esc(e.replace(/\D/g,''))+'. ed.';}
@@ -247,18 +248,21 @@ function monta(){
     c=cit(v.autores,v.ano);
   } else if(tipo==='lei'){
     if(!v.jur||!v.especie)return ['',''];
-    h=esc(up(v.jur.trim()))+'. <strong>'+esc(v.especie.trim())+(v.data?', de '+dataExt(v.data):'')+'</strong>.';
+    const ep=esc(v.especie.trim())+(v.data?', de '+dataExt(v.data):'');
+    h=esc(up(v.jur.trim()))+'. '+(v.publicacao?ep:'<strong>'+ep+'</strong>')+'.';
     if(v.ementa)h+=' '+esc(fim(v.ementa));
-    if(v.publicacao)h+=' '+esc(fim(v.publicacao));
+    if(v.publicacao)h+=' '+pubDest(v.publicacao);
+    else if(v.localorg)h+=' '+esc(fim(v.localorg));
     h+=online(v); c=v.data?'('+sobrenomeCit(v.jur)+', '+v.data.slice(0,4)+')':'';
   } else if(tipo==='juris'){
     if(!v.jur||!v.tribunal||!v.decisao)return ['',''];
-    h=esc(up(v.jur.trim()))+'. '+esc(v.tribunal.trim())+(v.orgao?' ('+esc(v.orgao.trim())+')':'')+'. <strong>'+esc(v.decisao.trim())+'</strong>.';
-    if(v.partes)h+=' '+esc(fim(v.partes));
-    const rel=v.relator?'Relator: '+esc(v.relator.trim()):'';const dj=v.data?dataExt(v.data):'';
-    if(rel||dj)h+=' '+[rel,dj].filter(Boolean).join(', ')+'.';
+    h=esc(up(v.jur.trim()))+'. '+esc(v.tribunal.trim())+(v.orgao?' ('+esc(v.orgao.trim())+')':'')+'. '+(v.publicacao?esc(v.decisao.trim()):'<strong>'+esc(v.decisao.trim())+'</strong>')+'.';
     if(v.ementa)h+=' '+esc(fim(v.ementa));
-    if(v.publicacao)h+=' '+esc(fim(v.publicacao));
+    if(v.partes)h+=' '+esc(fim(v.partes));
+    const rel=v.relator?'Relator: '+esc(v.relator.trim()):'';const dj=v.data?'julgado em '+dataCurta(v.data):'';
+    if(rel||dj)h+=' '+[rel,dj].filter(Boolean).join(', ')+'.';
+    if(v.publicacao)h+=' '+pubDest(v.publicacao);
+    else if(v.localorg)h+=' '+esc(fim(v.localorg));
     h+=online(v); c=v.data?'('+sobrenomeCit(v.jur)+', '+v.data.slice(0,4)+')':'';
   } else if(tipo==='online'){
     const [t,s]=tit(v.titulo,v.subtitulo); if(!t)return ['',''];
