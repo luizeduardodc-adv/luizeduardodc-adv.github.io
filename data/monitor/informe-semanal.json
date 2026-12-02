@@ -1,125 +1,33 @@
 {
- "gerado_em": "2026-11-30 19:35",
+ "gerado_em": "2026-12-02 03:58",
  "periodo": {
-  "inicio": "2026-11-23",
-  "fim": "2026-11-29"
+  "inicio": "2026-11-25",
+  "fim": "2026-12-01"
  },
- "total": 8,
+ "total": 4,
  "por_casa": {
-  "Câmara": 7,
+  "Câmara": 3,
   "Senado": 1
  },
  "por_tipo": {
-  "PL": 8
+  "PL": 4
  },
- "apresentadas_na_semana": 8,
+ "apresentadas_na_semana": 4,
  "natureza": {
-  "Processo penal": 2,
-  "Aumenta pena": 4,
-  "Cria ou altera tipo penal": 2,
-  "Reduz ou descriminaliza": 1
+  "Aumenta pena": 2,
+  "Cria ou altera tipo penal": 1,
+  "Reduz ou descriminaliza": 1,
+  "Processo penal": 1
  },
  "diplomas": {
-  "Código de Processo Penal": 2,
-  "ECA (crimes)": 1,
-  "Código Penal": 1
+  "Código Penal": 1,
+  "Código de Processo Penal": 1
  },
  "partidos": {
-  "REPUBLIC": 1,
-  "MISSÃO": 1,
-  "PCdoB": 1,
-  "PSD": 1,
   "PSOL": 1,
   "PL": 2
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 5921,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 9.610, de 19 de fevereiro de 1998, para vedar a obtenção de vantagem econômica por pessoa condenada definitivamente pela exploração comercial de infração penal por ela praticada e estabelecer mecanismos de destinação dos valores à reparação das vítimas e de seus sucessores.",
-   "apresentacao": "2026-11-23",
-   "aut": [
-    [
-     "Ricardo Ayres",
-     "REPUBLIC",
-     "TO"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2656745",
-   "natureza": [],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 5924,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para tornar obrigatória a conversão das medidas cautelares diversas da prisão em prisão preventiva, nos casos de descumprimento e da outras providências.",
-   "apresentacao": "2026-11-23",
-   "aut": [
-    [
-     "Kim Kataguiri",
-     "MISSÃO",
-     "SP"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2657826",
-   "natureza": [
-    "Processo penal"
-   ],
-   "diplomas": [
-    "Código de Processo Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 5925,
-   "ano": 2026,
-   "ementa": "Altera o art. 297 da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para aumentar a pena do crime de impedimento ou embaraço ao exercício do sufrágio, estabelecer causas de aumento de pena, disciplinar a responsabilização dos participantes, prever a perda de cargo, função pública ou mandato eletivo e especificar condutas que comprometam o deslocamento de eleitores e o acesso aos locais de votação.",
-   "apresentacao": "2026-11-23",
-   "aut": [
-    [
-     "Daiana Santos",
-     "PCdoB",
-     "RS"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2657827",
-   "natureza": [
-    "Aumenta pena"
-   ],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 5927,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para aumentar as penas dos crimes relacionados à pornografia infantil.",
-   "apresentacao": "2026-11-23",
-   "aut": [
-    [
-     "Lucas Redecker",
-     "PSD",
-     "RS"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2658842",
-   "natureza": [
-    "Aumenta pena",
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": [
-    "ECA (crimes)"
-   ]
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -134,7 +42,7 @@
      "MG"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659904",
    "natureza": [
     "Aumenta pena",
@@ -157,7 +65,7 @@
      "PB"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659989",
    "natureza": [
     "Aumenta pena"
@@ -178,7 +86,7 @@
      "BA"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660396",
    "natureza": [
     "Processo penal"
