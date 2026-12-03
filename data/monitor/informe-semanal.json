@@ -1,31 +1,38 @@
 {
- "gerado_em": "2026-12-02 03:58",
+ "gerado_em": "2026-12-03 08:36",
  "periodo": {
-  "inicio": "2026-11-25",
-  "fim": "2026-12-01"
+  "inicio": "2026-11-26",
+  "fim": "2026-12-02"
  },
- "total": 4,
+ "total": 9,
  "por_casa": {
-  "Câmara": 3,
-  "Senado": 1
+  "Câmara": 9
  },
  "por_tipo": {
-  "PL": 4
+  "PL": 9
  },
- "apresentadas_na_semana": 4,
+ "apresentadas_na_semana": 7,
  "natureza": {
-  "Aumenta pena": 2,
-  "Cria ou altera tipo penal": 1,
+  "Aumenta pena": 3,
+  "Cria ou altera tipo penal": 2,
   "Reduz ou descriminaliza": 1,
-  "Processo penal": 1
+  "Processo penal": 1,
+  "Execução penal": 1
  },
  "diplomas": {
-  "Código Penal": 1,
-  "Código de Processo Penal": 1
+  "Código Penal": 4,
+  "Código de Processo Penal": 1,
+  "Lei de Execução Penal": 1,
+  "Maria da Penha": 1,
+  "ECA (crimes)": 1,
+  "Organizações criminosas": 1
  },
  "partidos": {
   "PSOL": 1,
-  "PL": 2
+  "PL": 4,
+  "PT": 1,
+  "UNIÃO": 1,
+  "PP": 2
  },
  "itens": [
   {
@@ -42,7 +49,7 @@
      "MG"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659904",
    "natureza": [
     "Aumenta pena",
@@ -65,7 +72,7 @@
      "PB"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659989",
    "natureza": [
     "Aumenta pena"
@@ -86,7 +93,7 @@
      "BA"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660396",
    "natureza": [
     "Processo penal"
@@ -97,23 +104,139 @@
    ]
   },
   {
-   "casa": "Senado",
+   "casa": "Câmara",
    "sigla": "PL",
-   "numero": 5962,
+   "numero": 6016,
    "ano": 2026,
-   "ementa": "Altera as Leis nº 9.807, de 13 de julho de 1999, e nº 9.454, de 7 de abril de 1997, para aperfeiçoar os programas especiais de proteção a vítimas e testemunhas ameaçadas e permitir, em caráter excepcional e mediante decisão judicial, a substituição do número de inscrição no Cadastro de Pessoas Físicas (CPF) de pessoas protegidas.",
-   "apresentacao": "2026-11-25",
+   "ementa": "Dispõe sobre a suspensão do registro e a vedação do exercício de profissões de saúde por profissional condenado por crime contra a dignidade sexual praticado contra paciente e estabelece deveres de comunicação, de consulta e de informação.",
+   "apresentacao": "2026-11-30",
    "aut": [
     [
-     "Comissão de Segurança Pública",
-     "",
-     ""
+     "Rubens Pereira Júnior",
+     "PT",
+     "MA"
     ]
    ],
-   "situacao": "Aguardando recebimento de emendas perante a Mesa",
-   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176554",
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660542",
    "natureza": [],
    "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6027,
+   "ano": 2026,
+   "ementa": "Dispõe sobre a proteção da imagem, da dignidade e da memória de pessoas falecidas ou vítimas de acidentes, crimes, catástrofes e outras fatalidades; disciplina a remoção de conteúdo, a desmonetização, a retenção de receitas, a suspensão de contas e a responsabilização por divulgação abusiva.",
+   "apresentacao": "2026-12-01",
+   "aut": [
+    [
+     "Magda Mofatto",
+     "PL",
+     "GO"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660815",
+   "natureza": [],
+   "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6031,
+   "ano": 2026,
+   "ementa": "Altera o art. 155 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para majorar as penas aplicáveis ao crime de furto de energia elétrica.",
+   "apresentacao": "2026-12-01",
+   "aut": [
+    [
+     "Maurício Carvalho",
+     "UNIÃO",
+     "RO"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660875",
+   "natureza": [
+    "Aumenta pena"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6032,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para tipificar o crime autônomo de controle coercitivo e estabelecer medidas cautelares, protetivas e de execução específicas.",
+   "apresentacao": "2026-12-01",
+   "aut": [
+    [
+     "Mauricio Neves",
+     "PP",
+     "SP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660877",
+   "natureza": [
+    "Cria ou altera tipo penal",
+    "Execução penal"
+   ],
+   "diplomas": [
+    "Código Penal",
+    "Lei de Execução Penal",
+    "Maria da Penha"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6039,
+   "ano": 2026,
+   "ementa": "Institui a Lei Rawan, dispõe sobre a prevenção e o combate ao casamento infantil, cria os tipos penais de predestinação conjugal ilícita e de aliciamento de criança ou adolescente para vínculo conjugal ou sexual, ainda que prevista a constituição da união após a maioridade civil, estabelece mecanismos de responsabilização individual e institucional, fortalece a atuação do Conselho Tutelar e o dever de comunicação de violações de direitos, altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e dá outras providências.",
+   "apresentacao": "2026-12-01",
+   "aut": [
+    [
+     "Marcelo Álvaro Antônio",
+     "PL",
+     "MG"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660945",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal",
+    "ECA (crimes)"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6042,
+   "ano": 2026,
+   "ementa": "Disciplina a investigação e a persecução penal dos crimes praticados por organizações criminosas de atuação interestadual.",
+   "apresentacao": "2026-12-01",
+   "aut": [
+    [
+     "Eduardo da Fonte",
+     "PP",
+     "PE"
+    ],
+    [
+     "Lula da Fonte",
+     "PP",
+     "PE"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660953",
+   "natureza": [],
+   "diplomas": [
+    "Organizações criminosas"
+   ]
   }
  ]
 }
