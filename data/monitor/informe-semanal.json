@@ -1,26 +1,25 @@
 {
- "gerado_em": "2026-12-03 08:36",
+ "gerado_em": "2026-12-04 14:59",
  "periodo": {
-  "inicio": "2026-11-26",
-  "fim": "2026-12-02"
+  "inicio": "2026-11-27",
+  "fim": "2026-12-03"
  },
- "total": 9,
+ "total": 8,
  "por_casa": {
-  "Câmara": 9
+  "Câmara": 8
  },
  "por_tipo": {
-  "PL": 9
+  "PL": 8
  },
- "apresentadas_na_semana": 7,
+ "apresentadas_na_semana": 8,
  "natureza": {
-  "Aumenta pena": 3,
-  "Cria ou altera tipo penal": 2,
-  "Reduz ou descriminaliza": 1,
   "Processo penal": 1,
+  "Aumenta pena": 1,
+  "Cria ou altera tipo penal": 1,
   "Execução penal": 1
  },
  "diplomas": {
-  "Código Penal": 4,
+  "Código Penal": 5,
   "Código de Processo Penal": 1,
   "Lei de Execução Penal": 1,
   "Maria da Penha": 1,
@@ -28,57 +27,13 @@
   "Organizações criminosas": 1
  },
  "partidos": {
-  "PSOL": 1,
-  "PL": 4,
+  "PL": 3,
   "PT": 1,
   "UNIÃO": 1,
-  "PP": 2
+  "PP": 2,
+  "REPUBLIC": 1
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 5966,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para aumentar as penas aplicáveis à pesquisa, lavra ou extração ilegal de recursos minerais, estabelecer causas de aumento de pena e tipificar a comercialização e o financiamento de recurso mineral extraído ilegalmente; e revoga o art. 44 da Lei nº 9.605, de 12 de fevereiro de 1998, e o art. 21 da Lei nº 7.805, de 18 de julho de 1989.",
-   "apresentacao": "2026-11-25",
-   "aut": [
-    [
-     "Duda Salabert",
-     "PSOL",
-     "MG"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659904",
-   "natureza": [
-    "Aumenta pena",
-    "Cria ou altera tipo penal",
-    "Reduz ou descriminaliza"
-   ],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 5971,
-   "ano": 2026,
-   "ementa": "Altera a Lei 9.605/1998, para aumentar a pena e criar nova causa de aumento para o crime de maus-tratos animais.",
-   "apresentacao": "2026-11-25",
-   "aut": [
-    [
-     "Cabo Gilberto Silva",
-     "PL",
-     "PB"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659989",
-   "natureza": [
-    "Aumenta pena"
-   ],
-   "diplomas": []
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -236,6 +191,27 @@
    "natureza": [],
    "diplomas": [
     "Organizações criminosas"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6058,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para instituir regime prescricional especial para os crimes de feminicídio e de vicaricídio",
+   "apresentacao": "2026-12-02",
+   "aut": [
+    [
+     "Roberto Duarte",
+     "REPUBLIC",
+     "AC"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661171",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
    ]
   }
  ]
