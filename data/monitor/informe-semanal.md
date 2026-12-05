@@ -1,15 +1,15 @@
-Proposições penais da semana | 27/11/2026 a 03/12/2026
+Proposições penais da semana | 28/11/2026 a 04/12/2026
 
-Fonte: Monitor Legislativo Penal, a partir dos dados abertos da Câmara dos Deputados e do Senado Federal, 57ª legislatura (desde 1º/02/2023). Base atualizada em 04/12/2026. Painel: https://luizeduardodc.com.br/ferramentas/monitor-legislativo.html
+Fonte: Monitor Legislativo Penal, a partir dos dados abertos da Câmara dos Deputados e do Senado Federal, 57ª legislatura (desde 1º/02/2023). Base atualizada em 05/12/2026. Painel: https://luizeduardodc.com.br/ferramentas/monitor-legislativo.html
 
 Em números
 
-1. 8 proposições novas na base (Câmara 8; Senado 0).
-2. Por tipo: PL 8.
-3. Apresentadas na própria semana: 8; apresentadas antes e incorporadas agora: 0 (as Casas atribuem o tema com alguns dias ou semanas de atraso).
-4. Natureza (classificação automática pela ementa): Processo penal 1; Aumenta pena 1; Cria ou altera tipo penal 1; Execução penal 1.
-5. Diplomas alterados (classificação automática pela ementa): Código Penal 5; Código de Processo Penal 1; Lei de Execução Penal 1; Maria da Penha 1; ECA (crimes) 1; Organizações criminosas 1.
-6. Partido do autor principal: PL 3; PP 2; PT 1; UNIÃO 1; REPUBLIC 1.
+1. 11 proposições novas na base (Câmara 11; Senado 0).
+2. Por tipo: PL 11.
+3. Apresentadas na própria semana: 10; apresentadas antes e incorporadas agora: 1 (as Casas atribuem o tema com alguns dias ou semanas de atraso).
+4. Natureza (classificação automática pela ementa): Aumenta pena 2; Cria ou altera tipo penal 2; Processo penal 1; Execução penal 1.
+5. Diplomas alterados (classificação automática pela ementa): Código Penal 7; Código de Processo Penal 1; Lei de Execução Penal 1; Maria da Penha 1; ECA (crimes) 1; Organizações criminosas 1.
+6. Partido do autor principal: PL 3; PT 3; UNIÃO 2; PP 2; REPUBLIC 1.
 
 Iniciadas na Câmara dos Deputados
 
@@ -43,3 +43,14 @@ Iniciadas na Câmara dos Deputados
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para instituir regime prescricional especial para os crimes de feminicídio e de vicaricídio
    Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661171
+9. PL 6084/2026 – Alencar Santana (PT/SP) – apresentada em 03/12/2026
+   Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a pirâmide financeira e readequar proporcionalmente as penas das fraudes praticadas contra número indeterminado de pessoas, e revoga o inciso IX do art. 2º da Lei nº 1.521, de 26 de dezembro de 1951.
+   Natureza: cria ou altera tipo penal. Altera: Código Penal.
+   Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661794
+10. PL 6088/2026 – Rubens Pereira Júnior (PT/MA) – apresentada em 03/12/2026
+   Altera a Lei nº 9.503, de 23 de setembro de 1997, para instituir o registro eletrônico obrigatório de veículos e peças usadas em estabelecimentos de desmonte e de comércio de peças, a comunicação deveículos com restrição e a certificação da destruição.
+   Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661833
+11. PL 6095/2026 – Silvye Alves (UNIÃO/GO) – apresentada em 03/12/2026
+   Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer aumento de pena na lesão corporal cometida no âmbito de violência doméstica ou por razões da condição do sexo feminino e no homicídio doloso, quando praticados na presença física ou virtual de descendente, ascendente, dependente, enteado ou pessoa sob guarda ou responsabilidade direta da vítima, ou de pessoa menor de 14 (quatorze) anos, e para uniformizar, no mesmo sentido, causa de aumento de pena aplicável ao crime de feminicídio.
+   Natureza: aumenta pena. Altera: Código Penal.
+   Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662086
