@@ -1,63 +1,39 @@
 {
- "gerado_em": "2026-12-05 15:01",
+ "gerado_em": "2026-12-06 14:55",
  "periodo": {
-  "inicio": "2026-11-28",
-  "fim": "2026-12-04"
+  "inicio": "2026-11-29",
+  "fim": "2026-12-05"
  },
- "total": 11,
+ "total": 12,
  "por_casa": {
-  "Câmara": 11
+  "Câmara": 12
  },
  "por_tipo": {
-  "PL": 11
+  "PL": 12
  },
- "apresentadas_na_semana": 10,
+ "apresentadas_na_semana": 12,
  "natureza": {
-  "Processo penal": 1,
   "Aumenta pena": 2,
   "Cria ou altera tipo penal": 2,
-  "Execução penal": 1
+  "Execução penal": 1,
+  "Processo penal": 1
  },
  "diplomas": {
-  "Código Penal": 7,
-  "Código de Processo Penal": 1,
+  "Código Penal": 6,
   "Lei de Execução Penal": 1,
   "Maria da Penha": 1,
   "ECA (crimes)": 1,
-  "Organizações criminosas": 1
+  "Organizações criminosas": 2,
+  "Código de Processo Penal": 1
  },
  "partidos": {
-  "PL": 3,
-  "PT": 3,
+  "PT": 4,
+  "PL": 2,
   "UNIÃO": 2,
   "PP": 2,
   "REPUBLIC": 1
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 5994,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, o Decreto-Lei nº 3.689, de 3 de outubro de 1941 — Código de Processo Penal, e a Lei nº 10.406, de 10 de janeiro de 2002 — Código Civil, para disciplinar o emprego de dispositivos defensivos na proteção da propriedade privada, estabelecer presunção relativa de finalidade defensiva em caso de invasão ilícita, assegurar proteção jurídica ao proprietário, possuidor ou morador, disciplinar a utilização de registros audiovisuais como meio de prova e estabelecer regras para a reparação dos danos causados pelo invasor.",
-   "apresentacao": "2026-11-27",
-   "aut": [
-    [
-     "Capitão Alden",
-     "PL",
-     "BA"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660396",
-   "natureza": [
-    "Processo penal"
-   ],
-   "diplomas": [
-    "Código Penal",
-    "Código de Processo Penal"
-   ]
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -277,6 +253,50 @@
    ],
    "diplomas": [
     "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6116,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher.",
+   "apresentacao": "2026-12-04",
+   "aut": [
+    [
+     "Rubens Pereira Júnior",
+     "PT",
+     "MA"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662228",
+   "natureza": [
+    "Processo penal"
+   ],
+   "diplomas": [
+    "Código de Processo Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6120,
+   "ano": 2026,
+   "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
+   "apresentacao": "2026-12-04",
+   "aut": [
+    [
+     "Poder Executivo",
+     "",
+     ""
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662268",
+   "natureza": [],
+   "diplomas": [
+    "Organizações criminosas"
    ]
   }
  ]
