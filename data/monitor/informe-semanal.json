@@ -1,37 +1,42 @@
 {
- "gerado_em": "2026-12-08 18:25",
+ "gerado_em": "2026-12-09 21:10",
  "periodo": {
-  "inicio": "2026-12-01",
-  "fim": "2026-12-07"
+  "inicio": "2026-12-02",
+  "fim": "2026-12-08"
  },
- "total": 12,
+ "total": 19,
  "por_casa": {
-  "Câmara": 12
+  "Câmara": 18,
+  "Senado": 1
  },
  "por_tipo": {
-  "PL": 12
+  "PL": 19
  },
- "apresentadas_na_semana": 11,
+ "apresentadas_na_semana": 13,
  "natureza": {
-  "Aumenta pena": 2,
+  "Aumenta pena": 3,
   "Cria ou altera tipo penal": 2,
   "Execução penal": 1,
-  "Processo penal": 1
+  "Processo penal": 1,
+  "Hediondez": 1
  },
  "diplomas": {
-  "Código Penal": 6,
+  "Código Penal": 11,
   "Lei de Execução Penal": 1,
   "Maria da Penha": 1,
   "ECA (crimes)": 1,
-  "Organizações criminosas": 2,
-  "Código de Processo Penal": 1
+  "Organizações criminosas": 4,
+  "Código de Processo Penal": 1,
+  "Crimes hediondos": 1
  },
  "partidos": {
   "PT": 4,
-  "PL": 2,
-  "UNIÃO": 2,
+  "PL": 3,
+  "UNIÃO": 3,
   "PP": 2,
-  "REPUBLIC": 1
+  "REPUBLIC": 2,
+  "PDT": 1,
+  "MISSÃO": 3
  },
  "itens": [
   {
@@ -48,7 +53,7 @@
      "MA"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660542",
    "natureza": [],
    "diplomas": []
@@ -67,7 +72,7 @@
      "GO"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660815",
    "natureza": [],
    "diplomas": []
@@ -86,7 +91,7 @@
      "RO"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660875",
    "natureza": [
     "Aumenta pena"
@@ -109,7 +114,7 @@
      "SP"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660877",
    "natureza": [
     "Cria ou altera tipo penal",
@@ -135,7 +140,7 @@
      "MG"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660945",
    "natureza": [],
    "diplomas": [
@@ -183,7 +188,7 @@
      "AC"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661171",
    "natureza": [],
    "diplomas": [
@@ -298,6 +303,157 @@
    "diplomas": [
     "Organizações criminosas"
    ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6136,
+   "ano": 2026,
+   "ementa": "Altera o art. 147-B do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar a pena do crime de violência psicológica contra a mulher",
+   "apresentacao": "2026-12-07",
+   "aut": [
+    [
+     "Josenildo",
+     "PDT",
+     "AP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662518",
+   "natureza": [
+    "Aumenta pena"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6140,
+   "ano": 2026,
+   "ementa": "Altera o art. 331 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, para estabelecer aumento de pena quando o desacato for praticado contra agentes de segurança pública, e dá outras providências.",
+   "apresentacao": "2026-12-07",
+   "aut": [
+    [
+     "Alberto Fraga",
+     "PL",
+     "DF"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662541",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6147,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei n.º 2.848, de 7 de dezembro de 1940 (Código Penal), para incluir o uso de capacete de motociclista que dificulte a identificação do agente como causa especial de aumento de pena no crime de roubo.",
+   "apresentacao": "2026-12-07",
+   "aut": [
+    [
+     "Marcos Pereira",
+     "REPUBLIC",
+     "SP"
+    ]
+   ],
+   "situacao": "Aguardando Autorização do Despacho",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662557",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6151,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar o prazo prescricional de crimes graves, como os hediondos, relacionados à atuação de associações e organizações criminosas, os contra a administração pública e os contra a dignidade sexual.",
+   "apresentacao": "2026-12-07",
+   "aut": [
+    [
+     "Kim Kataguiri",
+     "MISSÃO",
+     "SP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662617",
+   "natureza": [
+    "Hediondez"
+   ],
+   "diplomas": [
+    "Código Penal",
+    "Crimes hediondos",
+    "Organizações criminosas"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6152,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre o enquadramento de crime único como associação criminosa.",
+   "apresentacao": "2026-12-07",
+   "aut": [
+    [
+     "Kim Kataguiri",
+     "MISSÃO",
+     "SP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662618",
+   "natureza": [],
+   "diplomas": [
+    "Organizações criminosas"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6153,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para excluir do texto legal a causa de isenção de pena para furtos contra ascendentes, descendentes e irmãos.",
+   "apresentacao": "2026-12-07",
+   "aut": [
+    [
+     "Kim Kataguiri",
+     "MISSÃO",
+     "SP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662619",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6190,
+   "ano": 2026,
+   "ementa": "Altera o art. 326-B da Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), e a Lei nº 14.192, de 4 de agosto de 2021, para incluir a mulher eleita, ainda que não diplomada ou empossada, entre as vítimas do crime de violência política contra a mulher, ampliar as causas de aumento de pena desse crime e assegurar à candidata, à eleita e à diplomada proteção prioritária (Lei Ana Elisa).",
+   "apresentacao": "2026-12-08",
+   "aut": [
+    [
+     "Professora Dorinha Seabra",
+     "UNIÃO",
+     "TO"
+    ]
+   ],
+   "situacao": "Aguardando despacho",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176817",
+   "natureza": [],
+   "diplomas": []
   }
  ]
 }
