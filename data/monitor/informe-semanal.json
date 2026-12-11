@@ -1,179 +1,40 @@
 {
- "gerado_em": "2026-12-09 21:10",
+ "gerado_em": "2026-12-10 23:39",
  "periodo": {
-  "inicio": "2026-12-02",
-  "fim": "2026-12-08"
+  "inicio": "2026-12-03",
+  "fim": "2026-12-09"
  },
- "total": 19,
+ "total": 15,
  "por_casa": {
-  "Câmara": 18,
+  "Câmara": 14,
   "Senado": 1
  },
  "por_tipo": {
-  "PL": 19
+  "PL": 15
  },
- "apresentadas_na_semana": 13,
+ "apresentadas_na_semana": 14,
  "natureza": {
-  "Aumenta pena": 3,
   "Cria ou altera tipo penal": 2,
-  "Execução penal": 1,
+  "Aumenta pena": 3,
   "Processo penal": 1,
   "Hediondez": 1
  },
  "diplomas": {
-  "Código Penal": 11,
-  "Lei de Execução Penal": 1,
-  "Maria da Penha": 1,
-  "ECA (crimes)": 1,
-  "Organizações criminosas": 4,
+  "Código Penal": 9,
   "Código de Processo Penal": 1,
+  "Lei de Drogas": 1,
+  "Organizações criminosas": 3,
   "Crimes hediondos": 1
  },
  "partidos": {
-  "PT": 4,
-  "PL": 3,
-  "UNIÃO": 3,
-  "PP": 2,
   "REPUBLIC": 2,
+  "PT": 5,
+  "UNIÃO": 2,
   "PDT": 1,
+  "PL": 1,
   "MISSÃO": 3
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6016,
-   "ano": 2026,
-   "ementa": "Dispõe sobre a suspensão do registro e a vedação do exercício de profissões de saúde por profissional condenado por crime contra a dignidade sexual praticado contra paciente e estabelece deveres de comunicação, de consulta e de informação.",
-   "apresentacao": "2026-11-30",
-   "aut": [
-    [
-     "Rubens Pereira Júnior",
-     "PT",
-     "MA"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660542",
-   "natureza": [],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6027,
-   "ano": 2026,
-   "ementa": "Dispõe sobre a proteção da imagem, da dignidade e da memória de pessoas falecidas ou vítimas de acidentes, crimes, catástrofes e outras fatalidades; disciplina a remoção de conteúdo, a desmonetização, a retenção de receitas, a suspensão de contas e a responsabilização por divulgação abusiva.",
-   "apresentacao": "2026-12-01",
-   "aut": [
-    [
-     "Magda Mofatto",
-     "PL",
-     "GO"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660815",
-   "natureza": [],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6031,
-   "ano": 2026,
-   "ementa": "Altera o art. 155 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para majorar as penas aplicáveis ao crime de furto de energia elétrica.",
-   "apresentacao": "2026-12-01",
-   "aut": [
-    [
-     "Maurício Carvalho",
-     "UNIÃO",
-     "RO"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660875",
-   "natureza": [
-    "Aumenta pena"
-   ],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6032,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para tipificar o crime autônomo de controle coercitivo e estabelecer medidas cautelares, protetivas e de execução específicas.",
-   "apresentacao": "2026-12-01",
-   "aut": [
-    [
-     "Mauricio Neves",
-     "PP",
-     "SP"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660877",
-   "natureza": [
-    "Cria ou altera tipo penal",
-    "Execução penal"
-   ],
-   "diplomas": [
-    "Código Penal",
-    "Lei de Execução Penal",
-    "Maria da Penha"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6039,
-   "ano": 2026,
-   "ementa": "Institui a Lei Rawan, dispõe sobre a prevenção e o combate ao casamento infantil, cria os tipos penais de predestinação conjugal ilícita e de aliciamento de criança ou adolescente para vínculo conjugal ou sexual, ainda que prevista a constituição da união após a maioridade civil, estabelece mecanismos de responsabilização individual e institucional, fortalece a atuação do Conselho Tutelar e o dever de comunicação de violações de direitos, altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), e dá outras providências.",
-   "apresentacao": "2026-12-01",
-   "aut": [
-    [
-     "Marcelo Álvaro Antônio",
-     "PL",
-     "MG"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660945",
-   "natureza": [],
-   "diplomas": [
-    "Código Penal",
-    "ECA (crimes)"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6042,
-   "ano": 2026,
-   "ementa": "Disciplina a investigação e a persecução penal dos crimes praticados por organizações criminosas de atuação interestadual.",
-   "apresentacao": "2026-12-01",
-   "aut": [
-    [
-     "Eduardo da Fonte",
-     "PP",
-     "PE"
-    ],
-    [
-     "Lula da Fonte",
-     "PP",
-     "PE"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660953",
-   "natureza": [],
-   "diplomas": [
-    "Organizações criminosas"
-   ]
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -286,6 +147,27 @@
   {
    "casa": "Câmara",
    "sigla": "PL",
+   "numero": 6119,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri.",
+   "apresentacao": "2026-12-04",
+   "aut": [
+    [
+     "Rubens Pereira Júnior",
+     "PT",
+     "MA"
+    ]
+   ],
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662232",
+   "natureza": [],
+   "diplomas": [
+    "Lei de Drogas"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
    "numero": 6120,
    "ano": 2026,
    "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
@@ -297,7 +179,7 @@
      ""
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Chancela e Publicação do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662268",
    "natureza": [],
    "diplomas": [
@@ -362,7 +244,7 @@
      "SP"
     ]
    ],
-   "situacao": "Aguardando Autorização do Despacho",
+   "situacao": "Aguardando Chancela e Publicação do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662557",
    "natureza": [],
    "diplomas": [
@@ -432,6 +314,30 @@
    "situacao": "",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662619",
    "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6169,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para qualificar o homicídio cometido em razão de conflito agrário, fundiário ou socioambiental.",
+   "apresentacao": "2026-12-08",
+   "aut": [
+    [
+     "Rubens Pereira Júnior",
+     "PT",
+     "MA"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662755",
+   "natureza": [
+    "Aumenta pena",
+    "Cria ou altera tipo penal"
+   ],
    "diplomas": [
     "Código Penal"
    ]
