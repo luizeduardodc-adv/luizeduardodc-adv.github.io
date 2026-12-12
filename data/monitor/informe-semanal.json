@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-10 23:39",
+ "gerado_em": "2026-12-11 23:31",
  "periodo": {
-  "inicio": "2026-12-03",
-  "fim": "2026-12-09"
+  "inicio": "2026-12-04",
+  "fim": "2026-12-10"
  },
  "total": 15,
  "por_casa": {
@@ -12,7 +12,7 @@
  "por_tipo": {
   "PL": 15
  },
- "apresentadas_na_semana": 14,
+ "apresentadas_na_semana": 12,
  "natureza": {
   "Cria ou altera tipo penal": 2,
   "Aumenta pena": 3,
@@ -27,35 +27,14 @@
   "Crimes hediondos": 1
  },
  "partidos": {
-  "REPUBLIC": 2,
   "PT": 5,
-  "UNIÃO": 2,
+  "UNIÃO": 3,
   "PDT": 1,
   "PL": 1,
+  "REPUBLIC": 1,
   "MISSÃO": 3
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6058,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para instituir regime prescricional especial para os crimes de feminicídio e de vicaricídio",
-   "apresentacao": "2026-12-02",
-   "aut": [
-    [
-     "Roberto Duarte",
-     "REPUBLIC",
-     "AC"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661171",
-   "natureza": [],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -70,7 +49,7 @@
      "SP"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661794",
    "natureza": [
     "Cria ou altera tipo penal"
@@ -93,7 +72,7 @@
      "MA"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661833",
    "natureza": [],
    "diplomas": []
@@ -112,7 +91,7 @@
      "GO"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662086",
    "natureza": [
     "Aumenta pena"
@@ -158,7 +137,7 @@
      "MA"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662232",
    "natureza": [],
    "diplomas": [
@@ -338,6 +317,27 @@
     "Aumenta pena",
     "Cria ou altera tipo penal"
    ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6224,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aperfeiçoar a tutela penal da liberdade, da intimidade e da dignidade sexual, inclusive nas hipóteses de prática sem contato físico ou mediante recurso tecnológico, e para reorganizar as causas de aumento de pena dos crimes contra a dignidade sexual.",
+   "apresentacao": "2026-12-09",
+   "aut": [
+    [
+     "Silvye Alves",
+     "UNIÃO",
+     "GO"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663718",
+   "natureza": [],
    "diplomas": [
     "Código Penal"
    ]
