@@ -1,64 +1,41 @@
 {
- "gerado_em": "2026-12-12 22:13",
+ "gerado_em": "2026-12-13 21:56",
  "periodo": {
-  "inicio": "2026-12-05",
-  "fim": "2026-12-11"
+  "inicio": "2026-12-06",
+  "fim": "2026-12-12"
  },
- "total": 15,
+ "total": 17,
  "por_casa": {
-  "Câmara": 14,
+  "Câmara": 16,
   "Senado": 1
  },
  "por_tipo": {
-  "PL": 15
+  "PL": 17
  },
- "apresentadas_na_semana": 12,
+ "apresentadas_na_semana": 16,
  "natureza": {
-  "Processo penal": 1,
-  "Aumenta pena": 3,
+  "Aumenta pena": 4,
   "Hediondez": 1,
-  "Cria ou altera tipo penal": 2
+  "Cria ou altera tipo penal": 3,
+  "Execução penal": 1
  },
  "diplomas": {
-  "Código de Processo Penal": 1,
   "Lei de Drogas": 1,
-  "Organizações criminosas": 3,
-  "Código Penal": 9,
+  "Código Penal": 11,
   "Crimes hediondos": 1,
-  "Maria da Penha": 1
+  "Organizações criminosas": 2,
+  "Maria da Penha": 3
  },
  "partidos": {
-  "PT": 4,
+  "PT": 3,
   "PDT": 1,
-  "PL": 2,
+  "PL": 3,
   "REPUBLIC": 1,
   "MISSÃO": 3,
-  "UNIÃO": 3
+  "UNIÃO": 3,
+  "PODE": 3
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6116,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para prever quesito específico sobre a motivação de gênero nos julgamentos pelo Tribunal do Júri de crimes dolosos contra a  vida praticados contra mulher.",
-   "apresentacao": "2026-12-04",
-   "aut": [
-    [
-     "Rubens Pereira Júnior",
-     "PT",
-     "MA"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662228",
-   "natureza": [
-    "Processo penal"
-   ],
-   "diplomas": [
-    "Código de Processo Penal"
-   ]
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -78,27 +55,6 @@
    "natureza": [],
    "diplomas": [
     "Lei de Drogas"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6120,
-   "ano": 2026,
-   "ementa": "Institui, no âmbito da administração pública, os procedimentos de classificação de pessoas naturais e jurídicas vinculadas a organização criminosa ultraviolenta, grupo paramilitar ou milícia privada e as medidas administrativas para prevenir e impedir a sua infiltração na administração pública e interromper os fluxos econômicos e patrimoniais relacionados à sua atuação, e altera a Lei nº 14.133, de 1º de abril de 2021.",
-   "apresentacao": "2026-12-04",
-   "aut": [
-    [
-     "Poder Executivo",
-     "",
-     ""
-    ]
-   ],
-   "situacao": "Aguardando Chancela e Publicação do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662268",
-   "natureza": [],
-   "diplomas": [
-    "Organizações criminosas"
    ]
   },
   {
@@ -325,6 +281,58 @@
   {
    "casa": "Câmara",
    "sigla": "PL",
+   "numero": 6239,
+   "ano": 2026,
+   "ementa": "Conceitua misoginia como conduta concreta de violência e de discriminação contra a mulher; altera a Lei nº 10.446, de 8 de maio de 2002, a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 14.541, de 3 de abril de 2023, para dispor sobre a investigação e o atendimento das vítimas de atos de misoginia; assegura as liberdades de manifestação do pensamento, de consciência, de crença e de culto; fortalece a família como núcleo de prevenção à violência doméstica e familiar; e garante o funcionamento ininterrupto das Delegacias Especializadas de Atendimento à Mulher.",
+   "apresentacao": "2026-12-10",
+   "aut": [
+    [
+     "Greyce Elias",
+     "PL",
+     "MG"
+    ],
+    [
+     "Carla Dickson",
+     "PL",
+     "RN"
+    ],
+    [
+     "Geovania de Sá",
+     "REPUBLIC",
+     "SC"
+    ],
+    [
+     "Any Ortiz",
+     "PP",
+     "RS"
+    ],
+    [
+     "Daniela Reinehr",
+     "PL",
+     "SC"
+    ],
+    [
+     "Franciane Bayer",
+     "REPUBLIC",
+     "RS"
+    ],
+    [
+     "Adriana Ventura",
+     "NOVO",
+     "SP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664209",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal",
+    "Maria da Penha"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
    "numero": 6244,
    "ano": 2026,
    "ementa": "Altera os arts. 317 e 333 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e lhe acrescenta o art. 333-A, para tipificar a troca de emendas parlamentares e de outros recursos orçamentários por voto, abstenção, obstrução ou ausência em deliberação legislativa",
@@ -344,6 +352,73 @@
    "diplomas": [
     "Código Penal"
    ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6250,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer causa de aumento de pena no crime de apologia de crime ou criminoso praticado na internet, mediante contratação de anúncio ou impulsionamento.",
+   "apresentacao": "2026-12-11",
+   "aut": [
+    [
+     "Renata Abreu",
+     "PODE",
+     "SP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664809",
+   "natureza": [
+    "Aumenta pena"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6253,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para assegurar a comunicação tempestiva e segura à ofendida acerca da saída do agressor da prisão.",
+   "apresentacao": "2026-12-11",
+   "aut": [
+    [
+     "Renata Abreu",
+     "PODE",
+     "SP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664815",
+   "natureza": [
+    "Execução penal"
+   ],
+   "diplomas": [
+    "Maria da Penha"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6254,
+   "ano": 2026,
+   "ementa": "Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores.",
+   "apresentacao": "2026-12-11",
+   "aut": [
+    [
+     "Renata Abreu",
+     "PODE",
+     "SP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664816",
+   "natureza": [
+    "Cria ou altera tipo penal"
+   ],
+   "diplomas": []
   },
   {
    "casa": "Senado",
