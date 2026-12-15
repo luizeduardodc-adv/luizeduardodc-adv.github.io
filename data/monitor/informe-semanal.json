@@ -1,8 +1,8 @@
 {
- "gerado_em": "2026-12-13 21:56",
+ "gerado_em": "2026-12-15 03:40",
  "periodo": {
-  "inicio": "2026-12-06",
-  "fim": "2026-12-12"
+  "inicio": "2026-12-08",
+  "fim": "2026-12-14"
  },
  "total": 17,
  "por_casa": {
@@ -12,11 +12,11 @@
  "por_tipo": {
   "PL": 17
  },
- "apresentadas_na_semana": 16,
+ "apresentadas_na_semana": 10,
  "natureza": {
   "Aumenta pena": 4,
   "Hediondez": 1,
-  "Cria ou altera tipo penal": 3,
+  "Cria ou altera tipo penal": 4,
   "Execução penal": 1
  },
  "diplomas": {
@@ -71,7 +71,7 @@
      "AP"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662518",
    "natureza": [
     "Aumenta pena"
@@ -94,7 +94,7 @@
      "DF"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662541",
    "natureza": [],
    "diplomas": [
@@ -115,7 +115,7 @@
      "SP"
     ]
    ],
-   "situacao": "Aguardando Encaminhamento",
+   "situacao": "Pronta para Pauta",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662557",
    "natureza": [],
    "diplomas": [
@@ -136,7 +136,7 @@
      "SP"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662617",
    "natureza": [
     "Hediondez"
@@ -161,7 +161,7 @@
      "SP"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662618",
    "natureza": [],
    "diplomas": [
@@ -182,7 +182,7 @@
      "SP"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662619",
    "natureza": [],
    "diplomas": [
@@ -203,7 +203,7 @@
      "MA"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662755",
    "natureza": [
     "Aumenta pena",
@@ -227,7 +227,7 @@
      "GO"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663685",
    "natureza": [],
    "diplomas": [
@@ -248,7 +248,7 @@
      "GO"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663718",
    "natureza": [],
    "diplomas": [
@@ -269,7 +269,7 @@
      "MA"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664205",
    "natureza": [
     "Aumenta pena"
@@ -322,9 +322,11 @@
      "SP"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664209",
-   "natureza": [],
+   "natureza": [
+    "Cria ou altera tipo penal"
+   ],
    "diplomas": [
     "Código Penal",
     "Maria da Penha"
@@ -344,7 +346,7 @@
      "SC"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664337",
    "natureza": [
     "Cria ou altera tipo penal"
@@ -367,7 +369,7 @@
      "SP"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664809",
    "natureza": [
     "Aumenta pena"
@@ -390,7 +392,7 @@
      "SP"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664815",
    "natureza": [
     "Execução penal"
@@ -413,7 +415,7 @@
      "SP"
     ]
    ],
-   "situacao": "",
+   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664816",
    "natureza": [
     "Cria ou altera tipo penal"
