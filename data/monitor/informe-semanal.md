@@ -20,7 +20,7 @@ Iniciadas na Câmara dos Deputados
 2. PL 6169/2026 – Rubens Pereira Júnior (PT/MA) – apresentada em 08/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para qualificar o homicídio cometido em razão de conflito agrário, fundiário ou socioambiental.
    Natureza: aumenta pena, cria ou altera tipo penal. Altera: Código Penal.
-   Situação: Aguardando Despacho do Presidente da Câmara dos Deputados. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662755
+   Situação: Aguardando Autorização do Despacho. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662755
 3. PL 6211/2026 – Silvye Alves (UNIÃO/GO) – apresentada em 09/12/2026
    Estabelece como prevalecente a competência dos Juizados de Violência Doméstica e Familiar contra a Mulher quando configurada violência doméstica e familiar contra a mulher, independentemente da idade da ofendida.
    Altera: Maria da Penha.
@@ -56,7 +56,7 @@ Iniciadas na Câmara dos Deputados
 11. PL 6254/2026 – Renata Abreu (PODE/SP) – apresentada em 11/12/2026
    Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores.
    Natureza: cria ou altera tipo penal.
-   Situação: Aguardando Despacho do Presidente da Câmara dos Deputados. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664816
+   Situação: Aguardando Autorização do Despacho. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664816
 12. PL 6258/2026 – Delegado Paulo Bilynskyj (PL/SP) – apresentada em 14/12/2026
    Altera o art. 59 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e o art. 42 da Lei nº 11.343, de 23 de agosto de 2006, para fixar a fração de aumento da pena-base por circunstância judicial desfavorável ao agente.
    Altera: Código Penal, Lei de Drogas.

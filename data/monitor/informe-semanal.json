@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-16 01:23",
+ "gerado_em": "2026-12-16 16:31",
  "periodo": {
   "inicio": "2026-12-09",
   "fim": "2026-12-15"
@@ -69,7 +69,7 @@
      "MA"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662755",
    "natureza": [
     "Aumenta pena",
@@ -302,7 +302,7 @@
      "SP"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664816",
    "natureza": [
     "Cria ou altera tipo penal"
