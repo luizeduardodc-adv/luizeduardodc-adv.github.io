@@ -13,7 +13,7 @@ from datetime import date, datetime, timezone
 URL = "https://api-publica.datajud.cnj.jus.br/api_publica_tjsc/_search"
 WIKI = "https://datajud-wiki.cnj.jus.br/api-publica/acesso/"
 # Chave pública divulgada pelo CNJ na página de acesso; lida da wiki a cada execução, porque pode mudar.
-CHAVE_RESERVA = "cDZHYzlZa0JadVREZDJCendQbXY6SkJlTzNjLV9TRENyQk1RdnFKZGRQdw=="
+CHAVE_RESERVA = "TXpyMllLSUJIOW84aDU4bldtY2M6ZnQxaTN0WkxRcENaanQzWU9aRGw2dw=="
 SAIDA = os.path.join(os.path.dirname(__file__), "..", "data", "datajud", "sc.json")
 ANO_INICIAL = 2020
 
@@ -38,7 +38,7 @@ CRIMINAL = re.compile(r"Penal|Criminal|Inquérito|Termo Circunstanciado|Habeas|P
 def chave():
     try:
         html = urllib.request.urlopen(urllib.request.Request(WIKI, headers={"User-Agent": "Mozilla/5.0"}), timeout=30).read().decode("utf-8", "replace")
-        m = re.search(r"APIKey\s+([A-Za-z0-9+/=]{40,})", html)
+        m = re.search(r"APIKey(?:\s|<[^>]*>)+([A-Za-z0-9+/=]{40,})", html)
         if m:
             return m.group(1)
     except Exception as e:
