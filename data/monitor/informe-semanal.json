@@ -1,84 +1,44 @@
 {
- "gerado_em": "2026-12-16 16:31",
+ "gerado_em": "2026-12-17 12:51",
  "periodo": {
-  "inicio": "2026-12-09",
-  "fim": "2026-12-15"
+  "inicio": "2026-12-10",
+  "fim": "2026-12-16"
  },
- "total": 16,
+ "total": 21,
  "por_casa": {
-  "Câmara": 16
+  "Câmara": 15,
+  "Senado": 6
  },
  "por_tipo": {
-  "PL": 16
+  "PL": 21
  },
- "apresentadas_na_semana": 14,
+ "apresentadas_na_semana": 19,
  "natureza": {
-  "Aumenta pena": 3,
+  "Aumenta pena": 5,
   "Cria ou altera tipo penal": 4,
-  "Execução penal": 2,
+  "Execução penal": 4,
   "Processo penal": 1
  },
  "diplomas": {
-  "Lei de Drogas": 2,
-  "Código Penal": 8,
-  "Maria da Penha": 4,
-  "Penal Militar": 1
+  "Maria da Penha": 5,
+  "Código Penal": 13,
+  "Lei de Drogas": 1,
+  "Penal Militar": 1,
+  "Lei de Execução Penal": 1,
+  "Estatuto do Desarmamento": 1
  },
  "partidos": {
-  "PT": 3,
   "UNIÃO": 2,
+  "PT": 1,
   "PL": 3,
   "PODE": 4,
   "MISSÃO": 2,
   "MDB": 1,
-  "AVANTE": 1
+  "AVANTE": 1,
+  "PCdoB": 1,
+  "PSB": 6
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6119,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 13.675, de 11 de junho de 2018, para instituir a apuração e a publicação anual do índice de elucidação de homicídios dolosos por unidade da Federação, com dados sobre denúncia, pronúncia e julgamento pelo Tribunal do Júri.",
-   "apresentacao": "2026-12-04",
-   "aut": [
-    [
-     "Rubens Pereira Júnior",
-     "PT",
-     "MA"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662232",
-   "natureza": [],
-   "diplomas": [
-    "Lei de Drogas"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6169,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para qualificar o homicídio cometido em razão de conflito agrário, fundiário ou socioambiental.",
-   "apresentacao": "2026-12-08",
-   "aut": [
-    [
-     "Rubens Pereira Júnior",
-     "PT",
-     "MA"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2662755",
-   "natureza": [
-    "Aumenta pena",
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -93,7 +53,7 @@
      "GO"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663685",
    "natureza": [],
    "diplomas": [
@@ -114,7 +74,7 @@
      "GO"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663718",
    "natureza": [],
    "diplomas": [
@@ -413,6 +373,166 @@
    "natureza": [],
    "diplomas": [
     "Penal Militar"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6282,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para recrudescer o tratamento legal e inserir a forma qualificada do crime de tráfico de pessoas, previsto no art. 149-A.",
+   "apresentacao": "2026-12-15",
+   "aut": [
+    [
+     "Alice Portugal",
+     "PCdoB",
+     "BA"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665438",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6279,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para instituir pensão indenizatória vitalícia em favor da mulher vítima de violência doméstica e familiar de que resulte incapacidade permanente para o trabalho ou sequela física, psicológica ou estética grave e permanente; estabelece medidas de garantia patrimonial e de execução da obrigação; e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 8.009, de 29 de março de 1990, e a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para assegurar o cumprimento da obrigação indenizatória.",
+   "apresentacao": "2026-12-15",
+   "aut": [
+    [
+     "Soraya Thronicke",
+     "PSB",
+     "MS"
+    ]
+   ],
+   "situacao": "Aguardando despacho",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176984",
+   "natureza": [
+    "Execução penal"
+   ],
+   "diplomas": [
+    "Código Penal",
+    "Lei de Execução Penal",
+    "Maria da Penha"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6290,
+   "ano": 2026,
+   "ementa": "Altera o art. 155 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para qualificar o furto cometido em área atingida por desastre, durante situação de emergência ou estado de calamidade pública.",
+   "apresentacao": "2026-12-15",
+   "aut": [
+    [
+     "Soraya Thronicke",
+     "PSB",
+     "MS"
+    ]
+   ],
+   "situacao": "Aguardando recebimento de emendas",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176999",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6291,
+   "ano": 2026,
+   "ementa": "Altera o art. 83 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para vedar o livramento condicional ao condenado por estupro de vulnerável.",
+   "apresentacao": "2026-12-15",
+   "aut": [
+    [
+     "Soraya Thronicke",
+     "PSB",
+     "MS"
+    ]
+   ],
+   "situacao": "Aguardando recebimento de emendas",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177000",
+   "natureza": [
+    "Execução penal"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6292,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 10.826, de 22 de dezembro de 2003 (Estatuto do Desarmamento), para tipificar o porte de arma de fogo com a capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa e para aumentar a pena dos crimes nela previstos quando praticados nessa condição.",
+   "apresentacao": "2026-12-15",
+   "aut": [
+    [
+     "Soraya Thronicke",
+     "PSB",
+     "MS"
+    ]
+   ],
+   "situacao": "Aguardando recebimento de emendas",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177001",
+   "natureza": [
+    "Aumenta pena",
+    "Cria ou altera tipo penal"
+   ],
+   "diplomas": [
+    "Estatuto do Desarmamento"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6331,
+   "ano": 2026,
+   "ementa": "Altera o art. 61 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar as penas dos crimes cometidos contra profissionais da educação e síndicos, no exercício da função ou em decorrência dela.",
+   "apresentacao": "2026-12-16",
+   "aut": [
+    [
+     "Soraya Thronicke",
+     "PSB",
+     "MS"
+    ]
+   ],
+   "situacao": "Aguardando despacho",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177051",
+   "natureza": [
+    "Aumenta pena"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6335,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para ampliar a proteção contra invasões de dispositivos informáticos motivadas pelo exercício de função pública e aumentar a pena da fraude eletrônica praticada por quem se faz passar por outra pessoa.",
+   "apresentacao": "2026-12-16",
+   "aut": [
+    [
+     "Soraya Thronicke",
+     "PSB",
+     "MS"
+    ]
+   ],
+   "situacao": "Aguardando despacho",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177057",
+   "natureza": [
+    "Aumenta pena"
+   ],
+   "diplomas": [
+    "Código Penal"
    ]
   }
  ]
