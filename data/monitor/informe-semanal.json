@@ -1,42 +1,49 @@
 {
- "gerado_em": "2026-12-17 12:51",
+ "gerado_em": "2026-12-18 12:50",
  "periodo": {
-  "inicio": "2026-12-10",
-  "fim": "2026-12-16"
+  "inicio": "2026-12-11",
+  "fim": "2026-12-17"
  },
- "total": 21,
+ "total": 30,
  "por_casa": {
-  "Câmara": 15,
-  "Senado": 6
+  "Câmara": 19,
+  "Senado": 11
  },
  "por_tipo": {
-  "PL": 21
+  "PL": 29,
+  "PLP": 1
  },
- "apresentadas_na_semana": 19,
+ "apresentadas_na_semana": 26,
  "natureza": {
   "Aumenta pena": 5,
-  "Cria ou altera tipo penal": 4,
+  "Cria ou altera tipo penal": 7,
   "Execução penal": 4,
-  "Processo penal": 1
+  "Processo penal": 2,
+  "Hediondez": 1
  },
  "diplomas": {
-  "Maria da Penha": 5,
-  "Código Penal": 13,
-  "Lei de Drogas": 1,
+  "Maria da Penha": 6,
+  "Código Penal": 15,
+  "Lei de Drogas": 2,
   "Penal Militar": 1,
+  "Código de Trânsito (crimes)": 1,
+  "Crimes hediondos": 1,
   "Lei de Execução Penal": 1,
-  "Estatuto do Desarmamento": 1
+  "Estatuto do Desarmamento": 1,
+  "Código de Processo Penal": 1
  },
  "partidos": {
-  "UNIÃO": 2,
-  "PT": 1,
-  "PL": 3,
+  "UNIÃO": 1,
+  "PT": 2,
+  "PL": 4,
   "PODE": 4,
   "MISSÃO": 2,
   "MDB": 1,
   "AVANTE": 1,
   "PCdoB": 1,
-  "PSB": 6
+  "PP": 3,
+  "PSB": 10,
+  "REPUBLICANOS": 1
  },
  "itens": [
   {
@@ -63,27 +70,6 @@
   {
    "casa": "Câmara",
    "sigla": "PL",
-   "numero": 6224,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aperfeiçoar a tutela penal da liberdade, da intimidade e da dignidade sexual, inclusive nas hipóteses de prática sem contato físico ou mediante recurso tecnológico, e para reorganizar as causas de aumento de pena dos crimes contra a dignidade sexual.",
-   "apresentacao": "2026-12-09",
-   "aut": [
-    [
-     "Silvye Alves",
-     "UNIÃO",
-     "GO"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2663718",
-   "natureza": [],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
    "numero": 6238,
    "ano": 2026,
    "ementa": "Dispõe sobre a verificação de anúncios patrocinados de serviços de órgãos públicos e sobre a remoção de páginas eletrônicas que imitem portais oficiais de pagamento de tributos e taxas, e altera o art. 171 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar a pena da fraude eletrônica cometida mediante imitação de portal oficial.",
@@ -95,7 +81,7 @@
      "MA"
     ]
    ],
-   "situacao": "Aguardando Despacho do Presidente da Câmara dos Deputados",
+   "situacao": "Aguardando Autorização do Despacho",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664205",
    "natureza": [
     "Aumenta pena"
@@ -397,6 +383,131 @@
    ]
   },
   {
+   "casa": "Câmara",
+   "sigla": "PLP",
+   "numero": 358,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados.",
+   "apresentacao": "2026-12-16",
+   "aut": [
+    [
+     "Julio Lopes",
+     "PP",
+     "RJ"
+    ],
+    [
+     "Vitor Lippi",
+     "PSD",
+     "SP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666902",
+   "natureza": [],
+   "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6338,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.503, de 23 de setembro de 1997 (Código de Trânsito Brasileiro), e a Lei nº 11.473, de 10 de maio de 2007, para dispor sobre crimes de trânsito, disciplinar o perdimento do veículo automotor utilizado na prática de crime, e atualizar a indenização devida a servidores vitimados em ações de segurança pública (Lei “PRF Anderson Kremer”).",
+   "apresentacao": "2026-12-16",
+   "aut": [
+    [
+     "Nicoletti",
+     "PL",
+     "RR"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666637",
+   "natureza": [],
+   "diplomas": [
+    "Código de Trânsito (crimes)"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6340,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes Ambientais), e a Lei nº 8.072, de 25 de julho de 1990 (Lei dos Crimes Hediondos), para qualificar o incêndio florestal doloso, incluí-lo no rol de crimes hediondos e dá outras providências.",
+   "apresentacao": "2026-12-16",
+   "aut": [
+    [
+     "Helder Salomão",
+     "PT",
+     "ES"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666723",
+   "natureza": [
+    "Hediondez"
+   ],
+   "diplomas": [
+    "Crimes hediondos"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6360,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 37, de 18 de novembro de 1966, e o Decreto-Lei nº 1.455, de 7 de abril de 1976, para fortalecer o combate à pirataria no comércio eletrônico e para dispor sobre a aplicação da pena de perdimento de mercadorias em violação de direitos de propriedade intelectual.",
+   "apresentacao": "2026-12-16",
+   "aut": [
+    [
+     "Julio Lopes",
+     "PP",
+     "RJ"
+    ],
+    [
+     "Lafayette de Andrada",
+     "PL",
+     "MG"
+    ],
+    [
+     "Any Ortiz",
+     "PP",
+     "RS"
+    ],
+    [
+     "Vitor Lippi",
+     "PSD",
+     "SP"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666895",
+   "natureza": [],
+   "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6372,
+   "ano": 2026,
+   "ementa": "Acrescenta o art. 171-B ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de pirâmide financeira; altera as Leis nºs 1.521, de 26 de dezembro de 1951, e 10.446, de 8 de maio de 2002; e dispõe sobre medidas de interrupção da atividade criminosa, de recuperação de ativos e de reparação das vítimas.",
+   "apresentacao": "2026-12-16",
+   "aut": [
+    [
+     "Rodrigo Rollemberg",
+     "PSB",
+     "DF"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667018",
+   "natureza": [
+    "Cria ou altera tipo penal"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
    "casa": "Senado",
    "sigla": "PL",
    "numero": 6279,
@@ -492,6 +603,27 @@
   {
    "casa": "Senado",
    "sigla": "PL",
+   "numero": 6293,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para disciplinar o bloqueio de ativos financeiros e a indisponibilidade de bens do agressor como medidas protetivas de urgência.",
+   "apresentacao": "2026-12-15",
+   "aut": [
+    [
+     "Soraya Thronicke",
+     "PSB",
+     "MS"
+    ]
+   ],
+   "situacao": "Aguardando recebimento de emendas",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177003",
+   "natureza": [],
+   "diplomas": [
+    "Maria da Penha"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
    "numero": 6331,
    "ano": 2026,
    "ementa": "Altera o art. 61 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar as penas dos crimes cometidos contra profissionais da educação e síndicos, no exercício da função ou em decorrência dela.",
@@ -533,6 +665,101 @@
    ],
    "diplomas": [
     "Código Penal"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6347,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a disseminação em massa de afirmação de fato sabidamente falsa apta a embaraçar o enfrentamento de emergência em saúde pública ou o socorro em desastre.",
+   "apresentacao": "2026-12-16",
+   "aut": [
+    [
+     "Soraya Thronicke",
+     "PSB",
+     "MS"
+    ]
+   ],
+   "situacao": "Aguardando despacho",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177091",
+   "natureza": [
+    "Cria ou altera tipo penal"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6348,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de Golpe de Estado não-violento.",
+   "apresentacao": "2026-12-16",
+   "aut": [
+    [
+     "Soraya Thronicke",
+     "PSB",
+     "MS"
+    ]
+   ],
+   "situacao": "Aguardando despacho",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177092",
+   "natureza": [
+    "Cria ou altera tipo penal"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6351,
+   "ano": 2026,
+   "ementa": "Altera o art. 33 da Lei nº 11.343, de 23 de agosto de 2006, para disciplinar os critérios de aplicação da causa de diminuição de pena prevista em seu § 4º, conhecida como tráfico privilegiado.",
+   "apresentacao": "2026-12-16",
+   "aut": [
+    [
+     "Roberta Acioly",
+     "REPUBLICANOS",
+     "RR"
+    ]
+   ],
+   "situacao": "Aguardando despacho",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177099",
+   "natureza": [],
+   "diplomas": [
+    "Lei de Drogas"
+   ]
+  },
+  {
+   "casa": "Senado",
+   "sigla": "PL",
+   "numero": 6377,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à Informação), o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), a Lei nº 8.038, de 28 de maio de 1990 (Lei de Processo nos Tribunais) e a Lei nº 13.869, de 5 de setembro de 2019 (Lei de Crimes de Abuso de Autoridade), para vedar o sigilo genérico em procedimentos e processos que envolvam agentes públicos e disciplinar o acesso parcial e a revisão periódica das restrições de publicidade.",
+   "apresentacao": "2026-12-17",
+   "aut": [
+    [
+     "Esperidião Amin",
+     "PP",
+     "SC"
+    ],
+    [
+     "Tereza Cristina",
+     "PP",
+     "MS"
+    ]
+   ],
+   "situacao": "Aguardando despacho",
+   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177152",
+   "natureza": [
+    "Processo penal"
+   ],
+   "diplomas": [
+    "Código de Processo Penal"
    ]
   }
  ]
