@@ -257,3 +257,22 @@ h1,h2,h3{font-weight:500}
 .apresentacao{display:grid;grid-template-columns:150px minmax(0,1fr);gap:24px;align-items:start;max-width:var(--textw)}
 .retrato{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:4px}
 @media (max-width:620px){.apresentacao{grid-template-columns:minmax(0,1fr);gap:16px}.retrato{width:140px}}
+/* 18/12/2026: perfil na coluna à direita da página Sobre (referência: stevesachs.com); no celular, o perfil vem logo depois da apresentação, em versão compacta */
+.com-perfil{display:grid;grid-template-columns:minmax(0,1fr) 220px;column-gap:48px;align-items:start}
+.com-perfil>.prose{grid-column:1;grid-row:1}
+.com-perfil>.resto{grid-column:1;grid-row:2;min-width:0}
+.com-perfil>.perfil{grid-column:2;grid-row:1 / span 2}
+.perfil{font-family:var(--body);font-size:14px;line-height:1.45}
+.perfil .retrato{margin:4px 0 18px}
+.perfil dl{margin:0}
+.perfil dt{font:15px var(--display);font-variant-caps:small-caps;letter-spacing:.05em;color:var(--muted);border-top:1px solid var(--rule);padding-top:8px;margin:14px 0 4px}
+.perfil dt:first-child{margin-top:0}
+.perfil dd{margin:0 0 2px;overflow-wrap:anywhere}
+@media (max-width:860px){
+.com-perfil{grid-template-columns:minmax(0,1fr)}
+.com-perfil>.prose,.com-perfil>.resto,.com-perfil>.perfil{grid-column:1;grid-row:auto}
+.perfil{display:grid;grid-template-columns:120px minmax(0,1fr);column-gap:20px;align-items:start;margin:20px 0 4px;padding:16px 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.perfil .retrato{margin:0}
+.perfil dt:first-child{border-top:0;padding-top:0}
+}
+@media (max-width:420px){.perfil{grid-template-columns:96px minmax(0,1fr);column-gap:14px}.perfil{font-size:13.5px}}
