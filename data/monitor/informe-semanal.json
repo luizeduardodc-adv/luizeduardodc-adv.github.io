@@ -1,41 +1,41 @@
 {
- "gerado_em": "2026-12-19 12:02",
+ "gerado_em": "2026-12-21 16:00",
  "periodo": {
-  "inicio": "2026-12-12",
-  "fim": "2026-12-18"
+  "inicio": "2026-12-14",
+  "fim": "2026-12-20"
  },
- "total": 32,
+ "total": 31,
  "por_casa": {
-  "Câmara": 20,
+  "Câmara": 19,
   "Senado": 12
  },
  "por_tipo": {
-  "PL": 31,
+  "PL": 30,
   "PLP": 1
  },
- "apresentadas_na_semana": 27,
+ "apresentadas_na_semana": 30,
  "natureza": {
-  "Cria ou altera tipo penal": 7,
+  "Execução penal": 4,
+  "Processo penal": 3,
+  "Hediondez": 1,
   "Aumenta pena": 4,
-  "Execução penal": 5,
-  "Processo penal": 2,
-  "Hediondez": 1
+  "Cria ou altera tipo penal": 6
  },
  "diplomas": {
-  "Código Penal": 16,
-  "Maria da Penha": 5,
+  "Maria da Penha": 3,
+  "Código Penal": 15,
   "Lei de Drogas": 2,
   "Penal Militar": 1,
   "Código de Trânsito (crimes)": 1,
   "Crimes hediondos": 2,
   "ECA (crimes)": 1,
+  "Código de Processo Penal": 3,
   "Lei de Execução Penal": 2,
-  "Estatuto do Desarmamento": 1,
-  "Código de Processo Penal": 1
+  "Estatuto do Desarmamento": 1
  },
  "partidos": {
+  "PODE": 3,
   "PL": 4,
-  "PODE": 5,
   "MISSÃO": 2,
   "MDB": 1,
   "AVANTE": 1,
@@ -43,88 +43,11 @@
   "PP": 3,
   "PT": 2,
   "PSB": 10,
-  "REPUBLIC": 1,
+  "REPUBLIC": 2,
   "REPUBLICANOS": 1,
   "NOVO": 1
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6239,
-   "ano": 2026,
-   "ementa": "Conceitua misoginia como conduta concreta de violência e de discriminação contra a mulher; altera a Lei nº 10.446, de 8 de maio de 2002, a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), e a Lei nº 14.541, de 3 de abril de 2023, para dispor sobre a investigação e o atendimento das vítimas de atos de misoginia; assegura as liberdades de manifestação do pensamento, de consciência, de crença e de culto; fortalece a família como núcleo de prevenção à violência doméstica e familiar; e garante o funcionamento ininterrupto das Delegacias Especializadas de Atendimento à Mulher.",
-   "apresentacao": "2026-12-10",
-   "aut": [
-    [
-     "Greyce Elias",
-     "PL",
-     "MG"
-    ],
-    [
-     "Carla Dickson",
-     "PL",
-     "RN"
-    ],
-    [
-     "Geovania de Sá",
-     "REPUBLIC",
-     "SC"
-    ],
-    [
-     "Any Ortiz",
-     "PP",
-     "RS"
-    ],
-    [
-     "Daniela Reinehr",
-     "PL",
-     "SC"
-    ],
-    [
-     "Franciane Bayer",
-     "REPUBLIC",
-     "RS"
-    ],
-    [
-     "Adriana Ventura",
-     "NOVO",
-     "SP"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664209",
-   "natureza": [
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": [
-    "Código Penal",
-    "Maria da Penha"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6250,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer causa de aumento de pena no crime de apologia de crime ou criminoso praticado na internet, mediante contratação de anúncio ou impulsionamento.",
-   "apresentacao": "2026-12-11",
-   "aut": [
-    [
-     "Renata Abreu",
-     "PODE",
-     "SP"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664809",
-   "natureza": [
-    "Aumenta pena"
-   ],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -145,50 +68,6 @@
    "diplomas": [
     "Maria da Penha"
    ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6253,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para assegurar a comunicação tempestiva e segura à ofendida acerca da saída do agressor da prisão.",
-   "apresentacao": "2026-12-11",
-   "aut": [
-    [
-     "Renata Abreu",
-     "PODE",
-     "SP"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664815",
-   "natureza": [
-    "Execução penal"
-   ],
-   "diplomas": [
-    "Maria da Penha"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6254,
-   "ano": 2026,
-   "ementa": "Tipifica o recebimento e o pagamento de vantagem econômica pela exploração comercial de relato sobre participação em crime praticado com violência ou grave ameaça à pessoa e dispõe sobre a destinação dos valores.",
-   "apresentacao": "2026-12-11",
-   "aut": [
-    [
-     "Renata Abreu",
-     "PODE",
-     "SP"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664816",
-   "natureza": [
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": []
   },
   {
    "casa": "Câmara",
@@ -436,6 +315,7 @@
    "situacao": "",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667018",
    "natureza": [
+    "Aumenta pena",
     "Cria ou altera tipo penal"
    ],
    "diplomas": [
@@ -509,6 +389,25 @@
   {
    "casa": "Câmara",
    "sigla": "PL",
+   "numero": 6451,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para estabelecer requisitos para o uso de inteligência artificial na fiscalização e na apuração de infrações administrativas ambientais.",
+   "apresentacao": "2026-12-17",
+   "aut": [
+    [
+     "Duda Ramos",
+     "PODE",
+     "RR"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667339",
+   "natureza": [],
+   "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
    "numero": 6464,
    "ano": 2026,
    "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a conduta de direcionar feixe de laser contra aeronave tripulada, e dispõe sobre a comercialização de apontadores laser.",
@@ -527,6 +426,53 @@
    ],
    "diplomas": [
     "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6465,
+   "ano": 2026,
+   "ementa": "Estabelece normas gerais sobre a estabilização de risco nas intervenções policiais, disciplina sua orientação por manuais operacionais institucionais, estabelece parâmetros para a fundada suspeita e para as ordens policiais de segurança, tipifica o embaraço material à intervenção policial e a desobediência a ordem policial de segurança e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, o Decreto-Lei nº 3.689, de 3 de outubro de 1941, e a Lei nº 13.675, de 11 de junho de 2018.",
+   "apresentacao": "2026-12-17",
+   "aut": [
+    [
+     "Coronel Meira",
+     "PL",
+     "PE"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667447",
+   "natureza": [
+    "Cria ou altera tipo penal"
+   ],
+   "diplomas": [
+    "Código Penal",
+    "Código de Processo Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6476,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015, Código de Processo Civil, e o Decreto-Lei nº 3.689, de 3 de outubro de 1941, Código de Processo Penal, para disciplinar o marco inicial, a suspensão e a prorrogação excepcional do prazo para prolação de sentença após o encerramento da instrução.",
+   "apresentacao": "2026-12-18",
+   "aut": [
+    [
+     "Marcelo Crivella",
+     "REPUBLIC",
+     "RJ"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667618",
+   "natureza": [
+    "Processo penal"
+   ],
+   "diplomas": [
+    "Código de Processo Penal"
    ]
   },
   {
