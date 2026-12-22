@@ -1,12 +1,12 @@
-Proposições penais da semana | 14/12/2026 a 20/12/2026
+Proposições penais da semana | 15/12/2026 a 21/12/2026
 
-Fonte: Monitor Legislativo Penal, a partir dos dados abertos da Câmara dos Deputados e do Senado Federal, 57ª legislatura (desde 1º/02/2023). Base atualizada em 21/12/2026. Painel: https://luizeduardodc.com.br/ferramentas/monitor-legislativo.html
+Fonte: Monitor Legislativo Penal, a partir dos dados abertos da Câmara dos Deputados e do Senado Federal, 57ª legislatura (desde 1º/02/2023). Base atualizada em 22/12/2026. Painel: https://luizeduardodc.com.br/ferramentas/monitor-legislativo.html
 
 Em números
 
 1. 31 proposições novas na base (Câmara 19; Senado 12).
 2. Por tipo: PL 30; PLP 1.
-3. Apresentadas na própria semana: 30; apresentadas antes e incorporadas agora: 1 (as Casas atribuem o tema com alguns dias ou semanas de atraso).
+3. Apresentadas na própria semana: 25; apresentadas antes e incorporadas agora: 6 (as Casas atribuem o tema com alguns dias ou semanas de atraso).
 4. Natureza (classificação automática pela ementa): Cria ou altera tipo penal 6; Execução penal 4; Aumenta pena 4; Processo penal 3; Hediondez 1.
 5. Diplomas alterados (classificação automática pela ementa): Código Penal 15; Maria da Penha 3; Código de Processo Penal 3; Lei de Drogas 2; Crimes hediondos 2; Lei de Execução Penal 2; Penal Militar 1; Código de Trânsito (crimes) 1; ECA (crimes) 1; Estatuto do Desarmamento 1.
 6. Partido do autor principal: PSB 10; PL 4; PODE 3; PP 3; MISSÃO 2; PT 2; REPUBLIC 2; MDB 1.
@@ -20,14 +20,14 @@ Iniciadas na Câmara dos Deputados
 2. PL 6258/2026 – Delegado Paulo Bilynskyj (PL/SP) – apresentada em 14/12/2026
    Altera o art. 59 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e o art. 42 da Lei nº 11.343, de 23 de agosto de 2006, para fixar a fração de aumento da pena-base por circunstância judicial desfavorável ao agente.
    Altera: Código Penal, Lei de Drogas.
-   Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664854
+   Situação: Aguardando Autorização do Despacho. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664854
 3. PL 6259/2026 – Kim Kataguiri (MISSÃO/SP) – apresentada em 14/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro 1940 (Código Penal), para dispor sobre a imprescritibilidade do saldo remanescente da pena do condenado que se evadir de estabelecimento prisional.
    Natureza: execução penal. Altera: Código Penal.
-   Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664906
+   Situação: Aguardando Autorização do Despacho. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664906
 4. PL 6260/2026 – Kim Kataguiri (MISSÃO/SP) – apresentada em 14/12/2026
    Altera a Lei nº 9.296, de 24 de julho de 1996, para dispor sobre a possibilidade de utilizar captação ambiental por um dos interlocutores, sem o consentimento prévio da outra parte.
-   Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664908
+   Situação: Aguardando Autorização do Despacho. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664908
 5. PL 6265/2026 – Hildo Rocha (MDB/MA) – apresentada em 14/12/2026
    Altera a Lei nº 12.830, de 20 de junho de 2013, para disciplinar o afastamento e a substituição de delegados de polícia e de outros policiais em inquérito policial em curso.
    Natureza: processo penal.
@@ -39,7 +39,7 @@ Iniciadas na Câmara dos Deputados
 7. PL 6282/2026 – Alice Portugal (PCdoB/BA) – apresentada em 15/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para recrudescer o tratamento legal e inserir a forma qualificada do crime de tráfico de pessoas, previsto no art. 149-A.
    Altera: Código Penal.
-   Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665438
+   Situação: Aguardando Autorização do Despacho. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665438
 8. PLP 358/2026 – Julio Lopes (PP/RJ) e mais 1 – apresentada em 16/12/2026
    Altera a Lei nº 5.172, de 25 de outubro de 1966 (Código Tributário Nacional), para dispor sobre a responsabilidade solidária de integrantes de grupo econômico, sobre a indisponibilidade de bens e direitos do devedor tributário, sobre o fornecimento de informações protegidas por sigilo fiscal a órgãos e entidades de fiscalização, de regulação e de defesa comercial e a órgãos de persecução penal, sobre o intercâmbio eletrônico de informações e sobre a divulgação de dados estatísticos agregados e anonimizados.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2666902
