@@ -1,180 +1,51 @@
 {
- "gerado_em": "2026-12-22 13:49",
+ "gerado_em": "2026-12-23 13:40",
  "periodo": {
-  "inicio": "2026-12-15",
-  "fim": "2026-12-21"
+  "inicio": "2026-12-16",
+  "fim": "2026-12-22"
  },
- "total": 31,
+ "total": 46,
  "por_casa": {
-  "Câmara": 19,
+  "Câmara": 34,
   "Senado": 12
  },
  "por_tipo": {
-  "PL": 30,
+  "PL": 45,
   "PLP": 1
  },
- "apresentadas_na_semana": 25,
+ "apresentadas_na_semana": 40,
  "natureza": {
-  "Execução penal": 4,
+  "Hediondez": 2,
+  "Aumenta pena": 10,
+  "Cria ou altera tipo penal": 9,
   "Processo penal": 3,
-  "Hediondez": 1,
-  "Aumenta pena": 4,
-  "Cria ou altera tipo penal": 6
+  "Execução penal": 6
  },
  "diplomas": {
-  "Maria da Penha": 3,
-  "Código Penal": 15,
-  "Lei de Drogas": 2,
-  "Penal Militar": 1,
+  "Código Penal": 23,
   "Código de Trânsito (crimes)": 1,
   "Crimes hediondos": 2,
-  "ECA (crimes)": 1,
-  "Código de Processo Penal": 3,
-  "Lei de Execução Penal": 2,
-  "Estatuto do Desarmamento": 1
+  "ECA (crimes)": 2,
+  "Código de Processo Penal": 4,
+  "Lei de Execução Penal": 6,
+  "Organizações criminosas": 1,
+  "Penal Militar": 1,
+  "Maria da Penha": 2,
+  "Estatuto do Desarmamento": 1,
+  "Lei de Drogas": 1
  },
  "partidos": {
-  "PODE": 3,
-  "PL": 4,
-  "MISSÃO": 2,
-  "MDB": 1,
-  "AVANTE": 1,
   "PCdoB": 1,
   "PP": 3,
+  "PL": 3,
   "PT": 2,
   "PSB": 10,
-  "REPUBLIC": 2,
+  "REPUBLIC": 23,
+  "PODE": 2,
   "REPUBLICANOS": 1,
   "NOVO": 1
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6252,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para disciplinar a identificação e a interrupção do rastreamento da ofendida ou de seus dependentes em situação de violência doméstica e familiar.",
-   "apresentacao": "2026-12-11",
-   "aut": [
-    [
-     "Renata Abreu",
-     "PODE",
-     "SP"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664812",
-   "natureza": [],
-   "diplomas": [
-    "Maria da Penha"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6258,
-   "ano": 2026,
-   "ementa": "Altera o art. 59 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e o art. 42 da Lei nº 11.343, de 23 de agosto de 2006, para fixar a fração de aumento da pena-base por circunstância judicial desfavorável ao agente.",
-   "apresentacao": "2026-12-14",
-   "aut": [
-    [
-     "Delegado Paulo Bilynskyj",
-     "PL",
-     "SP"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664854",
-   "natureza": [],
-   "diplomas": [
-    "Código Penal",
-    "Lei de Drogas"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6259,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro 1940 (Código Penal), para dispor sobre a imprescritibilidade do saldo remanescente da pena do condenado que se evadir de estabelecimento prisional.",
-   "apresentacao": "2026-12-14",
-   "aut": [
-    [
-     "Kim Kataguiri",
-     "MISSÃO",
-     "SP"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664906",
-   "natureza": [
-    "Execução penal"
-   ],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6260,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 9.296, de 24 de julho de 1996, para dispor sobre a possibilidade de utilizar captação ambiental por um dos interlocutores, sem o consentimento prévio da outra parte.",
-   "apresentacao": "2026-12-14",
-   "aut": [
-    [
-     "Kim Kataguiri",
-     "MISSÃO",
-     "SP"
-    ]
-   ],
-   "situacao": "Aguardando Autorização do Despacho",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664908",
-   "natureza": [],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6265,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 12.830, de 20 de junho de 2013, para disciplinar o afastamento e a substituição de delegados de polícia e de outros policiais em inquérito policial em curso.",
-   "apresentacao": "2026-12-14",
-   "aut": [
-    [
-     "Hildo Rocha",
-     "MDB",
-     "MA"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664982",
-   "natureza": [
-    "Processo penal"
-   ],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6269,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 1.001, de 21 de outubro de 1969 (Código Penal Militar), para estabelecer limites à responsabilização penal decorrente da manifestação de pensamento e opinião dos militares e assegurar o exercício da liberdade de expressão, observados os princípios constitucionais da hierarquia e da disciplina militares.",
-   "apresentacao": "2026-12-14",
-   "aut": [
-    [
-     "Pastor Sargento Isidório",
-     "AVANTE",
-     "BA"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665088",
-   "natureza": [],
-   "diplomas": [
-    "Penal Militar"
-   ]
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -380,7 +251,10 @@
    ],
    "situacao": "",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667242",
-   "natureza": [],
+   "natureza": [
+    "Aumenta pena",
+    "Hediondez"
+   ],
    "diplomas": [
     "Código Penal",
     "Crimes hediondos"
@@ -476,6 +350,460 @@
    ]
   },
   {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6507,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para reforçar a proteção da imagem e da intimidade de pessoas em situação concreta de vulnerabilidade contra a captação e a divulgação não consentidas de imagens em ambientes privados ou de cuidado.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667799",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6519,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para estabelecer parâmetros específicos para a valoração das circunstâncias judiciais na primeira fase da dosimetria da pena quando o crime for praticado contra mulher no contexto de violência doméstica e familiar.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667812",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6569,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.096, de 19 de setembro de 1995 (Lei dos Partidos Políticos), para estabelecer diretrizes de integridade e critérios mínimos de seleção de candidatos no âmbito do compliance partidário, com o objetivo de prevenir a infiltração do crime organizado nos quadros partidários e nas candidaturas eleitorais, e dá outras providências.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667865",
+   "natureza": [],
+   "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6573,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984, para estabelecer diretrizes nacionais de segurança dinâmica, inteligência penitenciária e formação periódica dos servidores que atuam nos estabelecimentos penais.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667871",
+   "natureza": [],
+   "diplomas": [
+    "Lei de Execução Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6576,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984, para instituir o Plano de Retorno Seguro à Sociedade como instrumento de preparação assistencial, protetiva e intersetorial para a progressão de regime, o livramento condicional e o término da pena privativa de liberdade.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667874",
+   "natureza": [
+    "Execução penal"
+   ],
+   "diplomas": [
+    "Lei de Execução Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6586,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, a Lei nº 8.069, de 13 de julho de 1990 — Estatuto da Criança e do Adolescente, e a Lei nº 15.211, de 17 de setembro de 2025 — Estatuto Digital da Criança e do Adolescente, para fortalecer a prevenção, a investigação, a proteção e a repressão da violência sexual praticada contra crianças e adolescentes mediante atuação organizada, utilização de ambientes digitais, divulgação de conteúdo ilícito ou intimidação de vítimas.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667885",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal",
+    "ECA (crimes)"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6591,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para estabelecer requisitos especiais para a progressão de regime, o trabalho externo e o livramento condicional na hipótese de reiteração criminosa violenta.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667890",
+   "natureza": [
+    "Execução penal"
+   ],
+   "diplomas": [
+    "Código Penal",
+    "Lei de Execução Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6594,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para elevar a fração e ampliar as hipóteses de aumento de pena do crime de violência política de gênero.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667893",
+   "natureza": [],
+   "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6597,
+   "ano": 2026,
+   "ementa": "Aperfeiçoa os mecanismos de reparação do dano material causado pelo crime durante a execução da pena e altera a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667896",
+   "natureza": [
+    "Execução penal"
+   ],
+   "diplomas": [
+    "Lei de Execução Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6606,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989, para prever causa de aumento de pena para o crime de injúria racial praticado contra mulher no ambiente digital, considerando a sobreposição de vulnerabilidades decorrentes de raça e gênero.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667907",
+   "natureza": [
+    "Aumenta pena"
+   ],
+   "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6620,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, para estabelecer causas específicas de aumento de pena para os crimes de roubo e extorsão praticados no contexto da navegação fluvial, quando presentes circunstâncias concretas de agravamento do risco às vítimas, da segurança da navegação ou da continuidade de serviços essenciais.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667921",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6627,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 7.716, de 5 de janeiro de 1989 (Lei de Racismo), para tipificar o crime de incitação pública à misoginia, instituir qualificadora para condutas praticadas no ambiente digital e regular medidas cautelares de suspensão de monetização em plataformas da internet.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667928",
+   "natureza": [
+    "Aumenta pena",
+    "Cria ou altera tipo penal"
+   ],
+   "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6642,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 10.446, de 8 de maio de 2002, para autorizar a atuação do Departamento de Polícia Federal na investigação de crimes graves praticados contra jornalistas e comunicadores sociais em razão de sua atuação profissional.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667944",
+   "natureza": [],
+   "diplomas": [
+    "Organizações criminosas"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6647,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer causa de aumento de pena para o crime de violência política praticado por funcionário público ou agente no exercício de função pública e tipificar condutas de retaliação política praticadas por agente público.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667949",
+   "natureza": [
+    "Aumenta pena",
+    "Cria ou altera tipo penal"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6650,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.537, de 11 de dezembro de 1997, para reforçar as penalidades administrativas aplicáveis à superlotação de embarcações de transporte coletivo de passageiros, e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para qualificar o crime de perigo para a vida ou saúde de outrem quando praticado mediante superlotação em transporte coletivo aquaviário.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667952",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6655,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), e o Decreto-Lei nº 1.002, de 21 de outubro de 1969 (Código de Processo Penal Militar), para instituir procedimento especial, tramitação prioritária e prazos céleres em inquéritos que apurem crimes dolosos contra a vida ou lesões corporais seguidas de morte cometidos por agentes de segurança pública no exercício de suas funções.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667958",
+   "natureza": [
+    "Processo penal"
+   ],
+   "diplomas": [
+    "Código de Processo Penal",
+    "Penal Militar"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6657,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para revogar as disposições que estabelecem imunidade penal ou condição especial de procedibilidade fundada exclusivamente em vínculo conjugal ou de parentesco nos crimes contra o patrimônio.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667960",
+   "natureza": [],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6659,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 10.446, de 8 de maio de 2002, para incluir a investigação de crimes de homicídio e atentados graves motivados por violência política e intolerância eleitoral no rol de atribuições do Departamento de Polícia Federal.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667963",
+   "natureza": [],
+   "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6672,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever causa de aumento de pena para o crime de homicídio motivado pelas convicções políticas da vítima.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667981",
+   "natureza": [
+    "Aumenta pena"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6676,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para tipificar o crime de assédio eleitoral nas relações de trabalho e punir a dispensa discriminatória ou retaliação econômica motivada por opinião política ou escolha eleitoral.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667986",
+   "natureza": [
+    "Cria ou altera tipo penal"
+   ],
+   "diplomas": []
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6677,
+   "ano": 2026,
+   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever causa de aumento de pena e qualificadoras em crimes cometidos contra comunidades indígenas em razão de sua identidade cultural, étnica ou do livre exercício de seus direitos políticos e sociais.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLIC",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667988",
+   "natureza": [
+    "Aumenta pena"
+   ],
+   "diplomas": [
+    "Código Penal"
+   ]
+  },
+  {
    "casa": "Senado",
    "sigla": "PL",
    "numero": 6279,
@@ -514,7 +842,7 @@
      "MS"
     ]
    ],
-   "situacao": "Aguardando recebimento de emendas",
+   "situacao": "Aguardando designação do relator",
    "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176999",
    "natureza": [],
    "diplomas": [
@@ -535,7 +863,7 @@
      "MS"
     ]
    ],
-   "situacao": "Aguardando recebimento de emendas",
+   "situacao": "Aguardando designação do relator",
    "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177000",
    "natureza": [
     "Execução penal"
@@ -558,7 +886,7 @@
      "MS"
     ]
    ],
-   "situacao": "Aguardando recebimento de emendas",
+   "situacao": "Aguardando designação do relator",
    "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177001",
    "natureza": [
     "Aumenta pena",
