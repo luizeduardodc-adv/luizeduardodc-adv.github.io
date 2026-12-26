@@ -1,116 +1,47 @@
 {
- "gerado_em": "2026-12-25 13:37",
+ "gerado_em": "2026-12-26 12:46",
  "periodo": {
-  "inicio": "2026-12-18",
-  "fim": "2026-12-24"
+  "inicio": "2026-12-19",
+  "fim": "2026-12-25"
  },
- "total": 55,
+ "total": 50,
  "por_casa": {
-  "Câmara": 53,
-  "Senado": 2
+  "Câmara": 49,
+  "Senado": 1
  },
  "por_tipo": {
-  "PL": 55
+  "PL": 50
  },
- "apresentadas_na_semana": 47,
+ "apresentadas_na_semana": 46,
  "natureza": {
-  "Aumenta pena": 11,
-  "Hediondez": 1,
-  "Cria ou altera tipo penal": 13,
+  "Cria ou altera tipo penal": 12,
   "Processo penal": 6,
-  "Execução penal": 5
+  "Execução penal": 4,
+  "Aumenta pena": 10
  },
  "diplomas": {
-  "ECA (crimes)": 3,
-  "Código Penal": 22,
-  "Crimes hediondos": 1,
   "Lei de Drogas": 1,
+  "Código Penal": 19,
   "Código de Processo Penal": 7,
-  "Lei de Execução Penal": 8,
+  "Lei de Execução Penal": 7,
+  "ECA (crimes)": 2,
   "Organizações criminosas": 2,
   "Penal Militar": 1,
   "Maria da Penha": 1,
   "Juizados Especiais (Lei 9.099)": 1
  },
  "partidos": {
-  "REPUBLIC": 40,
-  "PT": 2,
-  "PODE": 4,
-  "PL": 2,
+  "PODE": 3,
+  "PL": 1,
+  "REPUBLIC": 39,
   "UNIÃO": 1,
   "PSB": 1,
-  "NOVO": 2,
+  "NOVO": 1,
+  "PT": 1,
   "REDE": 2,
   "PSD": 1
  },
  "itens": [
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6381,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 15.211, de 17 de setembro de 2025 (Estatuto Digital da Criança e do Adolescente), e a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para instituir deveres de prevenção ao uso de ferramentas de geração ou manipulação digital de imagens, vídeos e áudios na produção de material de violência sexual contra criança ou adolescente e aperfeiçoar a resposta das instituições de ensino a essas ocorrências.",
-   "apresentacao": "2026-12-17",
-   "aut": [
-    [
-     "Marcelo Crivella",
-     "REPUBLIC",
-     "RJ"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667132",
-   "natureza": [],
-   "diplomas": [
-    "ECA (crimes)"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6386,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para ampliar a proteção penal de crianças e adolescentes.",
-   "apresentacao": "2026-12-17",
-   "aut": [
-    [
-     "Delegada Adriana Accorsi",
-     "PT",
-     "GO"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667185",
-   "natureza": [],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6400,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 7.716, de 5 de janeiro de 1989, e a Lei nº 8.072, de 25 de julho de 1990, para agravar a resposta penal à violência grave praticada contra pessoa, povo ou comunidade indígena por motivo étnico ou com finalidade de intimidação, expulsão, deslocamento ou impedimento do exercício de direitos.",
-   "apresentacao": "2026-12-17",
-   "aut": [
-    [
-     "Duda Ramos",
-     "PODE",
-     "RR"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667242",
-   "natureza": [
-    "Aumenta pena",
-    "Hediondez"
-   ],
-   "diplomas": [
-    "Código Penal",
-    "Crimes hediondos"
-   ]
-  },
   {
    "casa": "Câmara",
    "sigla": "PL",
@@ -150,29 +81,6 @@
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667339",
    "natureza": [],
    "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6464,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a conduta de direcionar feixe de laser contra aeronave tripulada, e dispõe sobre a comercialização de apontadores laser.",
-   "apresentacao": "2026-12-17",
-   "aut": [
-    [
-     "Cabo Gilberto Silva",
-     "PL",
-     "PB"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667441",
-   "natureza": [
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": [
-    "Código Penal"
-   ]
   },
   {
    "casa": "Câmara",
@@ -1252,29 +1160,6 @@
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668550",
    "natureza": [],
    "diplomas": []
-  },
-  {
-   "casa": "Senado",
-   "sigla": "PL",
-   "numero": 6398,
-   "ano": 2026,
-   "ementa": "Institui a Política de Prevenção ao Aliciamento Criminoso e de Proteção Social de Familiares de Pessoas Privadas de Liberdade e de Pessoas Egressas do Sistema Prisional (Família Protegida), e altera as Leis nºs 7.210, de 11 de julho de 1984 (Lei de Execução Penal), 13.675, de 11 de junho de 2018, e 13.756, de 12 de dezembro de 2018.",
-   "apresentacao": "2026-12-17",
-   "aut": [
-    [
-     "Eduardo Girão",
-     "NOVO",
-     "CE"
-    ]
-   ],
-   "situacao": "Aguardando despacho",
-   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177158",
-   "natureza": [
-    "Execução penal"
-   ],
-   "diplomas": [
-    "Lei de Execução Penal"
-   ]
   },
   {
    "casa": "Senado",
