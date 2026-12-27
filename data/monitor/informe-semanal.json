@@ -1,39 +1,38 @@
 {
- "gerado_em": "2026-12-26 12:46",
+ "gerado_em": "2026-12-27 13:13",
  "periodo": {
-  "inicio": "2026-12-19",
-  "fim": "2026-12-25"
+  "inicio": "2026-12-20",
+  "fim": "2026-12-26"
  },
- "total": 50,
+ "total": 47,
  "por_casa": {
-  "Câmara": 49,
+  "Câmara": 46,
   "Senado": 1
  },
  "por_tipo": {
-  "PL": 50
+  "PL": 47
  },
  "apresentadas_na_semana": 46,
  "natureza": {
-  "Cria ou altera tipo penal": 12,
-  "Processo penal": 6,
   "Execução penal": 4,
-  "Aumenta pena": 10
+  "Aumenta pena": 10,
+  "Cria ou altera tipo penal": 11,
+  "Processo penal": 5
  },
  "diplomas": {
   "Lei de Drogas": 1,
-  "Código Penal": 19,
-  "Código de Processo Penal": 7,
+  "Código Penal": 18,
   "Lei de Execução Penal": 7,
   "ECA (crimes)": 2,
   "Organizações criminosas": 2,
+  "Código de Processo Penal": 5,
   "Penal Militar": 1,
   "Maria da Penha": 1,
   "Juizados Especiais (Lei 9.099)": 1
  },
  "partidos": {
-  "PODE": 3,
-  "PL": 1,
-  "REPUBLIC": 39,
+  "PODE": 2,
+  "REPUBLIC": 38,
   "UNIÃO": 1,
   "PSB": 1,
   "NOVO": 1,
@@ -61,72 +60,6 @@
    "natureza": [],
    "diplomas": [
     "Lei de Drogas"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6451,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para estabelecer requisitos para o uso de inteligência artificial na fiscalização e na apuração de infrações administrativas ambientais.",
-   "apresentacao": "2026-12-17",
-   "aut": [
-    [
-     "Duda Ramos",
-     "PODE",
-     "RR"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667339",
-   "natureza": [],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6465,
-   "ano": 2026,
-   "ementa": "Estabelece normas gerais sobre a estabilização de risco nas intervenções policiais, disciplina sua orientação por manuais operacionais institucionais, estabelece parâmetros para a fundada suspeita e para as ordens policiais de segurança, tipifica o embaraço material à intervenção policial e a desobediência a ordem policial de segurança e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, o Decreto-Lei nº 3.689, de 3 de outubro de 1941, e a Lei nº 13.675, de 11 de junho de 2018.",
-   "apresentacao": "2026-12-17",
-   "aut": [
-    [
-     "Coronel Meira",
-     "PL",
-     "PE"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667447",
-   "natureza": [
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": [
-    "Código Penal",
-    "Código de Processo Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6476,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 13.105, de 16 de março de 2015, Código de Processo Civil, e o Decreto-Lei nº 3.689, de 3 de outubro de 1941, Código de Processo Penal, para disciplinar o marco inicial, a suspensão e a prorrogação excepcional do prazo para prolação de sentença após o encerramento da instrução.",
-   "apresentacao": "2026-12-18",
-   "aut": [
-    [
-     "Marcelo Crivella",
-     "REPUBLIC",
-     "RJ"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667618",
-   "natureza": [
-    "Processo penal"
-   ],
-   "diplomas": [
-    "Código de Processo Penal"
    ]
   },
   {
