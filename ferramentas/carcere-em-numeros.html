@@ -84,6 +84,14 @@ section.panel{background:var(--surface);border:1px solid var(--rule);border-radi
 .up{color:var(--crit)}
 .tblwrap{overflow-x:auto;margin-top:12px}
 details summary{cursor:pointer;color:var(--accent);font-size:13.5px;margin-top:12px}
+/* Blocos recolhíveis: abertura e fechamento suaves, só em CSS (cópia da regra de site.css). */
+@media screen and (prefers-reduced-motion:no-preference){
+@supports (interpolate-size:allow-keywords) and selector(::details-content){
+details{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size .22s ease,content-visibility .22s allow-discrete}
+details[open]::details-content{block-size:auto}
+}
+}
 .legend{display:flex;flex-wrap:wrap;gap:16px;font-size:12.5px;color:var(--muted);margin-top:10px}
 .legend span{display:inline-flex;align-items:center;gap:6px}
 .sw{display:inline-block;width:18px;height:8px;border-radius:0 4px 4px 0;background:var(--accent)}

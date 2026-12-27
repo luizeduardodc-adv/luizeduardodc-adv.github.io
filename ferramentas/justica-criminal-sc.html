@@ -94,6 +94,14 @@ svg.linha .cross{stroke:var(--fg);stroke-width:1;opacity:.35}
 .cmp th{font-weight:500;color:var(--muted);font-size:12px;letter-spacing:.04em;text-transform:uppercase}
 .tblwrap{overflow-x:auto;margin-top:10px;max-height:420px;overflow-y:auto}
 details summary{cursor:pointer;color:var(--accent);font-size:13.5px;margin-top:12px}
+/* Blocos recolhíveis: abertura e fechamento suaves, só em CSS (cópia da regra de site.css). */
+@media screen and (prefers-reduced-motion:no-preference){
+@supports (interpolate-size:allow-keywords) and selector(::details-content){
+details{interpolate-size:allow-keywords}
+details::details-content{block-size:0;overflow-y:clip;transition:block-size .22s ease,content-visibility .22s allow-discrete}
+details[open]::details-content{block-size:auto}
+}
+}
 .tip{position:fixed;pointer-events:none;background:var(--fg);color:var(--bg);font-size:12.5px;line-height:1.4;padding:8px 10px;border-radius:6px;max-width:260px;z-index:10;font-variant-numeric:tabular-nums;display:none}
 .acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .acoes a,.acoes button{font:500 13px var(--body);border:1px solid var(--rule-ctrl);background:var(--surface);color:var(--accent);border-radius:999px;padding:5px 12px;cursor:pointer;text-decoration:none}
