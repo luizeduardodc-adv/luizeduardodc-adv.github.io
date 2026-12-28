@@ -1,6 +1,6 @@
-Proposições penais da semana | 20/12/2026 a 26/12/2026
+Proposições penais da semana | 21/12/2026 a 27/12/2026
 
-Fonte: Monitor Legislativo Penal, a partir dos dados abertos da Câmara dos Deputados e do Senado Federal, 57ª legislatura (desde 1º/02/2023). Base atualizada em 27/12/2026. Painel: https://luizeduardodc.com.br/ferramentas/monitor-legislativo.html
+Fonte: Monitor Legislativo Penal, a partir dos dados abertos da Câmara dos Deputados e do Senado Federal, 57ª legislatura (desde 1º/02/2023). Base atualizada em 28/12/2026. Painel: https://luizeduardodc.com.br/ferramentas/monitor-legislativo.html
 
 Em números
 
@@ -9,116 +9,116 @@ Em números
 3. Apresentadas na própria semana: 46; apresentadas antes e incorporadas agora: 1 (as Casas atribuem o tema com alguns dias ou semanas de atraso).
 4. Natureza (classificação automática pela ementa): Cria ou altera tipo penal 11; Aumenta pena 10; Processo penal 5; Execução penal 4.
 5. Diplomas alterados (classificação automática pela ementa): Código Penal 18; Lei de Execução Penal 7; Código de Processo Penal 5; ECA (crimes) 2; Organizações criminosas 2; Lei de Drogas 1; Penal Militar 1; Maria da Penha 1; Juizados Especiais (Lei 9.099) 1.
-6. Partido do autor principal: REPUBLIC 38; PODE 2; REDE 2; UNIÃO 1; PSB 1; NOVO 1; PT 1; PSD 1.
+6. Partido do autor principal: REPUBLICANOS 38; PODEMOS 2; REDE 2; UNIÃO 1; PSB 1; NOVO 1; PT 1; PSD 1.
 
 Iniciadas na Câmara dos Deputados
 
-1. PL 6424/2026 – Duda Ramos (PODE/RR) – apresentada em 17/12/2026
+1. PL 6424/2026 – Duda Ramos (PODEMOS/RR) – apresentada em 17/12/2026
    Altera as Leis nº 6.001, de 19 de dezembro de 1973, e nº 11.343, de 23 de agosto de 2006, para reprimir o fornecimento predatório de bebidas alcoólicas e o aliciamento de integrantes de comunidades indígenas com drogas, e assegurar proteção às vítimas.
    Altera: Lei de Drogas.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667290
-2. PL 6507/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+2. PL 6507/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), e a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para reforçar a proteção da imagem e da intimidade de pessoas em situação concreta de vulnerabilidade contra a captação e a divulgação não consentidas de imagens em ambientes privados ou de cuidado.
    Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667799
-3. PL 6519/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+3. PL 6519/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para estabelecer parâmetros específicos para a valoração das circunstâncias judiciais na primeira fase da dosimetria da pena quando o crime for praticado contra mulher no contexto de violência doméstica e familiar.
    Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667812
-4. PL 6569/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+4. PL 6569/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 9.096, de 19 de setembro de 1995 (Lei dos Partidos Políticos), para estabelecer diretrizes de integridade e critérios mínimos de seleção de candidatos no âmbito do compliance partidário, com o objetivo de prevenir a infiltração do crime organizado nos quadros partidários e nas candidaturas eleitorais, e dá outras providências.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667865
-5. PL 6573/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+5. PL 6573/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 7.210, de 11 de julho de 1984, para estabelecer diretrizes nacionais de segurança dinâmica, inteligência penitenciária e formação periódica dos servidores que atuam nos estabelecimentos penais.
    Altera: Lei de Execução Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667871
-6. PL 6576/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+6. PL 6576/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 7.210, de 11 de julho de 1984, para instituir o Plano de Retorno Seguro à Sociedade como instrumento de preparação assistencial, protetiva e intersetorial para a progressão de regime, o livramento condicional e o término da pena privativa de liberdade.
    Natureza: execução penal. Altera: Lei de Execução Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667874
-7. PL 6586/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+7. PL 6586/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, a Lei nº 8.069, de 13 de julho de 1990 — Estatuto da Criança e do Adolescente, e a Lei nº 15.211, de 17 de setembro de 2025 — Estatuto Digital da Criança e do Adolescente, para fortalecer a prevenção, a investigação, a proteção e a repressão da violência sexual praticada contra crianças e adolescentes mediante atuação organizada, utilização de ambientes digitais, divulgação de conteúdo ilícito ou intimidação de vítimas.
    Altera: Código Penal, ECA (crimes).
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667885
-8. PL 6591/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+8. PL 6591/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal, e o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 – Código Penal, para estabelecer requisitos especiais para a progressão de regime, o trabalho externo e o livramento condicional na hipótese de reiteração criminosa violenta.
    Natureza: execução penal. Altera: Código Penal, Lei de Execução Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667890
-9. PL 6594/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+9. PL 6594/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para elevar a fração e ampliar as hipóteses de aumento de pena do crime de violência política de gênero.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667893
-10. PL 6597/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+10. PL 6597/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Aperfeiçoa os mecanismos de reparação do dano material causado pelo crime durante a execução da pena e altera a Lei nº 7.210, de 11 de julho de 1984 – Lei de Execução Penal.
    Natureza: execução penal. Altera: Lei de Execução Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667896
-11. PL 6606/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+11. PL 6606/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 7.716, de 5 de janeiro de 1989, para prever causa de aumento de pena para o crime de injúria racial praticado contra mulher no ambiente digital, considerando a sobreposição de vulnerabilidades decorrentes de raça e gênero.
    Natureza: aumenta pena.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667907
-12. PL 6620/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+12. PL 6620/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 — Código Penal, para estabelecer causas específicas de aumento de pena para os crimes de roubo e extorsão praticados no contexto da navegação fluvial, quando presentes circunstâncias concretas de agravamento do risco às vítimas, da segurança da navegação ou da continuidade de serviços essenciais.
    Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667921
-13. PL 6627/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+13. PL 6627/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 7.716, de 5 de janeiro de 1989 (Lei de Racismo), para tipificar o crime de incitação pública à misoginia, instituir qualificadora para condutas praticadas no ambiente digital e regular medidas cautelares de suspensão de monetização em plataformas da internet.
    Natureza: aumenta pena, cria ou altera tipo penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667928
-14. PL 6642/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+14. PL 6642/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 10.446, de 8 de maio de 2002, para autorizar a atuação do Departamento de Polícia Federal na investigação de crimes graves praticados contra jornalistas e comunicadores sociais em razão de sua atuação profissional.
    Altera: Organizações criminosas.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667944
-15. PL 6647/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+15. PL 6647/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer causa de aumento de pena para o crime de violência política praticado por funcionário público ou agente no exercício de função pública e tipificar condutas de retaliação política praticadas por agente público.
    Natureza: aumenta pena, cria ou altera tipo penal. Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667949
-16. PL 6650/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+16. PL 6650/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 9.537, de 11 de dezembro de 1997, para reforçar as penalidades administrativas aplicáveis à superlotação de embarcações de transporte coletivo de passageiros, e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para qualificar o crime de perigo para a vida ou saúde de outrem quando praticado mediante superlotação em transporte coletivo aquaviário.
    Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667952
-17. PL 6655/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+17. PL 6655/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), e o Decreto-Lei nº 1.002, de 21 de outubro de 1969 (Código de Processo Penal Militar), para instituir procedimento especial, tramitação prioritária e prazos céleres em inquéritos que apurem crimes dolosos contra a vida ou lesões corporais seguidas de morte cometidos por agentes de segurança pública no exercício de suas funções.
    Natureza: processo penal. Altera: Código de Processo Penal, Penal Militar.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667958
-18. PL 6657/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+18. PL 6657/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para revogar as disposições que estabelecem imunidade penal ou condição especial de procedibilidade fundada exclusivamente em vínculo conjugal ou de parentesco nos crimes contra o patrimônio.
    Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667960
-19. PL 6659/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+19. PL 6659/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 10.446, de 8 de maio de 2002, para incluir a investigação de crimes de homicídio e atentados graves motivados por violência política e intolerância eleitoral no rol de atribuições do Departamento de Polícia Federal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667963
-20. PL 6672/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+20. PL 6672/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever causa de aumento de pena para o crime de homicídio motivado pelas convicções políticas da vítima.
    Natureza: aumenta pena. Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667981
-21. PL 6676/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+21. PL 6676/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para tipificar o crime de assédio eleitoral nas relações de trabalho e punir a dispensa discriminatória ou retaliação econômica motivada por opinião política ou escolha eleitoral.
    Natureza: cria ou altera tipo penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667986
-22. PL 6677/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+22. PL 6677/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever causa de aumento de pena e qualificadoras em crimes cometidos contra comunidades indígenas em razão de sua identidade cultural, étnica ou do livre exercício de seus direitos políticos e sociais.
    Natureza: aumenta pena. Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667988
-23. PL 6680/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+23. PL 6680/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para instituir a Auditoria Especial obrigatória em inquéritos policiais ou investigações que apurem intervenção de agente de segurança pública com resultado morte.
    Natureza: processo penal. Altera: Código de Processo Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667993
-24. PL 6688/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+24. PL 6688/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para tipificar o crime de veiculação de propaganda fraudulenta que simule atos da Justiça Eleitoral ou induza o eleitor a erro sobre a forma e o local de votação.
    Natureza: cria ou altera tipo penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668001
-25. PL 6706/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+25. PL 6706/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer agravante nos crimes praticados mediante aproveitamento consciente de condição concreta relacionada à deficiência da vítima.
    Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668020
-26. PL 6775/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+26. PL 6775/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, e a Lei nº 13.105, de 16 de março de 2015 – Código de Processo Civil, para afastar a presunção de retaliação judicial, abuso do direito de ação ou litigância de má-fé em razão da comunicação de possível prática de denunciação caluniosa.
    Natureza: processo penal. Altera: Código de Processo Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668092
-27. PL 6778/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+27. PL 6778/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para qualificar o crime de incêndio florestal e aumentar a pena quando o incêndio intencional provocar poluição atmosférica severa.
    Natureza: aumenta pena.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668096
-28. PL 6792/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 21/12/2026
+28. PL 6792/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 21/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, a Lei nº 7.210, de 11 de julho de 1984, e a Lei nº 11.340, de 7 de agosto de 2006, para restringir a suspensão condicional da pena nos crimes dolosos praticados com violência física, sexual ou psicológica ou grave ameaça contra a mulher e estabelecer salvaguardas na hipótese excepcional de sua concessão por razões graves de saúde.
    Altera: Código Penal, Lei de Execução Penal, Maria da Penha.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668110
@@ -126,15 +126,15 @@ Iniciadas na Câmara dos Deputados
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para majorar as penas da invasão de dispositivo informático, da fraude eletrônica e da cessão de conta laranja, e estabelecer causa de aumento de pena pelo emprego fraudulento de conteúdo sintético.
    Natureza: aumenta pena. Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668182
-30. PL 6822/2026 – Marcelo Crivella (REPUBLIC/RJ) – apresentada em 22/12/2026
+30. PL 6822/2026 – Marcelo Crivella (REPUBLICANOS/RJ) – apresentada em 22/12/2026
    Altera a Lei nº 4.737, de 15 de julho de 1965 – Código Eleitoral, e a Lei nº 9.504, de 30 de setembro de 1997 – “Lei das Eleições”, para prevenir e reprimir a manipulação artificial da distribuição de conteúdo político-eleitoral em aplicações de internet, estabelecer deveres de transparência e de preservação de registros aos provedores de aplicação e tipificar o crime de manipulação artificial da distribuição de conteúdo eleitoral.
    Natureza: cria ou altera tipo penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668209
-31. PL 6823/2026 – Marcelo Crivella (REPUBLIC/RJ) – apresentada em 22/12/2026
+31. PL 6823/2026 – Marcelo Crivella (REPUBLICANOS/RJ) – apresentada em 22/12/2026
    Altera a Lei nº 9.656, de 3 de junho de 1998, para assegurar a autonomia técnica dos profissionais de saúde e vedar a interferência econômica indevida nas decisões clínicas; altera a Lei nº 9.961, de 28 de janeiro de 2000, para dispor sobre a proteção da autonomia técnica dos profissionais de saúde; e acrescenta o art. 282-A ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de interferência ilícita na autonomia técnica do profissional de saúde.
    Natureza: cria ou altera tipo penal. Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668210
-32. PL 6825/2026 – Renata Abreu (PODE/SP) – apresentada em 22/12/2026
+32. PL 6825/2026 – Renata Abreu (PODEMOS/SP) – apresentada em 22/12/2026
    Institui pensão especial ao avô ou à avó que detiver a guarda ou a tutela de neto órfão ou neta órfã em razão do crime de feminicídio e altera a Lei nº 14.717, de 31 de outubro de 2023, para atualizar a remissão ao tipo penal do feminicídio e prever o ressarcimento, pelo autor do crime, dos valores pagos a título de pensão especial.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668217
 33. PL 6832/2026 – Eriberto Medeiros (PSB/PE) – apresentada em 22/12/2026
@@ -149,38 +149,38 @@ Iniciadas na Câmara dos Deputados
    Acrescenta o art. 147-D ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de perseguição político-ideológica mediante listas discriminatórias de pessoas que exercem atividade econômica ou profissional.
    Natureza: cria ou altera tipo penal. Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668449
-36. PL 6851/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 22/12/2026
+36. PL 6851/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 22/12/2026
    Estabelece tratamento penal e processual mais rigoroso aos agentes que pratiquem, de forma habitual, reiterada ou profissional, crimes contra o patrimônio.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668456
-37. PL 6854/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 22/12/2026
+37. PL 6854/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 22/12/2026
    Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para aperfeiçoar o rito de apuração de mortes decorrentes de intervenção de agentes públicos de segurança e garantir o registro de marcadores sociais de vulnerabilidade.
    Natureza: processo penal. Altera: Código de Processo Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668459
-38. PL 6857/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 22/12/2026
+38. PL 6857/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 22/12/2026
    Altera a Lei nº 7.210, de 11 de julho de 1984 (Lei de Execução Penal), para estabelecer a destinação prioritária de parcela da remuneração do trabalho do preso ao ressarcimento das despesas de sua manutenção no estabelecimento prisional.
    Natureza: execução penal. Altera: Lei de Execução Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668462
-39. PL 6859/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 22/12/2026
+39. PL 6859/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 22/12/2026
    Altera a Lei nº 7.210, de 11 de julho de 1984, para instituir o Programa Nacional de Compensação de Custos do Sistema Prisional mediante a destinação de parcela da remuneração do trabalho do preso.
    Altera: Lei de Execução Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668464
-40. PL 6883/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 22/12/2026
+40. PL 6883/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 22/12/2026
    Altera a Lei nº 7.716, de 5 de janeiro de 1989, com as modificações da Lei nº 14.532, de 11 de janeiro de 2023, para estabelecer causa de aumento de pena nos crimes de racismo e injúria racial quando cometidos contra lideranças femininas de comunidades quilombolas e tradicionais no exercício de suas funções defensoras de direitos.
    Natureza: aumenta pena.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668491
-41. PL 6891/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 22/12/2026
+41. PL 6891/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 22/12/2026
    Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para instituir deveres de cooperação de provedores de aplicações de internet com as autoridades públicas no combate a crimes cibernéticos contra crianças e adolescentes.
    Altera: ECA (crimes).
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668499
-42. PL 6901/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 22/12/2026
+42. PL 6901/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 22/12/2026
    Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para dispor sobre as condições de presencialidade nas audiências de custódia, instituir procedimentos audiovisuais de transparência e estabelecer salvaguardas para a apuração de relatos de maus-tratos.
    Natureza: processo penal. Altera: Código de Processo Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668510
-43. PL 6902/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 22/12/2026
+43. PL 6902/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 22/12/2026
    Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar a pena do crime de violência política e tipificar causas de aumento de pena relativas à prática mediante violência sexual, ao cometimento em recintos do Poder Legislativo e à prática por agente público.
    Natureza: aumenta pena, cria ou altera tipo penal. Altera: Código Penal.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668511
-44. PL 6933/2026 – Amom Mandel (REPUBLIC/AM) – apresentada em 22/12/2026
+44. PL 6933/2026 – Amom Mandel (REPUBLICANOS/AM) – apresentada em 22/12/2026
    Altera a Lei nº 12.850, de 2 de agosto de 2013, para conferir prioridade na concessão de benefícios da colaboração premiada ao investigado ou acusado que auxiliar na localização de ativos financeiros de alto valor de organizações criminosas.
    Altera: Organizações criminosas.
    Situação: não informada. Tramitação: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668546
