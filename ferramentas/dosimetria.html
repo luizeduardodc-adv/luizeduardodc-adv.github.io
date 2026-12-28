@@ -28,7 +28,7 @@
 .dz>*{min-width:0}
 .fase{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:18px 18px 16px;margin-bottom:18px}
 .fase h2{font-size:21px;margin:0 0 2px;display:flex;align-items:baseline;gap:10px}
-.fase h2 .num{font:500 13px var(--mono);color:var(--mark)}
+.fase h2 .num{font:500 13px var(--mono);color:var(--mark-ink)}
 .fase .reg{font-size:13.5px;color:var(--muted);margin:0 0 12px}
 .selo{display:inline-block;font:500 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--mark-ink);background:var(--mark-soft);border-radius:999px;padding:3px 9px;vertical-align:middle;margin-left:8px}
 label{font-size:14px}
@@ -42,7 +42,9 @@ input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
 .lista .g{font:500 11px var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);padding:8px 12px 2px}
 .lista button{display:block;width:100%;text-align:left;border:0;background:transparent;padding:7px 12px;cursor:pointer;font:14px var(--body);color:var(--fg)}
 .lista button:hover,.lista button[aria-selected=true]{background:var(--surface)}
+.lista .nada{margin:0;padding:10px 12px;font-size:14px;color:var(--muted)}
 .lista button small{display:block;font:12px var(--mono);color:var(--muted)}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .itens{display:grid;gap:6px}
 .item{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:8px;align-items:center;padding:6px 8px;border-radius:6px}
 .item.on{background:var(--bg)}
@@ -84,10 +86,10 @@ input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
 .escala .lim{position:absolute;top:-4px;bottom:-4px;width:0;border-left:2px solid var(--fg)}
 .escala .pt{position:absolute;top:50%;width:11px;height:11px;margin:-5.5px 0 0 -5.5px;border-radius:50%;background:var(--surface);border:2px solid var(--fg);transition:left .35s ease}
 .escala .pt.atual{width:15px;height:15px;margin:-7.5px 0 0 -7.5px;background:var(--fg)}
-.escala .zl{display:flex;justify-content:space-between;font:10px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--mark);margin-top:2px}
+.escala .zl{display:flex;justify-content:space-between;font:10px var(--body);letter-spacing:.05em;text-transform:uppercase;color:var(--mark-ink);margin-top:2px}
 .escala .lbl{position:relative;height:22px;font:11px var(--mono);color:var(--muted)}
 .escala .lbl span{position:absolute;top:6px;white-space:nowrap;line-height:1.25}.escala .lbl .a{transform:translateX(-4px)}.escala .lbl .b{transform:translateX(calc(-100% + 4px))}
-.escala .lbl .z{font:10px var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--mark);opacity:.85}
+.escala .lbl .z{font:10px var(--body);letter-spacing:.04em;text-transform:uppercase;color:var(--mark-ink)}
 .escala .fases{position:relative;height:16px;font:500 10.5px var(--mono);color:var(--muted)}
 .escala .fases span{position:absolute;transform:translateX(-50%);transition:left .35s ease}
 @media (prefers-reduced-motion:reduce){.escala .fill,.escala .pt,.escala .fases span{transition:none}}
@@ -124,9 +126,10 @@ input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
     <h2 id="t0"><span class="num">0</span>Crime e pena cominada</h2>
     <p class="reg">Busca nos 374 dispositivos da Parte Especial (arts. 121 a 359-R), por artigo ou nome.</p>
     <div class="busca">
-      <input type="text" id="q" placeholder="Ex.: 155, furto, roubo, peculato" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="lista" aria-label="Buscar crime">
-      <div class="lista" id="lista" role="listbox" hidden></div>
+      <input type="text" id="q" placeholder="Ex.: 155, furto, roubo, peculato" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="lista" aria-label="Buscar crime">
+      <div class="lista" id="lista" role="listbox" aria-label="Crimes encontrados" hidden></div>
     </div>
+    <p class="sr" id="q-st" role="status"></p>
     <div class="linha3">
       <label class="campo"><span>Pena mínima (meses)</span><input type="number" id="mn" min="0" step="any" inputmode="decimal"></label>
       <label class="campo"><span>Pena máxima (meses)</span><input type="number" id="mx" min="0" step="any" inputmode="decimal"></label>
@@ -137,7 +140,8 @@ input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
   <section class="fase" aria-labelledby="t1">
     <h2 id="t1"><span class="num">1ª fase</span>Pena-base</h2>
     <p class="reg">Circunstâncias judiciais do art. 59. O resultado fica entre o mínimo e o máximo cominados.</p>
-    <div class="opc" role="radiogroup" aria-label="Base de cálculo da fração"><span class="grupo-t" style="margin:0 6px 0 0;align-self:center">A fração incide sobre</span><label><input type="radio" name="base1" value="min" checked>Pena mínima</label><label><input type="radio" name="base1" value="int">Diferença entre máximo e mínimo</label></div>
+    <div class="opc" role="radiogroup" aria-label="Base de cálculo da fração"><span class="grupo-t" style="margin:0 6px 0 0;align-self:center">Fração e base</span><label><input type="radio" name="base1" value="fav" checked>Mais favorável ao réu (Tema 1.351 do STJ)</label><label><input type="radio" name="base1" value="min">1/6 da pena mínima</label><label><input type="radio" name="base1" value="int">1/8 da diferença entre máximo e mínimo</label></div>
+    <p class="reg" id="crit" aria-live="polite"></p>
     <div class="itens" id="f1"></div>
   </section>
 
@@ -178,9 +182,11 @@ input:focus,select:focus{outline:2px solid var(--accent);outline-offset:1px}
 <div class="metodo">
   <h2 style="color:var(--fg)">Nota de método</h2>
   <p><strong>Penas.</strong> As penas cominadas vêm da planilha de classificação dos tipos penais da Parte Especial, conferida dispositivo por dispositivo no <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm" rel="noopener">texto compilado do Planalto</a> em 04/10/2026, com as alterações conferidas em 08/10/2026 (as mesmas da <a href="regua-penas.html">Régua das Penas</a>); em 13/10/2026, em 29/11/2026 e em 20/12/2026, confirmou-se no Planalto que nenhuma lei posterior alterou a Parte Especial. Ficaram de fora o art. 146-A, caput (só multa), e o art. 304 (pena remetida a outro tipo). Nos dispositivos sem rubrica própria, a denominação descritiva foi atribuída pelo site e validada pelo autor.</p>
-  <p><strong>Cálculo.</strong> Segue o método trifásico do art. 68 do Código Penal. Na primeira e na segunda fases, a pena não sai dos limites cominados; na segunda, a redução abaixo do mínimo é vedada pela Súmula 231 do STJ ("A incidência da circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal."). Na primeira fase, a fração incide, à escolha de quem usa, sobre a pena mínima (padrão 1/6 por circunstância) ou sobre a diferença entre máximo e mínimo (padrão 1/8), critérios admitidos pela jurisprudência; na segunda, sobre a pena-base (padrão 1/6); na terceira (padrão 1/3, a ajustar conforme a causa), as frações se aplicam, por padrão, em cascata, cada uma sobre o resultado da anterior, ou, à escolha de quem usa, todas sobre a pena provisória; em cascata, a ordem das frações não altera o resultado. As frações padrão são só ponto de partida e podem ser alteradas.</p>
+  <p><strong>Cálculo.</strong> Segue o método trifásico do art. 68 do Código Penal. Na primeira e na segunda fases, a pena não sai dos limites cominados; na segunda, a redução abaixo do mínimo é vedada pela Súmula 231 do STJ ("A incidência da circunstância atenuante não pode conduzir à redução da pena abaixo do mínimo legal."). Na primeira fase, a opção padrão aplica, por circunstância, 1/6 da pena mínima ou 1/8 da diferença entre máximo e mínimo, o que for mais favorável ao réu, conforme o Tema Repetitivo 1.351 do STJ; quem usa pode fixar um dos dois critérios ou alterar a fração, que então incide sobre a base do critério em uso; na segunda, sobre a pena-base (padrão 1/6); na terceira (padrão 1/3, a ajustar conforme a causa), as frações se aplicam, por padrão, em cascata, cada uma sobre o resultado da anterior, ou, à escolha de quem usa, todas sobre a pena provisória; em cascata, a ordem das frações não altera o resultado. As frações padrão são só ponto de partida e podem ser alteradas.</p>
+  <p><strong>Tema 1.351 do STJ.</strong> A Terceira Seção julgou o mérito em 9/12/2026 (REsp 2.174.222/AL, Rel. Min. Joel Ilan Paciornik). Fração maior ou menor do que a padrão exige fundamentação concreta. A orientação vale para as sentenças condenatórias posteriores à publicação do acórdão e para os processos em curso que, nessa data, tenham recurso pendente sobre o critério, sem revisão dos casos transitados em julgado. Em 28/12/2026, o acórdão ainda não havia sido publicado, segundo a <a href="https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&amp;tipo_pesquisa=T&amp;cod_tema_inicial=1351&amp;cod_tema_final=1351" rel="noopener">página do tema no STJ</a>; o teor da tese foi lido na transcrição feita no AgRg no REsp 2.264.676/MG (Quinta Turma, julgado em 15/12/2026) e será reconferido quando o acórdão sair.</p>
+  <p><strong>Concurso formal.</strong> Quando a exasperação supera a soma das penas, o resultado fica limitado à soma, como determina o art. 70, parágrafo único, do Código Penal.</p>
   <p><strong>Limites.</strong> Ferramenta de estudo. Não calcula regime inicial, substituição da pena, suspensão condicional nem detração, e não substitui a leitura da sentença nem a análise do caso concreto.</p>
-  <p>Versão de 13/10/2026, a partir da calculadora publicada anteriormente em claude.ai.</p>
+  <p>Versão de 28/12/2026 (a primeira é de 13/10/2026), a partir da calculadora publicada anteriormente em claude.ai.</p>
 </div>
 </main>
 <footer class="site-footer"><div class="in">
@@ -205,29 +211,34 @@ function itens(el,lista,comTipo,ph){lista.forEach(([id,nome])=>{const d=document
 itens($('f1'),CJ,true,'1/6');itens($('f2a'),AG,false,'1/6');itens($('f2b'),AT,false,'1/6');
 document.querySelectorAll('.item input.fr,.item select').forEach(e=>e.addEventListener('input',()=>{delete e.dataset.auto;calc()}));
 document.querySelectorAll('input[name=modo3]').forEach(r=>r.addEventListener('change',calc));
-document.querySelectorAll('input[name=base1]').forEach(r=>r.addEventListener('change',()=>{const d=r.value==='int'?'1/8':'1/6';CJ.forEach(([id])=>{const f=$(id+'_f');if(f.dataset.auto)f.value=d});calc()}));
+document.querySelectorAll('input[name=base1]').forEach(r=>r.addEventListener('change',calc));
+// Tema 1.351 do STJ: 1/6 da pena mínima ou 1/8 do intervalo, aplicado o critério mais benéfico ao réu
+function criterio(mn,mx){const v=document.querySelector('input[name=base1]:checked').value,a=mn/6,b=(mx-mn)/8,int=v==='int'||(v==='fav'&&b<a);
+  const n=int?'1/8 da diferença entre máximo e mínimo':'1/6 da pena mínima';
+  $('crit').textContent=v!=='fav'?`Cada circunstância, na fração padrão: ${txt(int?b:a)}.`:a===b?`Os dois critérios dão o mesmo resultado: ${txt(a)} por circunstância.`:`Critério aplicado: ${n}, com ${txt(Math.min(a,b))} por circunstância, na fração padrão. O outro critério daria ${txt(Math.max(a,b))}.`;
+  CJ.forEach(([id])=>{const f=$(id+'_f');if(f.dataset.auto)f.value=int?'1/8':'1/6'});return int?mx-mn:mn}
 // causas da 3ª fase
 let nC=0;
 function addCausa(){const i=++nC;const d=document.createElement('div');d.className='causa';d.innerHTML=`<select aria-label="Tipo"><option value="aumento">Aumento</option><option value="diminuicao">Diminuição</option></select><input type="text" placeholder="Descrição (ex.: art. 157, § 2º, II)" aria-label="Descrição"><input type="text" class="fr" value="1/3" aria-label="Fração"><button type="button" class="bt x" aria-label="Remover causa">×</button>`;d.querySelector('button').onclick=()=>{d.remove();calc()};d.querySelectorAll('input,select').forEach(e=>e.addEventListener('input',calc));$('f3').appendChild(d)}
 $('addC').onclick=addCausa;
 // busca
-const q=$('q'),L=$('lista');let sel=-1,res=[];
-function render(){L.innerHTML='';if(!res.length){L.hidden=true;q.setAttribute('aria-expanded','false');return}let g='';res.forEach((c,i)=>{if(c[6]!==g){g=c[6];const h=document.createElement('div');h.className='g';h.textContent=g;L.appendChild(h)}const b=document.createElement('button');b.type='button';b.setAttribute('role','option');b.setAttribute('aria-selected',i===sel);b.innerHTML=`Art. ${c[0]}, ${c[1]}<small>${c[4]==='R'?'Reclusão':c[4]==='D'?'Detenção':'Reclusão ou detenção'}, de ${txt(c[2])} a ${txt(c[3])}${c[5]==='e'?', e multa':c[5]==='ou'?', ou multa':''}</small>`;b.onmousedown=e=>{e.preventDefault();pick(c)};L.appendChild(b)});L.hidden=false;q.setAttribute('aria-expanded','true')}
-q.addEventListener('input',()=>{const t=norm(q.value.trim());sel=-1;if(!t){res=[];render();return}const ws=t.split(/\s+/);res=CRIMES.filter(c=>{const s=norm(c[0]+' '+c[1]+' '+c[6]);return ws.every(w=>s.includes(w))}).slice(0,25);render()});
-q.addEventListener('keydown',e=>{if(L.hidden)return;if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,res.length-1);render()}else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(sel-1,0);render()}else if(e.key==='Enter'&&sel>=0){e.preventDefault();pick(res[sel])}else if(e.key==='Escape'){res=[];render()}});
-q.addEventListener('blur',()=>setTimeout(()=>{res=[];render()},150));
+const q=$('q'),L=$('lista');let sel=-1,res=[],vazia=false;
+function render(){L.innerHTML='';q.removeAttribute('aria-activedescendant');if(!res.length){L.hidden=!vazia;q.setAttribute('aria-expanded','false');if(vazia)L.innerHTML='<p class="nada">Nenhum dispositivo encontrado. Tente o número do artigo ou outra palavra do nome.</p>';return}let g='';res.forEach((c,i)=>{if(c[6]!==g){g=c[6];const h=document.createElement('div');h.className='g';h.textContent=g;L.appendChild(h)}const b=document.createElement('button');b.type='button';b.tabIndex=-1;b.id='op-'+i;b.setAttribute('role','option');b.setAttribute('aria-selected',i===sel);b.innerHTML=`Art. ${c[0]}, ${c[1]}<small>${c[4]==='R'?'Reclusão':c[4]==='D'?'Detenção':'Reclusão ou detenção'}, de ${txt(c[2])} a ${txt(c[3])}${c[5]==='e'?', e multa':c[5]==='ou'?', ou multa':''}</small>`;b.onmousedown=e=>{e.preventDefault();pick(c)};L.appendChild(b)});L.hidden=false;q.setAttribute('aria-expanded','true');if(sel>=0){q.setAttribute('aria-activedescendant','op-'+sel);$('op-'+sel).scrollIntoView({block:'nearest'})}}
+q.addEventListener('input',()=>{const ws=norm(q.value).replace(/\b(artigos?|arts?)\b\.?/g,' ').trim().split(/\s+/).filter(Boolean);sel=-1;vazia=false;if(!ws.length){res=[];render();$('q-st').textContent='';return}const tot=CRIMES.filter(c=>{const s=' '+norm(c[0]+' '+c[1]+' '+c[6]);return ws.every(w=>s.includes(/^\d/.test(w)?' '+w:w))});res=tot.slice(0,25);vazia=!tot.length;render();$('q-st').textContent=vazia?'Nenhum dispositivo encontrado.':tot.length+(tot.length>1?' dispositivos encontrados':' dispositivo encontrado')+(tot.length>25?'; aparecem os 25 primeiros.':'.')});
+q.addEventListener('keydown',e=>{if(L.hidden)return;if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,res.length-1);render()}else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(sel-1,0);render()}else if(e.key==='Enter'&&sel>=0){e.preventDefault();pick(res[sel])}else if(e.key==='Escape'){res=[];vazia=false;render()}});
+q.addEventListener('blur',()=>setTimeout(()=>{res=[];vazia=false;render()},150));
 function pick(c){crime=c;q.value=`Art. ${c[0]}, ${c[1]}`;$('mn').value=c[2];$('mx').value=c[3];$('esp').value=c[4]==='R'?'Reclusão':c[4]==='D'?'Detenção':'';res=[];render();calc()}
 ['mn','mx','esp','outro1','outro2','frForm','nInf'].forEach(id=>$(id).addEventListener('input',()=>{if(id==='mn'||id==='mx')crime=null;calc()}));
 document.querySelectorAll('input[name=conc]').forEach(r=>r.addEventListener('change',()=>{const v=document.querySelector('input[name=conc]:checked').value;$('cMat').hidden=v!=='material';$('cFor').hidden=v!=='formal';$('cCon').hidden=v!=='continuidade';calc()}));
 function calc(){
   const mn=parseFloat($('mn').value)||0,mx=parseFloat($('mx').value)||0,R=$('res');
-  if(mn<=0||mx<=0||mx<mn){R.innerHTML='<h2>Resultado</h2><p class="vazio">Escolha um crime ou informe as penas mínima e máxima (em meses) para iniciar o cálculo.</p>';return}
-  const b1=document.querySelector('input[name=base1]:checked').value==='int'?(mx-mn):mn;let pb=mn;CJ.forEach(([id])=>{if($(id).checked){const f=fr($(id+'_f').value);if(f)pb+=($(id+'_t').value==='diminuicao'?-1:1)*b1*f}});pb=Math.max(mn,Math.min(mx,pb));
+  if(mn<=0||mx<=0||mx<mn){$('crit').textContent='';R.innerHTML='<h2>Resultado</h2><p class="vazio">Escolha um crime ou informe as penas mínima e máxima (em meses) para iniciar o cálculo.</p>';return}
+  const b1=criterio(mn,mx);let pb=mn;CJ.forEach(([id])=>{if($(id).checked){const f=fr($(id+'_f').value);if(f)pb+=($(id+'_t').value==='diminuicao'?-1:1)*b1*f}});pb=Math.max(mn,Math.min(mx,pb));
   let pp=pb;AG.forEach(([id])=>{if($(id).checked){const f=fr($(id+'_f').value);if(f)pp+=pb*f}});AT.forEach(([id])=>{if($(id).checked){const f=fr($(id+'_f').value);if(f)pp-=pb*f}});const ppBruta=pp;pp=Math.max(mn,Math.min(mx,pp));
   const cascata=document.querySelector('input[name=modo3]:checked').value==='cascata';let pd=pp;const cs=[];document.querySelectorAll('#f3 .causa').forEach(d=>{const t=d.querySelector('select').value,f=fr(d.querySelector('input.fr').value);if(f){pd+=(t==='diminuicao'?-1:1)*(cascata?pd:pp)*f;cs.push((t==='diminuicao'?'−':'+')+d.querySelector('input.fr').value.trim())}});if(pd<0)pd=0;
   const v=document.querySelector('input[name=conc]:checked').value;let pf=null,cd='';
   if(v==='material'){const o=parseFloat($('outro1').value)||0;if(o>0){pf=pd+o;cd='Cúmulo material: soma das penas'}}
-  else if(v==='formal'){const o=parseFloat($('outro2').value)||0,f=fr($('frForm').value);if(o>0&&f>0){const m=Math.max(pd,o);pf=m+m*f;cd='Exasperação da maior pena em '+$('frForm').value.trim()}}
+  else if(v==='formal'){const o=parseFloat($('outro2').value)||0,f=fr($('frForm').value);if(o>0&&f>0){const m=Math.max(pd,o);pf=m+m*f;cd='Exasperação da maior pena em '+$('frForm').value.trim();if(pf>pd+o+1e-9){pf=pd+o;cd='Limitada à soma das penas: a exasperação em '+$('frForm').value.trim()+' daria '+txt(m+m*f)+', acima do cúmulo material (art. 70, parágrafo único, do Código Penal)'}}}
   else if(v==='continuidade'){const n=parseInt($('nInf').value)||0;if(n>=2){const T=[[2,1/6,'1/6'],[3,1/5,'1/5'],[4,1/4,'1/4'],[5,1/3,'1/3'],[6,1/2,'1/2']];const r=T.find(x=>x[0]===n)||[7,2/3,'2/3'];pf=pd+pd*r[1];cd=n+' infrações: aumento de '+r[2]+' (Súmula 659 do STJ)'}}
   const fmt=m=>`${txt(m)}<small>${m.toFixed(2).replace('.',',')} meses</small>`;
 
@@ -250,7 +261,7 @@ function calc(){
   <p class="aviso">Simulação para estudo; não substitui a análise do caso concreto.</p>`;
   const alvo=pos(atual);requestAnimationFrame(()=>requestAnimationFrame(()=>{const f=R.querySelector('.escala .fill');if(f)f.setAttribute('style',geo(alvo));window.__ultima=alvo}));
 }
-$('limpar').onclick=()=>{document.querySelectorAll('main input[type=text],main input[type=number]').forEach(i=>i.value='');document.querySelectorAll('.item input[type=checkbox]').forEach(c=>{c.checked=false;c.dispatchEvent(new Event('change'))});document.querySelectorAll('.item select').forEach(s=>s.value='aumento');$('esp').value='';$('f3').innerHTML='';document.querySelector('input[name=conc][value=nao]').checked=true;document.querySelector('input[name=conc][value=nao]').dispatchEvent(new Event('change'));crime=null;calc()};
+$('limpar').onclick=()=>{document.querySelectorAll('main input[type=text],main input[type=number]').forEach(i=>{i.value=i.defaultValue;if(i.matches('.item input.fr'))i.dataset.auto='1'});document.querySelectorAll('main input[type=radio]').forEach(r=>r.checked=r.defaultChecked);document.querySelectorAll('.item input[type=checkbox]').forEach(c=>{c.checked=false;c.dispatchEvent(new Event('change'))});document.querySelectorAll('.item select').forEach(s=>s.value='aumento');$('esp').value='';$('f3').innerHTML='';document.querySelector('input[name=conc][value=nao]').checked=true;document.querySelector('input[name=conc][value=nao]').dispatchEvent(new Event('change'));crime=null;calc()};
 // exemplo inicial: roubo simples, para a calculadora abrir em estado de uso
 pick(CRIMES.find(c=>c[0]==='157, caput')||CRIMES[0]);
 </script>

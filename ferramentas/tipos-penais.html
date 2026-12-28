@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tipos Penais em Vigor · Luiz Eduardo Dias Cardoso</title>
-<meta name="description" content="Quantos tipos penais estão em vigor na legislação federal brasileira: varredura de toda a legislação com força de lei, contagem pela unidade do SISPENAS, vigência conferida em quatro fontes e consulta a cada tipo.">
+<meta name="description" content="Quantos tipos penais estão em vigor na legislação federal: varredura das leis desde 1891, contagem pela unidade do SISPENAS e consulta a cada tipo.">
 <meta property="og:title" content="Tipos Penais em Vigor · Luiz Eduardo Dias Cardoso">
-<meta property="og:description" content="Quantos tipos penais estão em vigor na legislação federal brasileira, com método, fontes e consulta a cada tipo.">
+<meta property="og:description" content="Quantos tipos penais estão em vigor na legislação federal: varredura das leis desde 1891, contagem pela unidade do SISPENAS e consulta a cada tipo.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <link rel="canonical" href="https://luizeduardodc.com.br/ferramentas/tipos-penais.html">
@@ -240,14 +240,14 @@
 
   <section aria-labelledby="h-tab">
     <div class="sec-head"><div class="sob">Consulta</div><h2 id="h-tab">Todas as unidades</h2>
-    <p class="obs">A tabela segue os dois recortes do topo e inclui, marcadas, as unidades contadas à parte. Busca por lei, dispositivo, rubrica ou nota. O nome de cada norma, na primeira coluna, é um link para o texto da lei na fonte usada na contagem: o texto compilado do Planalto ou, quando ele falta, o texto do Senado.</p></div>
+    <p class="obs">A tabela segue os dois recortes do topo e inclui, marcadas, as unidades contadas à parte. Busca por lei, dispositivo ou nota<span id="q-rub"></span>. O nome de cada norma, na primeira coluna, é um link para o texto da lei na fonte usada na contagem: o texto compilado do Planalto ou, quando ele falta, o texto do Senado.</p></div>
     <div class="tools">
-      <input type="search" id="q" placeholder="Ex.: 2.848, art. 155, estelionato, Lei 9.605" aria-label="Buscar">
+      <input type="search" id="q" placeholder="Ex.: 2.848, art. 155, Lei 9.605" aria-label="Buscar">
       <select id="f-comp" aria-label="Composição"><option value="">Toda composição</option><option value="simples">Simples</option><option value="misto">Mistos</option><option value="perdão">Perdão judicial</option></select>
       <select id="f-flag" aria-label="Situação"><option value="">Toda situação</option><option value="firme">Só o núcleo firme</option><option value="revisao">Só em revisão ou com pena não lida</option><option value="tacita">Só suspeitas de revogação tácita</option><option value="ce">Só complemento extinto</option></select>
-      <span class="obs" id="count"></span>
+      <span class="obs" id="count" role="status"></span>
     </div>
-    <div class="tbl"><table><thead><tr><th>Norma (link para a lei)</th><th>Dispositivo</th><th>Rubrica</th><th>Sanção</th><th>Mín. (anos)</th><th>Máx. (anos)</th><th>Situação</th></tr></thead><tbody id="tb"></tbody></table></div>
+    <div class="tbl"><table><thead><tr><th>Norma (link para a lei)</th><th>Dispositivo</th><th class="col-rub">Rubrica</th><th>Sanção</th><th>Mín. (anos)</th><th>Máx. (anos)</th><th>Situação</th></tr></thead><tbody id="tb"></tbody></table></div>
     <div><button class="tp-btn" id="more">Mostrar mais</button></div>
   </section>
 
@@ -258,6 +258,7 @@
       <li><b>Fontes.</b> Catálogo pela API de dados abertos do Senado; textos compilados do Planalto, em que o tachado marca o revogado; para as normas que o Planalto não publica, texto original de publicação do Senado.</li>
       <li><b>Candidatos.</b> Preceito secundário ("Pena –", "Pena:", espécie e faixa de pena) e remissões ("incorre nas mesmas penas").</li>
       <li><b>Unidade (SISPENAS).</b> Incisos e alíneas que descrevem condutas distintas sob a mesma pena formam unidades próprias; listas de circunstâncias, modos, finalidades ou objetos de uma só conduta, não. Causas de aumento e de diminuição de fração definida combinam-se com os tipos do escopo que declaram (artigo, seção, capítulo, título ou artigos citados, inclusive por remissão, como o art. 285 do Código Penal ao art. 258); a causa específica do artigo combina-se ainda com uma causa de outro artigo, em cascata (concurso de causas).</li>
+      <li><b>Rubricas (28/12/2026).</b> No Código Penal, os nomes foram conferidos no texto compilado do Planalto. Quando a lei não traz rubrica própria, a tabela mostra uma denominação descritiva, assim identificada; seis delas ainda estão em revisão. Nas demais leis, a rubrica aparece só quando a extração automática a encontrou, sem conferência individual, e muitas unidades seguem sem nome.</li>
       <li><b>Triagem estrita (01/11/2026).</b> Fica o dispositivo com conduta e pena criminal. Saem a sanção administrativa, disciplinar, civil ou fiscal, o perdimento, a regra de aplicação da pena ou processual, a causa de aumento sem pena própria e a simples remissão. A remissão à pena de outra norma herda a pena da unidade citada; "nas mesmas penas" herda a do tipo anterior. Os casos que as regras não resolveram receberam decisão individual, marcada em revisão.</li>
       <li><b>Vigência.</b> Tachado e anotações do Planalto, declarações de revogação do Senado, cláusulas revogatórias das próprias leis, registro do AtlasPen, leis temporárias com prazo vencido e pareceres norma a norma sobre as suspeitas de revogação tácita. Norma penal em branco cujo complemento se extinguiu, ou cuja pena remete a dispositivo revogado, forma categoria própria, contada à parte.</li>
       <li><b>Pena.</b> Em dias (1 mês = 30 dias; 1 ano = 360). No Código Eleitoral e no CPM, a pena dada só pelo máximo recebe o mínimo genérico do próprio código (art. 284 do Código Eleitoral; art. 58 do CPM).</li>
@@ -288,6 +289,12 @@ fetch('../data/tipos-penais/dados.json').then(r=>r.json()).then(D=>{
 const C = D.cols.reduce((a,c,i)=>(a[c]=i,a),{});
 const ALL = D.rows, R = ALL.filter(r=>r[C.cat]==='v'), CE = ALL.filter(r=>r[C.cat]==='ce');
 const fmt = n => n.toLocaleString('pt-BR');
+// a coluna e a busca por rubrica só aparecem quando a base traz rubricas
+const TEM_RUB = ALL.some(r=>r[C.rubrica]);
+if(TEM_RUB){document.getElementById('q').placeholder='Ex.: 2.848, art. 155, estelionato, Lei 9.605';document.getElementById('q-rub').textContent=' e, onde houver, rubrica';}
+else document.querySelectorAll('.col-rub').forEach(e=>e.remove());
+const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const TXT=new Map(ALL.map(r=>[r,' '+norm([C.lei,C.nome_diploma,C.dispositivo,C.rubrica,C.denominacao,C.nota].map(i=>r[i]).join(' '))]));
 const TEM_TAC = R.some(r=>r[C.tacita]);
 const state = {cpm:true, tac:true, q:'', comp:'', flag:'', shown:60};
 const tip = document.getElementById('tip');
@@ -302,6 +309,9 @@ function el(t,a,parent){const e=document.createElementNS(svgNS,t);for(const k in
 function txt(parent,x,y,s,a={}){const t=el('text',Object.assign({x,y},a),parent);t.textContent=s;return t}
 function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
 
+// nome do gráfico para leitor de tela: título do bloco e valores
+const NOME_G={'ch-comp':'Tipos simples e tipos combinados','ch-dip':'Normas que mais concentram tipos','ch-epoca':'Tipos por década da lei','ch-pena':'Tipos por pena máxima cominada, em anos','ch-corpus':'Normas varridas, por espécie','ch-excl':'Unidades excluídas, por motivo','ch-tri':'Unidades que saíram na triagem estrita, por motivo'};
+function nomear(svg,box,pares){svg.setAttribute('aria-label',(NOME_G[box.id]||'Gráfico')+'. '+pares.map(([l,v])=>`${l}: ${fmt(v)}`).join('; ')+'.')}
 function hbars(box,items,{labelW=220,h=22,gap=8,unit='unidades'}={}){
   const W=760, max=Math.max(1,...items.map(i=>i.parts.reduce((s,p)=>s+p.v,0)));
   const plotW=W-labelW-60, H=items.length*(h+gap)+8;
@@ -318,6 +328,7 @@ function hbars(box,items,{labelW=220,h=22,gap=8,unit='unidades'}={}){
     hit.addEventListener('mousemove',e=>showTip(e,`<b>${esc(it.tip||it.label)}</b><br>`+it.parts.filter(p=>p.v).map(p=>`${p.name}: ${fmt(p.v)}`).join('<br>')+`<br>Total: ${fmt(tot)} ${unit}`));
     hit.addEventListener('mouseleave',hideTip);
   });
+  nomear(svg,box,items.map(i=>[i.tip||i.label,i.parts.reduce((s,p)=>s+p.v,0)]));
   box.replaceChildren(svg);
 }
 function vbars(box,items,{unit='unidades'}={}){
@@ -333,6 +344,7 @@ function vbars(box,items,{unit='unidades'}={}){
     const hit=el('rect',{class:'hit',x:pl+i*bw,y:pt,width:bw,height:ph},svg);
     hit.addEventListener('mousemove',e=>showTip(e,`<b>${esc(it.tip||it.label)}</b><br>${fmt(it.v)} ${unit}`));hit.addEventListener('mouseleave',hideTip);
   });
+  nomear(svg,box,items.map(i=>[i.tip||i.label,i.v]));
   box.replaceChildren(svg);
 }
 function partsOf(rows){return [
@@ -386,18 +398,18 @@ function render(){
   table();
 }
 function table(){
-  const q=state.q.trim().toLowerCase();
+  const q=norm(state.q).replace(/\b(artigos?|arts?)\b\.?/g,' ').trim().split(/\s+/).filter(Boolean);
   const base=state.flag==='ce'?CE:[...cur(),...rec(state.cpm,state.tac,CE)];
   let v=base.filter(r=>(!state.comp||r[C.comp]===state.comp)
     &&(!state.flag||state.flag==='ce'||(state.flag==='firme'?(r[C.cat]==='v'&&firmeOk(r)):state.flag==='tacita'?r[C.tacita]:r[C.revisao]))
-    &&(!q||(r[C.lei]+' '+r[C.nome_diploma]+' '+r[C.dispositivo]+' '+r[C.rubrica]+' '+r[C.nota]).toLowerCase().includes(q)));
-  document.getElementById('count').textContent=`${fmt(v.length)} unidades`;
+    &&q.every(w=>TXT.get(r).includes(/^\d/.test(w)?' '+w:w)));
+  document.getElementById('count').textContent=v.length?`${fmt(v.length)} unidades`:'Nenhuma unidade encontrada';
   const f=x=>x==null?'–':x.toLocaleString('pt-BR',{maximumFractionDigits:2});
   document.getElementById('tb').innerHTML=v.slice(0,state.shown).map(r=>{
     const chips=[r[C.cat]==='ce'?'<span class="tp-chip ce">complemento extinto</span>':'',r[C.comp]!=='simples'?`<span class="tp-chip">${r[C.comp]}</span>`:'',r[C.tacita]?'<span class="tp-chip w">revogação tácita?</span>':'',r[C.revisao]?`<span class="tp-chip w">${r[C.pena_aberta]?'pena não lida':'em revisão'}</span>`:''].join('');
     const norma=r[C.url]?`<a href="${esc(r[C.url])}" target="_blank" rel="noopener">${esc(r[C.lei])}</a>`:esc(r[C.lei]);
     const nota=r[C.nota]?`<span class="nt">${esc(r[C.nota])}</span>`:'';
-    return `<tr><td>${norma}${r[C.nome_diploma]?`<br><span class="obs">${esc(r[C.nome_diploma])}</span>`:''}</td><td>${esc(r[C.dispositivo])}${nota}</td><td>${esc(r[C.rubrica])||'–'}</td><td>${esc(r[C.sancao])||'–'}${r[C.multa]?` · multa ${esc(r[C.multa])}`:''}</td><td class="cn">${f(r[C.min])}</td><td class="cn">${f(r[C.max])}</td><td>${chips||'<span class="tp-chip">vigente</span>'}</td></tr>`}).join('');
+    return `<tr><td>${norma}${r[C.nome_diploma]?`<br><span class="obs">${esc(r[C.nome_diploma])}</span>`:''}</td><td>${esc(r[C.dispositivo])}${nota}</td>${TEM_RUB?`<td>${esc(r[C.rubrica]||r[C.denominacao])||'–'}${!r[C.rubrica]&&r[C.denominacao]?`<span class="nt">denominação descritiva${r[C.denominacao_revisao]?', em revisão':''}</span>`:''}</td>`:''}<td>${esc(r[C.sancao])||'–'}${r[C.multa]?` · multa ${esc(r[C.multa])}`:''}</td><td class="cn">${f(r[C.min])}</td><td class="cn">${f(r[C.max])}</td><td>${chips||'<span class="tp-chip">vigente</span>'}</td></tr>`}).join('');
   document.getElementById('more').hidden=v.length<=state.shown;
 }
 const dif=(a,b)=>{const d=b-a;return `<td class="cd ${d<0?'neg':''}">${d>0?'+':''}${fmt(d)}</td>`};

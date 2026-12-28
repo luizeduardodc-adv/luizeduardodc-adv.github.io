@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Justiça Criminal em SC · Luiz Eduardo Dias Cardoso</title>
-<meta name="description" content="Entradas de ações penais, inquéritos, termos circunstanciados, execuções e recursos criminais no TJSC, por ano, mês, assunto e comarca (API Pública do DataJud, CNJ).">
+<meta name="description" content="Ações penais, inquéritos, termos circunstanciados, execuções e recursos criminais no TJSC, por ano, mês, assunto e comarca (DataJud, CNJ).">
 <meta property="og:title" content="Justiça Criminal em SC · Luiz Eduardo Dias Cardoso">
-<meta property="og:description" content="Entradas de ações penais, inquéritos, termos circunstanciados, execuções e recursos criminais no TJSC, por ano, mês, assunto e comarca (API Pública do DataJud, CNJ).">
+<meta property="og:description" content="Ações penais, inquéritos, termos circunstanciados, execuções e recursos criminais no TJSC, por ano, mês, assunto e comarca (DataJud, CNJ).">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <link rel="canonical" href="https://luizeduardodc.com.br/ferramentas/justica-criminal-sc.html">
@@ -77,6 +77,9 @@ svg.linha{width:100%;height:220px;display:block;overflow:visible}
 svg.linha .grid{stroke:var(--rule);stroke-width:1}
 svg.linha .eixo{fill:var(--muted);font:11px var(--mono)}
 svg.linha .serie{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round}
+svg.linha .serie.parc{stroke-dasharray:3 4}
+svg.linha .zonap{fill:var(--mark-soft);opacity:.55}
+svg.linha .rotp{fill:var(--mark-ink);font:11px var(--body)}
 svg.linha .ponto{fill:var(--accent);stroke:var(--surface);stroke-width:2}
 svg.linha .cross{stroke:var(--fg);stroke-width:1;opacity:.35}
 .hbars{display:flex;flex-direction:column;gap:4px}
@@ -159,7 +162,7 @@ footer a{color:var(--accent)}
 </section>
 
 <section class="panel" aria-labelledby="t-mes">
-  <div class="ph"><div><h2 id="t-mes">Série mensal</h2><p>Últimos meses completos da base. O mês da data-base, ainda parcial, fica fora.</p></div>
+  <div class="ph"><div><h2 id="t-mes">Série mensal</h2><p>O mês da data-base fica fora. A faixa e a linha tracejada marcam os meses parciais: a base ainda recebe processos deles, e a queda não indica redução de casos.</p></div>
     <div class="seg" role="group" aria-label="Grupo de classes" id="g-mes"></div></div>
   <svg class="linha" id="linha" role="img" aria-label="Série mensal"></svg>
   <details><summary>Ver a tabela mensal</summary><div class="tblwrap"><table class="cmp" id="tmes"></table></div></details>
@@ -187,7 +190,7 @@ footer a{color:var(--accent)}
   <h2>Nota de método</h2>
   <p><strong>Fonte.</strong> <a href="https://datajud-wiki.cnj.jus.br/api-publica/" rel="noopener">API Pública do DataJud</a>, do Conselho Nacional de Justiça (Resolução CNJ 331/2020 e Portaria CNJ 160/2020), índice do TJSC. A API reúne os metadados de capa e os movimentos dos processos enviados pelo tribunal. Dados coletados em <span id="gerado"></span>; a base do CNJ chegava a <span id="base2"></span>. A coleta é refeita semanalmente por rotina automática.</p>
   <p><strong>Contagem.</strong> Processos por data de ajuizamento e classe processual da Tabela Processual Unificada. "Ações penais" reúne os procedimentos ordinário, sumário e sumaríssimo, a ação penal de competência do Júri, o procedimento especial da Lei de Drogas e os crimes contra a honra de competência do juiz singular. "Execuções penais" reúne a execução da pena, a execução de pena de multa e a execução de medidas alternativas. "Recursos e HC" reúne apelação criminal, habeas corpus, agravo de execução penal, recurso em sentido estrito e revisão criminal, julgados no segundo grau. Assuntos e comarcas referem-se só às ações penais; a comarca é lida no nome do órgão julgador, e órgãos sem comarca no nome (varas estaduais e regionais) aparecem à parte.</p>
-  <p><strong>Limitações.</strong> (1) Classe atual e data de ajuizamento: denúncias oferecidas nos autos do inquérito entram com a data do inquérito, o que subestima as ações penais recentes; pelo mesmo motivo, os inquéritos de anos anteriores que já viraram ação penal deixam de ser contados como inquéritos, e os anos recentes concentram mais inquéritos. Esse efeito provavelmente explica boa parte da alta de inquéritos em 2025 e 2026. (2) Processos sigilosos ficam fora da base, o que afeta sobretudo violência doméstica e crimes sexuais. (3) A classificação e os assuntos são cadastrados pelos cartórios e podem conter erros; um processo pode ter mais de um assunto. (4) Mudanças de sistema ou de cadastro no tribunal também podem produzir saltos que não correspondem à realidade; variações de um ano para outro devem ser lidas com essas ressalvas. (5) Os números não equivalem às estatísticas oficiais do Justiça em Números, que usam outra metodologia. (6) A base do CNJ chega com cerca de um mês de atraso. Contagens por comarca não estão ajustadas pela população.</p>
+  <p><strong>Limitações.</strong> (1) Classe atual e data de ajuizamento: denúncias oferecidas nos autos do inquérito entram com a data do inquérito, o que subestima as ações penais recentes; pelo mesmo motivo, os inquéritos de anos anteriores que já viraram ação penal deixam de ser contados como inquéritos, e os anos recentes concentram mais inquéritos. Esse efeito provavelmente explica boa parte da alta de inquéritos em 2025 e 2026. (2) Processos sigilosos ficam fora da base, o que afeta sobretudo violência doméstica e crimes sexuais. (3) A classificação e os assuntos são cadastrados pelos cartórios e podem conter erros; um processo pode ter mais de um assunto. (4) Mudanças de sistema ou de cadastro no tribunal também podem produzir saltos que não correspondem à realidade; variações de um ano para outro devem ser lidas com essas ressalvas. (5) Os números não equivalem às estatísticas oficiais do Justiça em Números, que usam outra metodologia. (6) A base do CNJ chega com atraso de um a dois meses; por isso, os meses encerrados menos de 60 dias antes da data-base aparecem como parciais na série mensal. Contagens por comarca não estão ajustadas pela população.</p>
   <p class="cite"><strong>Como citar.</strong> CARDOSO, Luiz Eduardo Dias. <em>Justiça Criminal em SC</em>: dados da API Pública do DataJud (CNJ). Florianópolis, <span id="ano-cit"></span>. Disponível em: https://luizeduardodc.com.br/ferramentas/justica-criminal-sc.html. Acesso em: dia mês ano.</p>
   <p>Luiz Eduardo Dias Cardoso · Direito Penal e Processo Penal</p>
 </footer>
@@ -247,19 +250,25 @@ fetch('../data/datajud/sc.json').then(r=>r.json()).then(D=>{
     document.getElementById('d-cls').textContent='Classes de natureza criminal com ajuizamento em '+ano+', em ordem decrescente.';
     document.getElementById('tcls').innerHTML='<tr><th>Classe</th><th>Processos</th></tr>'+Object.entries(A.classes).map(([c,n])=>`<tr><td>${esc(c)}</td><td>${nf.format(n)}</td></tr>`).join('');
   }
+  // mês que terminou menos de 60 dias antes da data-base: o tribunal ainda está enviando processos ao CNJ
+  const [bd,bm,by]=(D.base_ate||'').split('/').map(Number);
+  const mesParcial=m=>{if(!by)return false;const [y,mm]=m.split('-').map(Number);return (Date.UTC(by,bm-1,bd)-Date.UTC(y,mm,0))/864e5<60;};
   function linha(){
     const svg=document.getElementById('linha');const S=D.meses;const W=svg.clientWidth||700,H=220,pl=46,pr=10,pt=10,pb=26;
-    const v=S.map(x=>x[gM]);const mx=Math.max(...v)*1.1||1;
+    const v=S.map(x=>x[gM]);const alvo=(Math.max(...v)||1)/4,pot=Math.pow(10,Math.floor(Math.log10(alvo))),passo=Math.max(1,[1,2,2.5,5,10].map(m=>m*pot).find(t=>t>=alvo)),mx=passo*4;
     const X=i=>pl+(W-pl-pr)*(S.length===1?0.5:i/(S.length-1)),Y=n=>pt+(H-pt-pb)*(1-n/mx);
-    let h='';for(let k=0;k<=4;k++){const n=mx*k/4;h+=`<line class="grid" x1="${pl}" x2="${W-pr}" y1="${Y(n)}" y2="${Y(n)}"/><text class="eixo" x="${pl-6}" y="${Y(n)+4}" text-anchor="end">${nf.format(Math.round(n/100)*100)}</text>`;}
+    let h='';for(let k=0;k<=4;k++){const n=passo*k;h+=`<line class="grid" x1="${pl}" x2="${W-pr}" y1="${Y(n)}" y2="${Y(n)}"/><text class="eixo" x="${pl-6}" y="${Y(n)+4}" text-anchor="end">${nf.format(n)}</text>`;}
     const step=Math.ceil(S.length/(W<520?4:8));S.forEach((x,i)=>{if(i%step===0||i===S.length-1)h+=`<text class="eixo" x="${X(i)}" y="${H-6}" text-anchor="middle">${mesLab(x.mes)}</text>`;});
-    h+=`<polyline class="serie" points="${S.map((x,i)=>X(i)+','+Y(v[i])).join(' ')}"/>`;
+    let ip=S.findIndex(x=>mesParcial(x.mes));if(ip<0)ip=S.length;
+    const pts=(a,b)=>S.slice(a,b).map((x,i)=>X(a+i)+','+Y(v[a+i])).join(' ');
+    if(ip<S.length){const x0=ip?(X(ip-1)+X(ip))/2:pl;h+=`<rect class="zonap" x="${x0}" y="${pt}" width="${W-pr-x0}" height="${H-pt-pb}"/><text class="rotp" x="${x0-6}" y="${pt+10}" text-anchor="end">meses parciais →</text>`;}
+    h+=`<polyline class="serie" points="${pts(0,ip)}"/>`;if(ip<S.length)h+=`<polyline class="serie parc" points="${pts(Math.max(0,ip-1),S.length)}"/>`;
     h+=`<line class="cross" id="cr" y1="${pt}" y2="${H-pb}" style="display:none"/><circle class="ponto" id="pt" r="4" style="display:none"/><rect id="hit" x="${pl}" y="0" width="${W-pl-pr}" height="${H}" fill="transparent"/>`;
     svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=h;svg.setAttribute('aria-label','Série mensal: '+G[gM].toLowerCase());
     const hit=svg.querySelector('#hit'),cr=svg.querySelector('#cr'),pt_=svg.querySelector('#pt');
-    hit.addEventListener('mousemove',e=>{const r=svg.getBoundingClientRect();const x=(e.clientX-r.left)*W/r.width;const i=Math.max(0,Math.min(S.length-1,Math.round((x-pl)/((W-pl-pr)/(S.length-1)))));cr.setAttribute('x1',X(i));cr.setAttribute('x2',X(i));cr.style.display='';pt_.setAttribute('cx',X(i));pt_.setAttribute('cy',Y(v[i]));pt_.style.display='';showTip(e,`<strong>${mesLab(S[i].mes)}</strong><br>${nf.format(v[i])} · ${G[gM].toLowerCase()}`);});
+    hit.addEventListener('mousemove',e=>{const r=svg.getBoundingClientRect();const x=(e.clientX-r.left)*W/r.width;const i=Math.max(0,Math.min(S.length-1,Math.round((x-pl)/((W-pl-pr)/(S.length-1)))));cr.setAttribute('x1',X(i));cr.setAttribute('x2',X(i));cr.style.display='';pt_.setAttribute('cx',X(i));pt_.setAttribute('cy',Y(v[i]));pt_.style.display='';showTip(e,`<strong>${mesLab(S[i].mes)}${mesParcial(S[i].mes)?' (parcial)':''}</strong><br>${nf.format(v[i])} · ${G[gM].toLowerCase()}`);});
     hit.addEventListener('mouseleave',()=>{cr.style.display='none';pt_.style.display='none';hideTip();});
-    document.getElementById('tmes').innerHTML='<tr><th>Mês</th><th>Ações penais</th><th>Inquéritos</th><th>Termos circ.</th></tr>'+S.slice().reverse().map(x=>`<tr><td>${mesLab(x.mes)}</td><td>${nf.format(x.acoes)}</td><td>${nf.format(x.inq)}</td><td>${nf.format(x.tc)}</td></tr>`).join('');
+    document.getElementById('tmes').innerHTML='<tr><th>Mês</th><th>Ações penais</th><th>Inquéritos</th><th>Termos circ.</th></tr>'+S.slice().reverse().map(x=>`<tr><td>${mesLab(x.mes)}${mesParcial(x.mes)?' (parcial)':''}</td><td>${nf.format(x.acoes)}</td><td>${nf.format(x.inq)}</td><td>${nf.format(x.tc)}</td></tr>`).join('');
   }
   let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(linha,150);});
   document.getElementById('csv').addEventListener('click',()=>{const cls=new Set();anos.forEach(a=>Object.keys(D.anos[a].classes).forEach(c=>cls.add(c)));let s='classe;'+anos.join(';')+'\n';[...cls].sort().forEach(c=>{s+='"'+c.replace(/"/g,'""')+'";'+anos.map(a=>D.anos[a].classes[c]||0).join(';')+'\n';});const b=new Blob(['﻿'+s],{type:'text/csv;charset=utf-8'});const u=URL.createObjectURL(b);const l=document.createElement('a');l.href=u;l.download='justica-criminal-sc-classes.csv';l.click();setTimeout(()=>URL.revokeObjectURL(u),1000);});

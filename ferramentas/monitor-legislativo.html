@@ -5,9 +5,9 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Monitor Legislativo Penal · Luiz Eduardo Dias Cardoso</title>
-<meta name="description" content="Painel interativo das proposições penais apresentadas na Câmara dos Deputados e no Senado Federal na 57ª legislatura, com filtros por Casa, ano, estado, partido, legislador e diploma, atualizado diariamente.">
+<meta name="description" content="Painel diário das proposições penais da Câmara e do Senado na 57ª legislatura, com filtros por Casa, ano, estado, partido, legislador e diploma.">
 <meta property="og:title" content="Monitor Legislativo Penal · Luiz Eduardo Dias Cardoso">
-<meta property="og:description" content="Painel interativo das proposições penais apresentadas na Câmara dos Deputados e no Senado Federal na 57ª legislatura, com filtros por Casa, ano, estado, partido, legislador e diploma, atualizado diariamente.">
+<meta property="og:description" content="Painel diário das proposições penais da Câmara e do Senado na 57ª legislatura, com filtros por Casa, ano, estado, partido, legislador e diploma.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <link rel="canonical" href="https://luizeduardodc.com.br/ferramentas/monitor-legislativo.html">
@@ -42,14 +42,14 @@
 <main id="conteudo">
 <style>
 .mon .badge{display:inline-block;font:600 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mark-ink);background:var(--mark-soft);border-radius:999px;padding:2px 8px;vertical-align:middle;margin-left:6px}
-.filtros{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0 6px;position:sticky;top:0;z-index:5;background:var(--bg);padding:8px 0}
+.filtros{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:20px 0 6px;position:sticky;top:var(--hdr,0px);z-index:5;background:var(--bg);padding:8px 0}
 .filtros input,.filtros select{font:14px var(--body);padding:7px 10px;border:1px solid var(--rule-ctrl);border-radius:8px;background:var(--surface);color:var(--fg);min-width:0}
 .filtros input{flex:1 1 220px}
 .btn{font:500 13px var(--body);border:1px solid var(--rule-ctrl);background:var(--surface);color:var(--fg);border-radius:8px;padding:7px 12px;cursor:pointer}
 .btn:hover{border-color:var(--accent)}
 .ativos{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-height:30px;margin:0 0 6px;font-size:13px;color:var(--muted)}
 .ativos .f{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--mark);background:var(--mark-soft);color:var(--fg);border-radius:999px;padding:3px 6px 3px 10px;font-size:12.5px}
-.ativos .f button{border:0;background:transparent;color:var(--fg);cursor:pointer;font-size:14px;line-height:1;padding:0 4px}
+.ativos .f button{border:0;background:transparent;color:var(--fg);cursor:pointer;font-size:14px;line-height:1;min-width:24px;min-height:24px;padding:0 4px}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:10px 0 16px}
 @media (max-width:760px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .kpi{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:12px 14px;min-width:0}
@@ -71,7 +71,7 @@
 .hb .v{font:12.5px var(--mono);font-variant-numeric:tabular-nums;text-align:right;color:var(--muted)}
 .hb button.sel .l{font-weight:600}
 .hb button.sel .t i{background:var(--mark)}
-.hb button.sel .v{color:var(--mark);font-weight:600}
+.hb button.sel .v{color:var(--mark-ink);font-weight:600}
 .hb .vazio{font-size:13px;color:var(--muted);padding:6px 4px}
 .mais-b{font:500 12.5px var(--body);border:0;background:transparent;color:var(--accent);cursor:pointer;padding:6px 4px}
 .vb{display:flex;align-items:flex-end;gap:10px;height:150px;padding-top:18px}
@@ -81,7 +81,7 @@
 .vb i{display:block;width:62%;background:var(--accent);border-radius:4px 4px 0 0;min-height:2px}
 .vb .a{font:12.5px var(--mono);margin-top:5px}
 .vb button.sel i{background:var(--mark)}
-.vb button.sel .n,.vb button.sel .a{color:var(--mark);font-weight:600}
+.vb button.sel .n,.vb button.sel .a{color:var(--mark-ink);font-weight:600}
 .mes{display:flex;align-items:flex-end;gap:2px;height:80px}
 .mes i{flex:1;background:var(--accent);border-radius:2px 2px 0 0;min-height:1px;opacity:.85}
 .mes-x{display:flex;justify-content:space-between;font:11px var(--mono);color:var(--muted);margin-top:4px}
@@ -145,8 +145,8 @@
   <li>Todos os dias, uma rotina automática baixa os dados abertos da Câmara dos Deputados (arquivos de proposições, temas e autores) e do Senado Federal (API de processos legislativos) e seleciona PL, PLP e PEC apresentados desde 1º de fevereiro de 2023, início da 57ª legislatura.</li>
   <li>Entram as proposições classificadas pelas Casas como de matéria penal (na Câmara, tema "Direito Penal e Processual Penal"; no Senado, classes "Direito Penal e Penitenciário" e "Processo Penal") e as que trazem, na ementa, termos de natureza penal (Código Penal, Código de Processo Penal, Lei de Execução Penal, crime, pena, tipificação, entre outros).</li>
   <li>As duas bases são unificadas pela identificação da proposição (sigla, número e ano, numeração comum ao Congresso). Cada proposição aparece uma vez, pela Casa em que foi apresentada; quando já tramita na outra Casa, a situação e o link da outra Casa aparecem no item.</li>
-  <li>Os rótulos de diploma e de natureza são atribuídos por palavras-chave na ementa. É uma classificação automática, sujeita a erros: confira sempre a tramitação e o texto na página da Câmara.</li>
-  <li>Estado e partido são os do autor registrados pela Câmara na proposição. No modo "Autor principal", conta-se só o primeiro signatário; em "Todos os coautores", cada proposição conta uma vez para cada autor. Autorias de órgãos (Poder Executivo, comissões, CPIs, a outra Casa) aparecem como "Sem UF" e "Sem partido".</li>
+  <li>Os rótulos de diploma e de natureza são atribuídos por palavras-chave na ementa. É uma classificação automática, sujeita a erros: confira sempre a tramitação e o texto na página da Casa em que a proposição tramita (Câmara ou Senado).</li>
+  <li>Estado e partido são os do autor registrados na proposição pela Casa de origem (Câmara ou Senado); as siglas de partido que as duas Casas abreviam de modo diferente são unificadas (REPUBLICANOS, PODEMOS e SOLIDARIEDADE). No modo "Autor principal", conta-se só o primeiro signatário; em "Todos os coautores", cada proposição conta uma vez para cada autor. Autorias de órgãos (Poder Executivo, comissões, CPIs, a outra Casa) aparecem como "Sem UF" e "Sem partido".</li>
   <li>Limitações conhecidas: (a) os meses mais recentes estão sub-representados, porque a Câmara atribui os temas depois da apresentação, e a contagem desses meses tende a crescer nas coletas seguintes; (b) a seleção por termos na ementa traz ruído (campanhas, cadastros, temas administrativos), e o painel ainda não indica quais itens entraram por esse critério; (c) parte das proposições vem sem situação informada nos dados abertos.</li>
 </ol>
 <p class="note" id="nota-fonte"></p>
@@ -183,7 +183,7 @@
     var cs=d.casas||{}, an=Object.keys(cs).map(function(k){return k+': '+nf.format(cs[k].analisadas||0)+' analisadas, '+nf.format(cs[k].selecionadas||0)+' selecionadas'}).join('; ');
     $('nota-fonte').innerHTML='<strong>Fontes:</strong> Câmara dos Deputados (<a href="https://dadosabertos.camara.leg.br/" rel="noopener">dadosabertos.camara.leg.br</a>) e Senado Federal (<a href="https://www12.senado.leg.br/dados-abertos" rel="noopener">dados abertos do Senado</a>). Última coleta: '+esc(d.atualizado_em)+' (horário de Brasília). Período: '+esc(d.legislatura||'desde 2023')+'. '+(an?an+'.':'Foram analisadas '+nf.format(d.analisadas)+' proposições.');
     ['q','f-casa','f-sit','f-tipo','f-modo'].forEach(function(id){$(id).addEventListener(id==='q'?'input':'change',function(){mostrados=PASSO;tudo()})});
-    $('limpar').addEventListener('click',function(){for(var k in F)F[k]=null;$('q').value='';$('f-casa').value='';$('f-sit').value='';$('f-tipo').value='';mostrados=PASSO;tudo()});
+    $('limpar').addEventListener('click',function(){for(var k in F)F[k]=null;$('q').value='';$('f-casa').value='';$('f-sit').value='';$('f-tipo').value='';$('f-modo').value='p';mostrados=PASSO;tudo()});
     $('mais').addEventListener('click',function(){mostrados+=PASSO;lista(filtrar(null))});
     $('csv').addEventListener('click',csv);
     tudo();
@@ -213,13 +213,22 @@
     });
   }
   function contar(L,dim){var c={};L.forEach(function(x){chaves(x,dim).forEach(function(k){c[k]=(c[k]||0)+1})});return c}
+  // os gráficos são refeitos a cada filtro: guarda e devolve o foco do teclado
+  function foco(){
+    var a=document.activeElement, c=a&&a.closest&&a.closest('.hb,.vb,.ativos'); if(!c)return function(){};
+    var v=a.dataset.v, mais=a.dataset.mais;
+    return function(){
+      var b=[].slice.call(c.querySelectorAll('button')), alvo=b.filter(function(x){return mais?x.dataset.mais:(v!=null&&x.dataset.v===v)})[0]||b[0]||$('limpar');
+      alvo.focus({preventScroll:true});
+    };
+  }
   function tudo(){
-    var L=filtrar(null);
+    var volta=foco(), L=filtrar(null);
     kpis(L); ativos(); anos(); meses(L);
     hbar('casa','g-casa',0); hbar('dip','g-dip',0); hbar('nat','g-nat',0); hbar('uf','g-uf',0); hbar('par','g-par',LIM.par); hbar('aut','g-aut',LIM.aut);
     var m=$('f-modo').value==='p'?'Contagem pelo autor principal (primeiro signatário).':'Contagem por todos os coautores: cada proposição conta para cada autor.';
     $('s-uf').textContent=m+' Estado e partido registrados na data de cada proposição.'; $('s-par').textContent=m+' Partido registrado na data de cada proposição.'; $('s-aut').textContent=m+' Ao lado do nome, o partido e o estado da proposição mais recente.';
-    lista(L);
+    lista(L); volta();
   }
   function kpis(L){
     var tram=L.filter(function(x){return x.em_tramitacao}).length, a={};
@@ -261,7 +270,7 @@
     if(!ks.length)h='<div class="vazio">Nenhuma proposição com os filtros atuais.</div>';
     if(lim && ks.length>lim) h+='<button type="button" class="mais-b" data-mais="1">'+(aberto?'Mostrar só os '+lim+' primeiros':'Mostrar todos ('+ks.length+')')+'</button>';
     box.innerHTML=h; bind(id,dim);
-    var mb=box.querySelector('[data-mais]'); if(mb) mb.addEventListener('click',function(){box.dataset.aberto=aberto?'0':'1';hbar(dim,id,lim)});
+    var mb=box.querySelector('[data-mais]'); if(mb) mb.addEventListener('click',function(){var volta=foco();box.dataset.aberto=aberto?'0':'1';hbar(dim,id,lim);volta()});
   }
   function bind(id,dim){var box=$(id);box.querySelectorAll('button[data-v]').forEach(function(b){b.addEventListener('click',function(){toggle(dim,b.dataset.v)})});tips(box)}
   var tip=$('tip');
@@ -295,6 +304,7 @@
     var a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='monitor-legislativo-penal.csv'; document.body.appendChild(a); a.click(); setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
   }
 })();
+function setHdr(){const h=document.querySelector('.site-header');document.documentElement.style.setProperty('--hdr',(h&&getComputedStyle(h).position==='sticky'?h.offsetHeight:0)+'px')}setHdr();addEventListener('resize',setHdr);
 </script>
 </main>
 <footer class="site-footer"><div class="in">

@@ -5,8 +5,12 @@ Chave comum: sigla, número e ano (numeração unificada do Congresso desde 2019
 1. Proposição iniciada no Senado que também aparece nos arquivos da Câmara: fica o
    registro do Senado (casa de origem), com a situação e o link da Câmara em "outra".
 2. Proposição da Câmara em revisão no Senado: ganha em "outra" a situação e o link do Senado.
+3. Siglas de partido abreviadas pela Câmara ficam na forma usada pelo Senado.
 """
 import json, os
+
+# A Câmara abrevia algumas siglas que o Senado grafa por extenso; sem isto, o partido conta duas vezes.
+PARTIDOS = {"REPUBLIC": "REPUBLICANOS", "PODE": "PODEMOS", "SOLIDARI": "SOLIDARIEDADE"}
 
 PASTA = os.path.join(os.path.dirname(__file__), "..", "data", "monitor")
 
@@ -21,6 +25,10 @@ def ler(nome):
 
 def chave(x):
     return f'{x["sigla"]} {x["numero"]}/{x["ano"]}'
+
+
+def unificar_partidos(x):
+    x["aut"] = [[a[0], PARTIDOS.get((a[1] or "").strip().upper(), a[1]), *a[2:]] for a in x.get("aut") or []]
 
 
 def main():
@@ -52,6 +60,8 @@ def main():
             c["outra"] = revisao[k]
         unidos.append(c)
 
+    for x in unidos:
+        unificar_partidos(x)
     unidos.sort(key=lambda i: (i.get("apresentacao", ""), str(i["id"])), reverse=True)
     saida = {
         "atualizado_em": max(cam.get("atualizado_em", ""), (sen or {}).get("atualizado_em", "")),

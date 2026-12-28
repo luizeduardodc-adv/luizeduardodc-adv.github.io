@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gerador de Referências ABNT · Luiz Eduardo Dias Cardoso</title>
-<meta name="description" content="Montagem de referências no padrão da ABNT NBR 6023:2018 (livro, capítulo, artigo, tese, legislação, jurisprudência e documento on-line), com a chamada no texto conforme a NBR 10520:2023.">
+<meta name="description" content="Gerador de referências no padrão ABNT (NBR 6023) para livro, artigo, tese, legislação e jurisprudência, com a chamada no texto (NBR 10520:2023).">
 <meta property="og:title" content="Gerador de Referências ABNT · Luiz Eduardo Dias Cardoso">
-<meta property="og:description" content="Montagem de referências no padrão da ABNT NBR 6023:2018, com a chamada no texto conforme a NBR 10520:2023.">
+<meta property="og:description" content="Gerador de referências no padrão ABNT (NBR 6023) para livro, artigo, tese, legislação e jurisprudência, com a chamada no texto (NBR 10520:2023).">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <link rel="canonical" href="https://luizeduardodc.com.br/ferramentas/referencias-abnt.html">
@@ -115,6 +115,7 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--accent);outline-
 <div class="metodo">
   <h2 style="font-size:20px;color:var(--fg)">Nota de método</h2>
   <p>Os modelos seguem a estrutura da ABNT NBR 6023:2018 (Informação e documentação: referências), com elementos essenciais e alguns complementares, e a chamada no texto segue o sistema autor-data da ABNT NBR 10520:2023 (citações), em que o sobrenome aparece com inicial maiúscula dentro dos parênteses. O destaque tipográfico é o negrito, aplicado ao título do livro e ao nome do periódico; na legislação e na jurisprudência (seção 7.11 da norma), recai sobre a epígrafe da lei ou a identificação da decisão quando o documento é consultado on-line, e sobre o título da publicação (Diário Oficial, Diário da Justiça, repertório) quando se informa a publicação impressa. Na jurisprudência, a ementa vem logo depois da identificação da decisão, antes das partes e do relator, e a data do julgamento vem precedida de "julgado em", em forma abreviada, como passou a exigir a terceira edição da norma (ABNT NBR 6023:2025, item 7.11.3), aplicada aqui a partir de material de divulgação da Biblioteca da ECA/USP, sem consulta direta ao texto da edição de 2025; nos demais pontos, os modelos seguem a edição de 2018. A Constituição tem forma própria, não coberta pelo formulário: BRASIL. [Constituição (1988)]. Constituição da República Federativa do Brasil de 1988. Brasília, DF: Presidência da República, [ano]. Disponível em: endereço. Acesso em: data.</p>
+  <p>Na obra sem autoria, a entrada é o título, com a primeira palavra em maiúsculas (e a seguinte, quando a primeira é artigo ou monossílabo) e sem negrito, e a chamada traz o início do título seguido de [...], como em "(Anteprojeto [...], 1987)". As siglas de entidade mais comuns ficam em maiúsculas na chamada; sigla que a ferramenta não reconheça sai só com a inicial maiúscula e deve ser corrigida, ou digitada entre parênteses. Na jurisprudência, a opção do Manual da Biblioteca do Unicesusc acrescenta o tribunal à chamada; escolha uma das formas e mantenha-a em todo o trabalho.</p>
   <p>Limitações: a ferramenta não cobre todos os casos da norma (por exemplo, autoria com indicação de responsabilidade diversa, documentos em suporte físico especial, eventos e patentes) e não confere os dados informados. No modo "Só citação no texto", aplicam-se as regras da NBR 10520:2023: sobrenome com inicial maiúscula; até três autores separados por ponto e vírgula e, a partir de quatro, o primeiro seguido de et al.; entidade com as iniciais maiúsculas; vários anos do mesmo autor separados por vírgula; iniciais do prenome quando houver autores com o mesmo sobrenome; e "[s. d.]" quando não houver data. A extração a partir de referência pronta pressupõe referência no padrão ABNT e deve ser conferida. Nomes com partículas e sufixos (Júnior, Filho, Neto, Sobrinho) são tratados automaticamente; para formas não usuais, digite o nome já invertido ("SOBRENOME, Prenome"). Confira sempre o resultado com a norma e com as regras da instituição ou da revista, que podem adotar variações.</p>
   <p>Os dados digitados não saem do navegador; a lista fica guardada só neste dispositivo.</p>
 </div>
@@ -135,7 +136,7 @@ const T={
  artigo:{nome:'Artigo de periódico',campos:[['autores','Autores (um por linha)','','','area'],['titulo','Título do artigo',''],['subtitulo','Subtítulo','m'],['periodico','Nome do periódico','m'],['local','Local de publicação','p'],['vol','Volume','p'],['num','Número','p'],['pags','Páginas','p','Ex.: 45-78'],['mes','Mês ou período','p','Ex.: jan./jun.'],['ano','Ano','p'],['doi','DOI','m','Ex.: 10.1234/abcd'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]},
  tese:{nome:'Tese, dissertação ou TCC',campos:[['autores','Autor','','','area'],['titulo','Título',''],['subtitulo','Subtítulo','m'],['orientador','Orientador','m','Nome completo'],['ano','Ano de depósito','p'],['folhas','Número de folhas','p'],['grau','Tipo de trabalho','p','','sel'],['area','Área','p','Ex.: Direito'],['inst','Instituição (e unidade)','','Ex.: Centro de Ciências Jurídicas, Universidade Federal de Santa Catarina'],['local','Local','m'],['ano2','Ano da defesa','p'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]},
  lei:{nome:'Legislação',campos:[['jur','Jurisdição','m','Ex.: BRASIL; SANTA CATARINA'],['especie','Espécie e número','m','Ex.: Lei nº 9.099'],['data','Data do ato','m','','date'],['ementa','Ementa','','Texto da ementa, como no Diário Oficial','area'],['localorg','Local, órgão e ano (documento on-line)','','Ex.: Brasília, DF: Presidência da República, [1995]'],['publicacao','Publicação impressa','','Opcional. Ex.: Diário Oficial da União: seção 1, Brasília, DF, p. 1, 27 set. 1995'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]},
- juris:{nome:'Jurisprudência',campos:[['jur','Jurisdição','p','Ex.: BRASIL'],['tribunal','Tribunal','m','Ex.: Superior Tribunal de Justiça'],['orgao','Órgão julgador','m','Opcional. Ex.: 6. Turma'],['decisao','Tipo e número da decisão','m','Ex.: Habeas Corpus 123.456/SC; Súmula 542'],['partes','Partes','','Opcional. Ex.: Impetrante: X. Paciente: Y'],['relator','Relator','m','Ex.: Min. Rogerio Schietti Cruz'],['data','Data do julgamento','m','','date'],['ementa','Ementa','','Opcional; pode ser abreviada','area'],['localorg','Local, órgão e ano (documento on-line)','','Opcional. Ex.: Brasília, DF: Superior Tribunal de Justiça, [2007]'],['publicacao','Publicação impressa','','Opcional. Ex.: Diário da Justiça: seção 1, Brasília, DF, ano 82, n. 32, p. 246, 14 fev. 2007'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]},
+ juris:{nome:'Jurisprudência',campos:[['jur','Jurisdição','p','Ex.: BRASIL'],['tribunal','Tribunal','m','Ex.: Superior Tribunal de Justiça'],['orgao','Órgão julgador','m','Opcional. Ex.: 6. Turma'],['decisao','Tipo e número da decisão','m','Ex.: Habeas Corpus 123.456/SC; Súmula 542'],['partes','Partes','','Opcional. Ex.: Impetrante: X. Paciente: Y'],['relator','Relator','m','Ex.: Min. Rogerio Schietti Cruz'],['data','Data do julgamento','m','','date'],['ementa','Ementa','','Opcional; pode ser abreviada','area'],['localorg','Local, órgão e ano (documento on-line)','','Opcional. Ex.: Brasília, DF: Superior Tribunal de Justiça, [2007]'],['publicacao','Publicação impressa','','Opcional. Ex.: Diário da Justiça: seção 1, Brasília, DF, ano 82, n. 32, p. 246, 14 fev. 2007'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date'],['unicesusc','Chamada na forma do Manual da Biblioteca do Unicesusc, com o tribunal: (Brasil. STF, 2006)','','','chk']]},
  cit:{nome:'Só citação no texto',campos:[['colar','Referência pronta (opcional)','','Cole uma referência ABNT já montada: autores e ano são extraídos dela. Ou preencha os campos abaixo.','area'],['autores','Autores (um por linha)','','Nome e sobrenome, ou SOBRENOME, Prenome; entidade em maiúsculas (ex.: BRASIL)','area'],['anos','Ano ou anos','m','Vários anos do mesmo autor: 2010, 2015. Vazio: sem data'],['pagina','Página (citação direta)','m','Ex.: 15 ou 15-17'],['iniciais','Há outro autor citado com o mesmo sobrenome (acrescenta as iniciais do prenome)','','','chk']]},
  online:{nome:'Documento on-line',campos:[['autores','Autores (um por linha)','','Pessoa ou entidade','area'],['titulo','Título',''],['subtitulo','Subtítulo','m'],['local','Local','p','Opcional'],['data','Data de publicação','p','Ex.: 5 out. 2026 ou 2026'],['url','Endereço eletrônico','m'],['acesso','Data de acesso','m','','date']]}
 };
@@ -158,25 +159,42 @@ function nomeABNT(linha){
 function sobrenomeCit(linha){
   const n=nomeABNT(linha); if(!n) return '';
   const s=n.split(',')[0];
-  if(!n.includes(',')) return s.charAt(0)+s.slice(1).toLocaleLowerCase('pt-BR'); // entidade
+  if(!n.includes(',')) return capEnt(s,true); // entidade
   return s.split(' ').map(w=>w.charAt(0)+w.slice(1).toLocaleLowerCase('pt-BR')).join(' ');
 }
 function autores(txt){
   const l=(txt||'').split('\n').map(x=>x.trim()).filter(Boolean);
   return l.map(nomeABNT).join('; ');
 }
-function cit(txt,ano){
+// obra sem autoria: a entrada é o título, com a primeira palavra em maiúsculas (e a seguinte, se a primeira for artigo ou monossílabo)
+function corteTit(t){const p=t.trim().split(/\s+/);return [p,p.length>1&&(ART.test(p[0])||p[0].length<=3&&(p[0].match(/[aeiouáéíóúâêôãõà]+/gi)||[]).length<=1)?2:1];}
+function entrada(t,aut,destaque){if(aut)return destaque?'<strong>'+esc(t)+'</strong>':esc(t);const [p,n]=corteTit(t);return esc(up(p.slice(0,n).join(' '))+(p.length>n?' '+p.slice(n).join(' '):''));}
+function cit(txt,ano,titulo){
   const l=(txt||'').split('\n').map(x=>x.trim()).filter(Boolean);
-  if(!l.length||!ano) return '';
+  if(!ano) return '';
+  if(!l.length){if(!(titulo||'').trim())return '';const [p,n]=corteTit(titulo);return '('+p.slice(0,n).join(' ')+(p.length>n?' [...]':'')+', '+ano+')';}
   const s=l.map(sobrenomeCit);
   const a=s.length>3?s[0]+' et al.':s.length===3?s[0]+'; '+s[1]+'; '+s[2]:s.join('; ');
   return '('+a+', '+ano+')';
 }
+const ART=/^(o|a|os|as|um|uma|uns|umas)$/i;
 const MIN=/^(de|da|do|das|dos|e|em|para|a|o|na|no)$/i;
-function capEnt(s){return s.toLocaleLowerCase('pt-BR').split(/\s+/).map((w,i)=>i>0&&MIN.test(w)?w:w.charAt(0).toLocaleUpperCase('pt-BR')+w.slice(1)).join(' ');}
+// siglas de entidade ficam em maiúsculas: as da lista, as sem vogal (STF, CNJ) e as que vierem entre parênteses
+const SIGLAS=new Set('IBGE IPEA TSE TRE OAB ONU OEA OIT OMS UNESCO UNICEF UNODC OCDE ABNT CAPES INEP CIDH UFSC UDESC UNISUL UNIVALI UNICESUSC USP UNICAMP UNESP UFRJ UERJ UFMG UFPR UFRGS UNB PUC FGV SENAPPEN DEPEN INFOPEN SISDEPEN IBCCRIM IBDFAM IBDP AGU CGU TCU TCE CADE COAF ANPD ANVISA ANATEL ANEEL IBAMA ICMBIO FUNAI INCRA INPE FIOCRUZ FEBRABAN INSS SUS ALESC EUA UE MEC ISO'.split(' '));
+const PREP=new Set(['PR','DR','SR','ST']);
+function sigla(w){const l=w.replace(/[^A-Za-zÀ-ÿ0-9]/g,'');if(l!==up(l)||l.length<2)return false;return /^\(.+\)$/.test(w)||SIGLAS.has(l)||(!/[AEIOUÀ-Ü]/.test(l)&&!PREP.has(l));}
+function capEnt(s,ent){return s.split(/\s+/).map((w,i)=>{if(ent&&sigla(w))return w;const m=w.toLocaleLowerCase('pt-BR');return i>0&&MIN.test(m)?m:m.charAt(0).toLocaleUpperCase('pt-BR')+m.slice(1);}).join(' ');}
+// sigla do tribunal para a chamada do Manual da Biblioteca do Unicesusc: (Brasil. STF, 2006)
+const TRIB={'supremo tribunal federal':'STF','superior tribunal de justica':'STJ','tribunal superior do trabalho':'TST','tribunal superior eleitoral':'TSE','superior tribunal militar':'STM'};
+const UFS={'acre':'AC','alagoas':'AL','amapa':'AP','amazonas':'AM','bahia':'BA','ceara':'CE','espirito santo':'ES','goias':'GO','maranhao':'MA','mato grosso':'MT','mato grosso do sul':'MS','minas gerais':'MG','para':'PA','paraiba':'PB','parana':'PR','pernambuco':'PE','piaui':'PI','rio de janeiro':'RJ','rio grande do norte':'RN','rio grande do sul':'RS','rondonia':'RO','roraima':'RR','santa catarina':'SC','sao paulo':'SP','sergipe':'SE','tocantins':'TO'};
+function siglaTrib(t,jur){const n=x=>(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();const k=n(t);if(TRIB[k])return TRIB[k];
+  if(/^tribunal de justica do distrito federal/.test(k))return 'TJDFT';
+  let m=k.match(/^tribunal de justica(?: do estado)?(?: d[eoa] (.+))?$/);if(m){const u=UFS[m[1]||n(jur)];if(u)return 'TJ'+u;}
+  m=k.match(/^tribunal regional (federal|do trabalho) da (\d+)/);if(m)return (m[1]==='federal'?'TRF':'TRT')+m[2];
+  return (t||'').trim();}
 function iniciais(pren){return (pren||'').split(/\s+/).filter(w=>w&&!MIN.test(w)).map(w=>w.charAt(0).toLocaleUpperCase('pt-BR')+'.').join(' ');}
 function autorCit(nomeInv,comIni){ // nomeInv: 'SOBRENOME, Prenome' ou entidade
-  if(!nomeInv.includes(',')) return capEnt(nomeInv);
+  if(!nomeInv.includes(',')) return capEnt(nomeInv,true);
   const [s,pr]=nomeInv.split(/,(.*)/s);const sob=capEnt(s.trim());
   return comIni&&iniciais(pr.trim())?sob+', '+iniciais(pr.trim()):sob;
 }
@@ -217,35 +235,35 @@ function monta(){
   if(tipo==='livro'){
     const [t,s]=tit(v.titulo,v.subtitulo); if(!t)return ['',''];
     h=esc(autores(v.autores));h=h?fim(h)+' ':'';
-    h+='<strong>'+esc(t)+'</strong>'+(s?': '+esc(s):'')+'.'+ed(v.edicao)+pubLocal(v)+(v.paginas?' '+esc(v.paginas.trim())+' p.':'')+online(v);
-    c=cit(v.autores,v.ano);
+    h+=entrada(t,h,true)+(s?': '+esc(s):'')+'.'+ed(v.edicao)+pubLocal(v)+(v.paginas?' '+esc(v.paginas.trim())+' p.':'')+online(v);
+    c=cit(v.autores,v.ano,v.titulo);
   } else if(tipo==='capitulo'){
     const [t,s]=tit(v.titulo,v.subtitulo),[tl,sl]=tit(v.tlivro,v.sublivro); if(!t||!tl)return ['',''];
     h=esc(autores(v.autores));h=h?fim(h)+' ':'';
-    h+=esc(t)+(s?': '+esc(s):'')+'. <em>In</em>: ';
+    h+=entrada(t,h,false)+(s?': '+esc(s):'')+'. <em>In</em>: ';
     const org=(v.org||'').trim();
     if(org){const ps=(v.papel||'org');h+=esc(autores(org))+' ('+ps+'.). ';}else{h+=esc(autores(v.autores))+'. ';}
     h+='<strong>'+esc(tl)+'</strong>'+(sl?': '+esc(sl):'')+'.'+ed(v.edicao)+pubLocal(v);
     if(v.vol)h=h.replace(/\.$/,'. v. '+esc(v.vol.trim())+'.');
     if(v.pags)h=h.replace(/\.$/,(v.vol?',':'.')+' p. '+esc(v.pags.trim().replace(/\s*[-–]\s*/,'-'))+'.');
-    h+=online(v); c=cit(v.autores,v.ano);
+    h+=online(v); c=cit(v.autores,v.ano,v.titulo);
   } else if(tipo==='artigo'){
     const [t,s]=tit(v.titulo,v.subtitulo); if(!t||!v.periodico)return ['',''];
     h=esc(autores(v.autores));h=h?fim(h)+' ':'';
-    h+=esc(t)+(s?': '+esc(s):'')+'. <strong>'+esc(v.periodico.trim())+'</strong>';
+    h+=entrada(t,h,false)+(s?': '+esc(s):'')+'. <strong>'+esc(v.periodico.trim())+'</strong>';
     const parts=[];if(v.local)parts.push(esc(v.local.trim()));if(v.vol)parts.push('v. '+esc(v.vol.trim()));if(v.num)parts.push('n. '+esc(v.num.trim()));if(v.pags)parts.push('p. '+esc(v.pags.trim().replace(/\s*[-–]\s*/,'-')));
     const per=[(v.mes||'').trim(),(v.ano||'').trim()].filter(Boolean).join(' ');if(per)parts.push(esc(per));
-    h+=(parts.length?', '+parts.join(', '):'')+'.'+online(v); c=cit(v.autores,v.ano);
+    h+=(parts.length?', '+parts.join(', '):'')+'.'+online(v); c=cit(v.autores,v.ano,v.titulo);
   } else if(tipo==='tese'){
     const [t,s]=tit(v.titulo,v.subtitulo); if(!t)return ['',''];
     h=esc(autores(v.autores));h=h?fim(h)+' ':'';
-    h+='<strong>'+esc(t)+'</strong>'+(s?': '+esc(s):'')+'.';
+    h+=entrada(t,h,true)+(s?': '+esc(s):'')+'.';
     if(v.orientador)h+=' Orientador: '+esc(v.orientador.trim())+'.';
     if(v.ano)h+=' '+esc(v.ano.trim())+'.';
     if(v.folhas)h+=' '+esc(v.folhas.trim())+' f.';
     const g=v.grau||'Tese (Doutorado em';
     h+=' '+esc(g)+' '+esc((v.area||'').trim()||'…')+') – '+esc((v.inst||'').trim()||'…')+', '+esc((v.local||'').trim()||'[S. l.]')+', '+esc((v.ano2||v.ano||'').trim())+'.'+online(v);
-    c=cit(v.autores,v.ano);
+    c=cit(v.autores,v.ano,v.titulo);
   } else if(tipo==='lei'){
     if(!v.jur||!v.especie)return ['',''];
     const ep=esc(v.especie.trim())+(v.data?', de '+dataExt(v.data):'');
@@ -263,15 +281,15 @@ function monta(){
     if(rel||dj)h+=' '+[rel,dj].filter(Boolean).join(', ')+'.';
     if(v.publicacao)h+=' '+pubDest(v.publicacao);
     else if(v.localorg)h+=' '+esc(fim(v.localorg));
-    h+=online(v); c=v.data?'('+sobrenomeCit(v.jur)+', '+v.data.slice(0,4)+')':'';
+    h+=online(v); c=v.data?'('+sobrenomeCit(v.jur)+(v.unicesusc?'. '+siglaTrib(v.tribunal,v.jur):'')+', '+v.data.slice(0,4)+')':'';
   } else if(tipo==='online'){
     const [t,s]=tit(v.titulo,v.subtitulo); if(!t)return ['',''];
     h=esc(autores(v.autores));h=h?fim(h)+' ':'';
-    h+='<strong>'+esc(t)+'</strong>'+(s?': '+esc(s):'')+'.';
+    h+=entrada(t,h,true)+(s?': '+esc(s):'')+'.';
     if(v.local||v.data)h+=' '+[esc((v.local||'').trim()),esc((v.data||'').trim())].filter(Boolean).join(', ')+'.';
-    h+=online(v); const ano=((v.data||'').match(/\d{4}/)||[''])[0]; c=cit(v.autores,ano);
+    h+=online(v); const ano=((v.data||'').match(/\d{4}/)||[''])[0]; c=cit(v.autores,ano,v.titulo);
   }
-  return [h.replace(/\s+/g,' ').replace(/\.\./g,'.').trim(),c];
+  return [h.replace(/\s+/g,' ').replace(/(^|[^.])\.\.(?!\.)/g,'$1.').replace(/\.{4,}/g,'...').trim(),c];
 }
 function render(){
   const r=$('ref');
@@ -283,7 +301,7 @@ function render(){
     return;}
   const [h,c]=monta();
   if(h){r.innerHTML=h;r.classList.remove('vazio');}else{r.textContent='Preencha os campos obrigatórios (autor ou responsável e título).';r.classList.add('vazio');}
-  $('cit').innerHTML=c?'<b>Chamada no texto (NBR 10520:2023)</b><code>'+esc(c)+'</code>, ou com página: <code>'+esc(c.replace(/\)$/,', p. 00)'))+'</code>':'';
+  $('cit').innerHTML=c?'<b>Chamada no texto ('+(tipo==='juris'&&vals.unicesusc?'Manual do Unicesusc':'NBR 10520:2023')+')</b><code>'+esc(c)+'</code>, ou com página: <code>'+esc(c.replace(/\)$/,', p. 00)'))+'</code>':'';
   $('ok').textContent='';
 }
 function form(){
@@ -319,7 +337,7 @@ function chave(h){return new DOMParser().parseFromString(h,'text/html').body.tex
 function lista(){
   L.sort((a,b)=>chave(a).localeCompare(chave(b),'pt-BR'));
   const ol=$('lista');ol.innerHTML=L.length?'':'<li class="vazio">Nenhuma referência adicionada.</li>';
-  L.forEach((h,i)=>{const li=document.createElement('li');li.innerHTML='<span>'+h+'</span>';const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Remover');b.textContent='×';b.addEventListener('click',()=>{L.splice(i,1);salva();lista();});li.appendChild(b);ol.appendChild(li);});
+  L.forEach((h,i)=>{const li=document.createElement('li');li.innerHTML='<span>'+h+'</span>';const b=document.createElement('button');b.type='button';{const r=new DOMParser().parseFromString(h,'text/html').body.textContent;b.setAttribute('aria-label','Remover da lista: '+(r.length>80?r.slice(0,80)+'…':r));}b.textContent='×';b.addEventListener('click',()=>{L.splice(i,1);salva();lista();});li.appendChild(b);ol.appendChild(li);});
 }
 $('adicionar').addEventListener('click',()=>{const [h]=monta();if(!h)return;if(!L.includes(h)){L.push(h);salva();lista();}$('ok').textContent='Adicionada à lista.';});
 $('copiar-lista').addEventListener('click',()=>{if(!L.length)return;copiar(L.map(h=>'<p>'+h+'</p>').join('')).then(()=>$('ok').textContent='Lista copiada, em ordem alfabética.').catch(()=>{});});
