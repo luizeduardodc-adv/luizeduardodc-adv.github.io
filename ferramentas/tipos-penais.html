@@ -289,11 +289,13 @@ fetch('../data/tipos-penais/dados.json').then(r=>r.json()).then(D=>{
 const C = D.cols.reduce((a,c,i)=>(a[c]=i,a),{});
 const ALL = D.rows, R = ALL.filter(r=>r[C.cat]==='v'), CE = ALL.filter(r=>r[C.cat]==='ce');
 const fmt = n => n.toLocaleString('pt-BR');
+// a base grava "§ 1"; a página mostra "§ 1º" (do primeiro ao nono)
+ALL.forEach(r=>[C.dispositivo,C.rubrica].forEach(i=>{r[i]=String(r[i]??'').replace(/§ ([1-9])(?!\d)/g,'§ $1º')}));
 // a coluna e a busca por rubrica só aparecem quando a base traz rubricas
 const TEM_RUB = ALL.some(r=>r[C.rubrica]);
 if(TEM_RUB){document.getElementById('q').placeholder='Ex.: 2.848, art. 155, estelionato, Lei 9.605';document.getElementById('q-rub').textContent=' e, onde houver, rubrica';}
 else document.querySelectorAll('.col-rub').forEach(e=>e.remove());
-const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036fºª°]/g,'').toLowerCase();
 const TXT=new Map(ALL.map(r=>[r,' '+norm([C.lei,C.nome_diploma,C.dispositivo,C.rubrica,C.denominacao,C.nota].map(i=>r[i]).join(' '))]));
 const TEM_TAC = R.some(r=>r[C.tacita]);
 const state = {cpm:true, tac:true, q:'', comp:'', flag:'', shown:60};
