@@ -1,18 +1,18 @@
 {
- "gerado_em": "2026-12-28 17:05",
+ "gerado_em": "2026-12-29 14:18",
  "periodo": {
-  "inicio": "2026-12-21",
-  "fim": "2026-12-27"
+  "inicio": "2026-12-22",
+  "fim": "2026-12-28"
  },
- "total": 47,
+ "total": 48,
  "por_casa": {
-  "Câmara": 46,
+  "Câmara": 47,
   "Senado": 1
  },
  "por_tipo": {
-  "PL": 47
+  "PL": 48
  },
- "apresentadas_na_semana": 46,
+ "apresentadas_na_semana": 18,
  "natureza": {
   "Execução penal": 4,
   "Aumenta pena": 10,
@@ -32,7 +32,7 @@
  },
  "partidos": {
   "PODEMOS": 2,
-  "REPUBLICANOS": 38,
+  "REPUBLICANOS": 39,
   "UNIÃO": 1,
   "PSB": 1,
   "NOVO": 1,
@@ -82,6 +82,25 @@
    "diplomas": [
     "Código Penal"
    ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6517,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para proibir expressamente o descarte de aves recém-nascidas mediante maceração, trituração ou outros métodos mutilantes na avicultura comercial.",
+   "apresentacao": "2026-12-21",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLICANOS",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667810",
+   "natureza": [],
+   "diplomas": []
   },
   {
    "casa": "Câmara",
