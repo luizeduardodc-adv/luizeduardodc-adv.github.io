@@ -580,6 +580,8 @@ rows.innerHTML=h;
 // ficha
 const fi=document.getElementById('ficha-c'), painel=document.getElementById('ficha'), fecha=document.getElementById('fecha');
 function pill(ok,label,txt){const c=ok===true?'ok':ok===false?'no':'ca';const w=ok===true?'cabe':ok===false?'não cabe':'depende';return `<div class="pill ${c}"><i>${w}</i><span><strong>${label}</strong>. ${txt}</span></div>`;}
+// notas próprias de dispositivos (chave: campo a do array D)
+const NOTA_ART={"215-A, caput":"Praticada contra mulher, a importunação sexual atrai a vedação do art. 28-A, § 2º, IV, do CPP, segundo as duas Turmas criminais do STJ (AgRg no HC n. 1.136.199/RS)."};
 function show(i){
   const d=D[i];
   document.querySelectorAll('.row.sel').forEach(r=>r.classList.remove('sel'));
@@ -598,6 +600,7 @@ function show(i){
    ${pill(an,'Acordo de não persecução penal',d.mn>=48?'Pena mínima de 4 anos ou mais.':d.v==='s'?'Pena mínima abaixo de 4 anos, mas há violência ou grave ameaça.':d.v==='c'?'Pena mínima abaixo de 4 anos; depende do modo de execução.':'Pena mínima abaixo de 4 anos, sem violência ou grave ameaça.')}
   </div>
   ${(d.rv||'').includes('v')&&d.mn<48?'<p class="nota">O resultado do ANPP depende da marcação de violência ou grave ameaça, que está em revisão neste dispositivo.</p>':''}
+  ${NOTA_ART[d.a]?`<p class="nota">${NOTA_ART[d.a]}</p>`:''}
   <p class="nota">A análise considera só a pena em abstrato do preceito. Causas de aumento e diminuição, concurso de crimes e as vedações do art. 28-A, § 2º, do Código de Processo Penal podem mudar o resultado.</p>`;
 }
 // em tela estreita, a ficha abre num painel inferior e devolve o foco à linha de origem ao fechar
