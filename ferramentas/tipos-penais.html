@@ -144,7 +144,7 @@
 </style>
 <div class="tp">
   <header class="tp-hero">
-    <div class="sob">Levantamento dos tipos penais da legislação federal · versão de 29/12/2026 <span class="rev">em revisão</span></div>
+    <div class="sob">Levantamento dos tipos penais da legislação federal · versão de 30/12/2026 <span class="rev">em revisão</span></div>
     <h1>Quantos tipos penais estão em vigor no Brasil</h1>
     <p class="tp-lede">Varredura de toda a legislação federal com força de lei, de 1891 a 2026. Conta-se cada tipo penal em sentido estrito: conduta descrita e pena criminal cominada (reclusão, detenção, prisão simples ou multa penal). A unidade segue o SISPENAS (FGV, 2009), com as figuras qualificadas, as privilegiadas e as combinadas com causa de aumento ou de diminuição de fração definida.</p>
     <div class="hero-grid">
@@ -159,7 +159,7 @@
       </div>
       <div style="display:grid;gap:8px;min-width:0">
         <div class="matrix" id="matrix" aria-label="Os quatro recortes"></div>
-        <p class="obs">Todas as suspeitas de revogação tácita receberam parecer. Núcleo firme, sem suspeita de revogação, sem decisão de triagem em revisão e com a pena lida: <b class="num" id="firme"></b> unidades (<span class="num" id="firme-sem"></span> sem o CPM).</p>
+        <p class="obs">Todas as suspeitas de revogação tácita receberam parecer. Núcleo firme, sem suspeita de revogação, sem decisão pendente de revisão e com a pena lida ou reconhecida como variável: <b class="num" id="firme"></b> unidades (<span class="num" id="firme-sem"></span> sem o CPM).</p>
       </div>
     </div>
     <div class="tp-facts" id="facts"></div>
@@ -179,14 +179,14 @@
   <section aria-labelledby="h-comp">
     <div class="sec-head"><div class="sob">Composição</div><h2 id="h-comp">Tipos simples e tipos combinados</h2>
     <p class="obs">Tipo simples: pena dada pela lei, inclusive a herdada por remissão ("nas mesmas penas incorre", "penas do art. 171 do Código Penal"). Tipo misto: tipo simples combinado com causa de aumento ou de diminuição de fração definida, com a margem calculada pela regra do SISPENAS.</p></div>
-    <div class="legend"><span><i style="background:var(--s-simples)"></i>Simples</span><span><i style="background:var(--s-misto)"></i>Mistos</span><span><i style="background:var(--s-outro)"></i>Perdão judicial e excludentes</span></div>
+    <div class="legend"><span><i style="background:var(--s-simples)"></i>Simples</span><span><i style="background:var(--s-misto)"></i>Mistos</span><span><i style="background:var(--s-outro)"></i>Perdão judicial</span></div>
     <div class="chart" id="ch-comp"></div>
   </section>
 
   <section aria-labelledby="h-dip">
     <div class="sec-head"><div class="sob">Onde estão</div><h2 id="h-dip">As normas que mais concentram tipos</h2>
     <p class="obs" id="dip-note"></p></div>
-    <div class="legend"><span><i style="background:var(--s-simples)"></i>Simples</span><span><i style="background:var(--s-misto)"></i>Mistos</span><span><i style="background:var(--s-outro)"></i>Perdão judicial e excludentes</span></div>
+    <div class="legend"><span><i style="background:var(--s-simples)"></i>Simples</span><span><i style="background:var(--s-misto)"></i>Mistos</span><span><i style="background:var(--s-outro)"></i>Perdão judicial</span></div>
     <div class="chart" id="ch-dip"></div>
   </section>
 
@@ -234,7 +234,7 @@
     </div>
     <p class="obs">Uma unidade pode estar excluída por mais de um motivo; por isso os motivos não somam o total excluído.</p>
     <div class="sec-head" style="margin-top:12px"><h2 style="font-size:21px">Por que unidades saíram na triagem estrita</h2>
-    <p class="obs">Dispositivos que a varredura capturou pela palavra "pena", mas que não cominam pena criminal a uma conduta, e combinações de tipo e causa que o texto da lei não autoriza. A classificação caso a caso está em revisão.</p></div>
+    <p class="obs">Dispositivos que a varredura capturou pela palavra "pena", mas que não cominam pena criminal a uma conduta, e combinações de tipo e causa que o texto da lei não autoriza. A classificação caso a caso das exclusões está em revisão.</p></div>
     <div class="chart" id="ch-tri"></div>
   </section>
 
@@ -243,7 +243,7 @@
     <p class="obs">A tabela segue os dois recortes do topo e inclui, marcadas, as unidades contadas à parte. Busca por lei, dispositivo ou nota<span id="q-rub"></span>. O nome de cada norma, na primeira coluna, é um link para o texto da lei na fonte usada na contagem: o texto compilado do Planalto ou, quando ele falta, o texto do Senado.</p></div>
     <div class="tools">
       <input type="search" id="q" placeholder="Ex.: 2.848, art. 155, Lei 9.605" aria-label="Buscar">
-      <select id="f-comp" aria-label="Composição"><option value="">Toda composição</option><option value="simples">Simples</option><option value="misto">Mistos</option><option value="perdão">Perdão judicial e excludentes</option></select>
+      <select id="f-comp" aria-label="Composição"><option value="">Toda composição</option><option value="simples">Simples</option><option value="misto">Mistos</option><option value="perdão">Perdão judicial</option></select>
       <select id="f-flag" aria-label="Situação"><option value="">Toda situação</option><option value="firme">Só o núcleo firme</option><option value="revisao">Só em revisão ou com pena não lida</option><option value="tacita">Só suspeitas de revogação tácita</option><option value="ce">Só complemento extinto</option></select>
       <span class="obs" id="count" role="status"></span>
     </div>
@@ -259,7 +259,7 @@
       <li><b>Candidatos.</b> Preceito secundário ("Pena –", "Pena:", espécie e faixa de pena) e remissões ("incorre nas mesmas penas").</li>
       <li><b>Unidade (SISPENAS).</b> Incisos e alíneas que descrevem condutas distintas sob a mesma pena formam unidades próprias; listas de circunstâncias, modos, finalidades ou objetos de uma só conduta, não. Causas de aumento e de diminuição de fração definida combinam-se com os tipos do escopo que declaram (artigo, seção, capítulo, título ou artigos citados, inclusive por remissão, como o art. 285 do Código Penal ao art. 258); a causa específica do artigo combina-se ainda com uma causa de outro artigo, em cascata (concurso de causas).</li>
       <li><b>Rubricas (28/12/2026).</b> No Código Penal, os nomes foram conferidos no texto compilado do Planalto. Quando a lei não traz rubrica própria, a tabela mostra uma denominação descritiva, assim identificada; seis delas ainda estão em revisão. Nas demais leis, a rubrica aparece só quando a extração automática a encontrou, sem conferência individual, e muitas unidades seguem sem nome.</li>
-      <li><b>Triagem estrita (01/11/2026).</b> Fica o dispositivo com conduta e pena criminal. Saem a sanção administrativa, disciplinar, civil ou fiscal, o perdimento, a regra de aplicação da pena ou processual, a causa de aumento sem pena própria e a simples remissão. A remissão à pena de outra norma herda a pena da unidade citada; "nas mesmas penas" herda a do tipo anterior. Os casos que as regras não resolveram receberam decisão individual, marcada em revisão.</li>
+      <li><b>Triagem estrita (01/11/2026).</b> Fica o dispositivo com conduta e pena criminal. Saem a sanção administrativa, disciplinar, civil ou fiscal, o perdimento, a regra de aplicação da pena ou processual, a causa de aumento sem pena própria e a simples remissão. A remissão à pena de outra norma herda a pena da unidade citada; "nas mesmas penas" herda a do tipo anterior. Os casos que as regras não resolveram receberam decisão individual. As que mantêm unidades na contagem foram validadas por Luiz Eduardo em 30/12/2026, com uma exceção, ainda em revisão (Lei 492/1937, art. 35, parágrafo único). O aborto legal (art. 128 do Código Penal), que é excludente, e não tipo penal, saiu da contagem.</li>
       <li><b>Vigência.</b> Tachado e anotações do Planalto, declarações de revogação do Senado, cláusulas revogatórias das próprias leis, registro do AtlasPen, leis temporárias com prazo vencido e pareceres norma a norma sobre as suspeitas de revogação tácita. Norma penal em branco cujo complemento se extinguiu, ou cuja pena remete a dispositivo revogado, forma categoria própria, contada à parte.</li>
       <li><b>Pena.</b> Em dias (1 mês = 30 dias; 1 ano = 360). No Código Eleitoral e no CPM, a pena dada só pelo máximo recebe o mínimo genérico do próprio código (art. 284 do Código Eleitoral; art. 58 do CPM).</li>
       <li><b>Limitações.</b> Classificações dogmáticas automatizadas sujeitas à revisão de Luiz Eduardo; algumas penas por remissão variável (uso de documento falso, atos preparatórios de terrorismo, genocídio) sem faixa; hediondez e vedações específicas ainda não classificadas.</li>
@@ -352,7 +352,7 @@ function vbars(box,items,{unit='unidades'}={}){
 function partsOf(rows){return [
   {v:rows.filter(r=>r[C.comp]==='simples').length,color:COL.simples,name:'Simples'},
   {v:rows.filter(r=>r[C.comp]==='misto').length,color:COL.misto,name:'Mistos'},
-  {v:rows.filter(r=>r[C.comp]==='perdão').length,color:COL.perdao,name:'Perdão judicial e excludentes'}]}
+  {v:rows.filter(r=>r[C.comp]==='perdão').length,color:COL.perdao,name:'Perdão judicial'}]}
 
 function render(){
   const v=cur();
