@@ -17,6 +17,14 @@ CHAVE_RESERVA = "TXpyMllLSUJIOW84aDU4bldtY2M6ZnQxaTN0WkxRcENaanQzWU9aRGw2dw=="
 SAIDA = os.path.join(os.path.dirname(__file__), "..", "data", "datajud", "sc.json")
 ANO_INICIAL = 2020
 
+# Trava contra coleta incompleta: queda máxima aceita em relação à coleta anterior.
+# O índice do TJSC no DataJud tem 10 partições (campo _shards da resposta), e a falta de uma só
+# reduz as contagens em cerca de 10%. Nas coletas de 12/10 a 28/12/2026, a menor queda por falha
+# foi de 9,8%, e a maior queda entre coletas completas, de 0,03%. O limite fica entre as duas.
+QUEDA_MAXIMA = 0.05
+MESES_RECENTES = 3  # últimos meses da coleta anterior, ainda em consolidação na base: fora da comparação
+MINIMO_COMPARAVEL = 100  # contagem anterior menor que esta oscila demais em termos percentuais
+
 ACOES_PENAIS = [
     "Ação Penal - Procedimento Ordinário",
     "Ação Penal - Procedimento Sumário",
@@ -136,6 +144,58 @@ def comarca(nome):
     return m.group(1).strip() if m else None
 
 
+def contagens(dados):
+    """Contagens comparáveis entre coletas: {(período, indicador): número}."""
+    out = {}
+    for a, v in dados["anos"].items():
+        out[a, "total"] = v["total"]
+        for g, n in v["grupos"].items():
+            out[a, g] = n
+    for x in dados["meses"]:
+        for g in ("acoes", "inq", "tc"):
+            out[x["mes"], g] = x[g]
+    return out
+
+
+def quedas(anterior, nova):
+    """Quedas acima de QUEDA_MAXIMA nos anos e nos meses consolidados da coleta anterior.
+
+    Cada ano vem de uma consulta própria, e os meses, de outra: qualquer uma pode falhar sozinha.
+    """
+    antes, depois = contagens(anterior), contagens(nova)
+    recentes = {x["mes"] for x in anterior["meses"][-MESES_RECENTES:]}
+    # mês que saiu do início da janela de 36 meses não é queda; mês que sumiu do fim, sim
+    inicio = nova["meses"][0]["mes"] if nova["meses"] else ""
+    out = []
+    for (periodo, g), n in antes.items():
+        mensal = "-" in periodo
+        if n < MINIMO_COMPARAVEL or (mensal and (periodo in recentes or periodo < inicio)):
+            continue
+        atual = depois.get((periodo, g), 0)
+        if (n - atual) / n > QUEDA_MAXIMA:
+            out.append((periodo, g, n, atual))
+    return out
+
+
+def conferir(nova):
+    """Encerra com erro, sem gravar, se a coleta nova parecer incompleta."""
+    if not os.path.exists(SAIDA):
+        return
+    with open(SAIDA, encoding="utf-8") as f:
+        anterior = json.load(f)
+    lista = quedas(anterior, nova)
+    if not lista:
+        return
+    print(f"Quedas acima de {QUEDA_MAXIMA:.0%} em relação à coleta de {anterior['gerado_em']}:", file=sys.stderr)
+    for periodo, g, n, atual in lista:
+        print(f"  {periodo} {g}: {n} -> {atual} (-{(n - atual) / n:.1%})", file=sys.stderr)
+    if "--aceitar-queda" in sys.argv[1:]:
+        print("Queda aceita por --aceitar-queda.", file=sys.stderr)
+        return
+    raise SystemExit("Coleta recusada: provável resposta incompleta do DataJud. Dados anteriores mantidos. "
+                     "Se a queda for real, rodar com --aceitar-queda.")
+
+
 def main():
     k = chave()
     anos = list(range(ANO_INICIAL, date.today().year + 1))
@@ -170,6 +230,7 @@ def main():
         "anos": {str(a): res[a] for a in anos},
         "meses": serie,
     }
+    conferir(dados)
     os.makedirs(os.path.dirname(SAIDA), exist_ok=True)
     with open(SAIDA, "w", encoding="utf-8") as f:
         json.dump(dados, f, ensure_ascii=False, separators=(",", ":"))
