@@ -1,43 +1,37 @@
 {
- "gerado_em": "2026-12-30 14:03",
+ "gerado_em": "2026-12-31 14:15",
  "periodo": {
-  "inicio": "2026-12-23",
-  "fim": "2026-12-29"
+  "inicio": "2026-12-24",
+  "fim": "2026-12-30"
  },
- "total": 27,
+ "total": 16,
  "por_casa": {
-  "Câmara": 26,
-  "Senado": 1
+  "Câmara": 16
  },
  "por_tipo": {
-  "PL": 27
+  "PL": 16
  },
  "apresentadas_na_semana": 0,
  "natureza": {
-  "Processo penal": 4,
-  "Cria ou altera tipo penal": 8,
-  "Aumenta pena": 5,
-  "Execução penal": 2
+  "Cria ou altera tipo penal": 3,
+  "Processo penal": 2,
+  "Execução penal": 2,
+  "Aumenta pena": 2
  },
  "diplomas": {
   "Lei de Drogas": 1,
-  "Código de Processo Penal": 4,
-  "Código Penal": 8,
-  "Lei de Execução Penal": 3,
-  "Maria da Penha": 1,
-  "Juizados Especiais (Lei 9.099)": 1,
+  "Código Penal": 2,
+  "Código de Processo Penal": 2,
+  "Lei de Execução Penal": 2,
+  "Maria da Penha": 2,
   "ECA (crimes)": 1,
   "Organizações criminosas": 1
  },
  "partidos": {
-  "PODEMOS": 2,
-  "REPUBLICANOS": 18,
-  "UNIÃO": 1,
-  "PSB": 1,
-  "NOVO": 1,
+  "PODEMOS": 1,
+  "REPUBLICANOS": 12,
   "PT": 1,
-  "REDE": 2,
-  "PSD": 1
+  "REDE": 2
  },
  "itens": [
   {
@@ -79,270 +73,6 @@
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667810",
    "natureza": [],
    "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6680,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 (Código de Processo Penal), para instituir a Auditoria Especial obrigatória em inquéritos policiais ou investigações que apurem intervenção de agente de segurança pública com resultado morte.",
-   "apresentacao": "2026-12-21",
-   "aut": [
-    [
-     "Amom Mandel",
-     "REPUBLICANOS",
-     "AM"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667993",
-   "natureza": [
-    "Processo penal"
-   ],
-   "diplomas": [
-    "Código de Processo Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6688,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para tipificar o crime de veiculação de propaganda fraudulenta que simule atos da Justiça Eleitoral ou induza o eleitor a erro sobre a forma e o local de votação.",
-   "apresentacao": "2026-12-21",
-   "aut": [
-    [
-     "Amom Mandel",
-     "REPUBLICANOS",
-     "AM"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668001",
-   "natureza": [
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6706,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para estabelecer agravante nos crimes praticados mediante aproveitamento consciente de condição concreta relacionada à deficiência da vítima.",
-   "apresentacao": "2026-12-21",
-   "aut": [
-    [
-     "Amom Mandel",
-     "REPUBLICANOS",
-     "AM"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668020",
-   "natureza": [],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6775,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 3.689, de 3 de outubro de 1941 – Código de Processo Penal, e a Lei nº 13.105, de 16 de março de 2015 – Código de Processo Civil, para afastar a presunção de retaliação judicial, abuso do direito de ação ou litigância de má-fé em razão da comunicação de possível prática de denunciação caluniosa.",
-   "apresentacao": "2026-12-21",
-   "aut": [
-    [
-     "Amom Mandel",
-     "REPUBLICANOS",
-     "AM"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668092",
-   "natureza": [
-    "Processo penal"
-   ],
-   "diplomas": [
-    "Código de Processo Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6778,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 9.605, de 12 de fevereiro de 1998, para qualificar o crime de incêndio florestal e aumentar a pena quando o incêndio intencional provocar poluição atmosférica severa.",
-   "apresentacao": "2026-12-21",
-   "aut": [
-    [
-     "Amom Mandel",
-     "REPUBLICANOS",
-     "AM"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668096",
-   "natureza": [
-    "Aumenta pena"
-   ],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6792,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940, a Lei nº 7.210, de 11 de julho de 1984, e a Lei nº 11.340, de 7 de agosto de 2006, para restringir a suspensão condicional da pena nos crimes dolosos praticados com violência física, sexual ou psicológica ou grave ameaça contra a mulher e estabelecer salvaguardas na hipótese excepcional de sua concessão por razões graves de saúde.",
-   "apresentacao": "2026-12-21",
-   "aut": [
-    [
-     "Amom Mandel",
-     "REPUBLICANOS",
-     "AM"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668110",
-   "natureza": [],
-   "diplomas": [
-    "Código Penal",
-    "Lei de Execução Penal",
-    "Maria da Penha"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6813,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para majorar as penas da invasão de dispositivo informático, da fraude eletrônica e da cessão de conta laranja, e estabelecer causa de aumento de pena pelo emprego fraudulento de conteúdo sintético.",
-   "apresentacao": "2026-12-21",
-   "aut": [
-    [
-     "Silvye Alves",
-     "UNIÃO",
-     "GO"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668182",
-   "natureza": [
-    "Aumenta pena"
-   ],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6822,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 4.737, de 15 de julho de 1965 – Código Eleitoral, e a Lei nº 9.504, de 30 de setembro de 1997 – “Lei das Eleições”, para prevenir e reprimir a manipulação artificial da distribuição de conteúdo político-eleitoral em aplicações de internet, estabelecer deveres de transparência e de preservação de registros aos provedores de aplicação e tipificar o crime de manipulação artificial da distribuição de conteúdo eleitoral.",
-   "apresentacao": "2026-12-22",
-   "aut": [
-    [
-     "Marcelo Crivella",
-     "REPUBLICANOS",
-     "RJ"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668209",
-   "natureza": [
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6823,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 9.656, de 3 de junho de 1998, para assegurar a autonomia técnica dos profissionais de saúde e vedar a interferência econômica indevida nas decisões clínicas; altera a Lei nº 9.961, de 28 de janeiro de 2000, para dispor sobre a proteção da autonomia técnica dos profissionais de saúde; e acrescenta o art. 282-A ao Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar o crime de interferência ilícita na autonomia técnica do profissional de saúde.",
-   "apresentacao": "2026-12-22",
-   "aut": [
-    [
-     "Marcelo Crivella",
-     "REPUBLICANOS",
-     "RJ"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668210",
-   "natureza": [
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": [
-    "Código Penal"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6825,
-   "ano": 2026,
-   "ementa": "Institui pensão especial ao avô ou à avó que detiver a guarda ou a tutela de neto órfão ou neta órfã em razão do crime de feminicídio e altera a Lei nº 14.717, de 31 de outubro de 2023, para atualizar a remissão ao tipo penal do feminicídio e prever o ressarcimento, pelo autor do crime, dos valores pagos a título de pensão especial.",
-   "apresentacao": "2026-12-22",
-   "aut": [
-    [
-     "Renata Abreu",
-     "PODEMOS",
-     "SP"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668217",
-   "natureza": [],
-   "diplomas": []
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6832,
-   "ano": 2026,
-   "ementa": "Dispõe sobre a prevenção de ataques de cães contra pessoas e animais de criação ou de companhia nas áreas urbanas e rurais, estabelece normas de guarda responsável, responsabilização civil e administrativa e manejo populacional ético de cães errantes e altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e a Lei nº 9.099, de 26 de setembro de 1995.",
-   "apresentacao": "2026-12-22",
-   "aut": [
-    [
-     "Eriberto Medeiros",
-     "PSB",
-     "PE"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668234",
-   "natureza": [],
-   "diplomas": [
-    "Código Penal",
-    "Juizados Especiais (Lei 9.099)"
-   ]
-  },
-  {
-   "casa": "Câmara",
-   "sigla": "PL",
-   "numero": 6841,
-   "ano": 2026,
-   "ementa": "Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para tipificar a invasão coletiva de estabelecimento comercial ou empresarial com o fim de impor exigências indevidas e para aumentar a pena da extorsão praticada nessas circunstâncias.",
-   "apresentacao": "2026-12-22",
-   "aut": [
-    [
-     "Gilson Marques",
-     "NOVO",
-     "SC"
-    ]
-   ],
-   "situacao": "",
-   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668248",
-   "natureza": [
-    "Aumenta pena",
-    "Cria ou altera tipo penal"
-   ],
-   "diplomas": [
-    "Código Penal"
-   ]
   },
   {
    "casa": "Câmara",
@@ -479,6 +209,27 @@
   {
    "casa": "Câmara",
    "sigla": "PL",
+   "numero": 6884,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para dispor sobre as obrigações de indisponibilização de conteúdo por provedores de aplicações de internet e estabelecer salvaguardas contra a violência baseada em tecnologias de informação e inteligência artificial.",
+   "apresentacao": "2026-12-22",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLICANOS",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668492",
+   "natureza": [],
+   "diplomas": [
+    "Maria da Penha"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
    "numero": 6891,
    "ano": 2026,
    "ementa": "Altera a Lei nº 8.069, de 13 de julho de 1990 (Estatuto da Criança e do Adolescente), para instituir deveres de cooperação de provedores de aplicações de internet com as autoridades públicas no combate a crimes cibernéticos contra crianças e adolescentes.",
@@ -542,6 +293,27 @@
    ],
    "diplomas": [
     "Código Penal"
+   ]
+  },
+  {
+   "casa": "Câmara",
+   "sigla": "PL",
+   "numero": 6922,
+   "ano": 2026,
+   "ementa": "Altera a Lei nº 11.340, de 7 de agosto de 2006, para aperfeiçoar os procedimentos de atendimento, apuração e preservação de provas nos casos de violência doméstica e familiar contra a mulher, proteger a comunicação de boa-fé de fatos de violência e estabelecer salvaguardas contra a presunção indevida de má-fé da ofendida.",
+   "apresentacao": "2026-12-22",
+   "aut": [
+    [
+     "Amom Mandel",
+     "REPUBLICANOS",
+     "AM"
+    ]
+   ],
+   "situacao": "",
+   "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668532",
+   "natureza": [],
+   "diplomas": [
+    "Maria da Penha"
    ]
   },
   {
@@ -658,27 +430,6 @@
    "situacao": "",
    "tramitacao": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2668550",
    "natureza": [],
-   "diplomas": []
-  },
-  {
-   "casa": "Senado",
-   "sigla": "PL",
-   "numero": 6839,
-   "ano": 2026,
-   "ementa": "Altera a Lei nº 9.096, de 19 de setembro de 1995 (Lei dos Partidos Políticos), para dispor sobre a prevenção e o enfrentamento da violência política de gênero e de raça no âmbito intrapartidário, e a Lei nº 15.409, de 20 de maio de 2026, para incluir os condenados por violência política contra a mulher no Cadastro Nacional de Pessoas Condenadas por Violência contra a Mulher (CNVM), e a Lei nº 4.737, de 15 de julho de 1965, para incluir dirigentes e pré-candidatas na tipificação do crime de violência política contra a mulher.",
-   "apresentacao": "2026-12-22",
-   "aut": [
-    [
-     "Eliziane Gama",
-     "PSD",
-     "MA"
-    ]
-   ],
-   "situacao": "Aguardando despacho",
-   "tramitacao": "https://www25.senado.leg.br/web/atividade/materias/-/materia/177240",
-   "natureza": [
-    "Cria ou altera tipo penal"
-   ],
    "diplomas": []
   }
  ]
