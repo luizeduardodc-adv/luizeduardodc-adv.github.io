@@ -8,7 +8,7 @@ ou palavras-chave na ementa) e grava data/monitor/camara.json para a página do 
 Fonte: https://dadosabertos.camara.leg.br (arquivos atualizados diariamente).
 Uso: python3 scripts/monitor_camara.py   (variável ANOS opcional, ex.: ANOS=2025,2026)
 """
-import io, json, os, re, sys, time, urllib.request, csv
+import io, json, os, re, sys, time, urllib.error, urllib.request, csv
 from datetime import datetime, timezone, timedelta
 
 BASE = "https://dadosabertos.camara.leg.br/arquivos"
@@ -21,21 +21,54 @@ ANOS = [int(a) for a in os.environ.get("ANOS", ",".join(str(y) for y in range(in
 SAIDA = os.path.join(os.path.dirname(__file__), "..", "data", "monitor", "camara.json")
 
 
+class ArquivoInexistente(RuntimeError):
+    """O servidor respondeu 404 em todas as tentativas."""
+
+
 def baixar(url, tentativas=4):
+    inexistente = True
     for i in range(tentativas):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "monitor-penal (site academico)", "Accept": "*/*"})
             with urllib.request.urlopen(req, timeout=300) as r:
                 return r.read()
         except Exception as e:  # noqa: BLE001
+            inexistente = inexistente and isinstance(e, urllib.error.HTTPError) and e.code == 404
             print(f"  falha ({i+1}/{tentativas}) em {url}: {e}", file=sys.stderr)
             time.sleep(5 * (i + 1))
+    if inexistente:
+        raise ArquivoInexistente(f"arquivo inexistente (404): {url}")
     raise RuntimeError(f"não foi possível baixar {url}")
 
 
 def ler_csv(url):
     bruto = baixar(url).decode("utf-8-sig", errors="replace")
     return list(csv.DictReader(io.StringIO(bruto), delimiter=";"))
+
+
+def itens_publicados(ano):
+    """Proposições do ano já gravadas na última coleta."""
+    try:
+        with open(SAIDA, encoding="utf-8") as f:
+            return [x for x in json.load(f)["itens"] if x["ano"] == ano]
+    except FileNotFoundError:
+        return []
+
+
+def ler_csv_do_ano(url, ano, ja_publicado):
+    """Na virada do ano, a Câmara demora a criar os arquivos do ano novo.
+
+    O 404 só é aceito no ano corrente e enquanto nada do arquivo tiver sido publicado.
+    Nos demais casos a coleta para, para que dados incompletos não sejam publicados.
+    Devolve None se o arquivo ainda não existe.
+    """
+    try:
+        return ler_csv(url)
+    except ArquivoInexistente:
+        if ano != HOJE.year or ja_publicado:
+            raise
+        print(f"  aviso: arquivo de {ano} ainda não existe na Câmara ({url})")
+        return None
 
 
 def g(d, *chaves):
@@ -85,12 +118,15 @@ def main():
     itens, analisadas = {}, 0
     for ano in ANOS:
         print(f"Ano {ano}: baixando proposições…")
-        props = ler_csv(f"{BASE}/proposicoes/csv/proposicoes-{ano}.csv")
+        publicados = itens_publicados(ano)
+        props = ler_csv_do_ano(f"{BASE}/proposicoes/csv/proposicoes-{ano}.csv", ano, bool(publicados))
+        if props is None:
+            continue
         print(f"  {len(props)} proposições no arquivo")
         if props:
             print("  colunas:", ", ".join(list(props[0].keys())[:40]))
         print(f"Ano {ano}: baixando temas…")
-        temas = ler_csv(f"{BASE}/proposicoesTemas/csv/proposicoesTemas-{ano}.csv")
+        temas = ler_csv_do_ano(f"{BASE}/proposicoesTemas/csv/proposicoesTemas-{ano}.csv", ano, any(x["temas"] for x in publicados)) or []
         tema_penal = {}
         for t in temas:
             uri = g(t, "uriProposicao")
