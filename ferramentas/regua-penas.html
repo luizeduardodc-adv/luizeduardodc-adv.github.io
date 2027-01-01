@@ -96,8 +96,8 @@ aside.ficha{position:sticky;top:calc(var(--hdr,0px) + 16px);max-height:calc(100v
 .sw{display:inline-block;width:22px;height:8px;border-radius:4px;background:var(--accent)}
 .sw.c{background:transparent;border:2px solid var(--accent);height:10px}
 .sw.t{width:0;height:14px;border-left:1px dashed var(--mark);border-radius:0}
-footer{margin-top:32px;font-size:12.5px;color:var(--muted);max-width:75ch}
-footer p{margin:0 0 8px}
+.notas{margin-top:32px;font-size:12.5px;color:var(--muted);max-width:75ch}
+.notas p{margin:0 0 8px}
 @media (prefers-reduced-motion:no-preference){.bar{transition:opacity .2s}}
 
 .site-header{background:var(--bg);border-bottom:1px solid var(--rule);position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
@@ -116,6 +116,10 @@ footer p{margin:0 0 8px}
 .site-header .brand small{margin-top:6px;line-height:1.3}
 @media (max-width:760px){.site-header{position:static}.site-header .brand small{display:none}.site-header .brand{font-size:20px}.site-header .nav{flex-wrap:nowrap;overflow-x:auto}.site-header .nav a{white-space:nowrap}}
 .rev{display:inline-block;vertical-align:middle;font:500 10.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;color:#7A4F0C;border:1px solid #9A6510;border-radius:999px;padding:1px 7px;margin-left:6px;white-space:nowrap}
+/* Rodapé padrão do site (cópia das regras de site.css) */
+.site-footer{border-top:1px solid var(--rule);background:var(--bg)}
+.site-footer .in{max-width:1080px;margin:0 auto;padding:24px 16px 32px;font-size:13.5px;line-height:1.6;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.site-footer p{margin:0}
 </style>
 </head>
 <body>
@@ -172,12 +176,15 @@ body{margin:0}
   <aside class="ficha" id="ficha" aria-label="Ficha do crime selecionado"><button class="fechar" id="fecha" type="button" aria-label="Fechar a ficha">×</button><div id="ficha-c" aria-live="polite"></div></aside>
 </div>
 
-<footer>
+<section class="notas" aria-label="Nota de método">
   <p><strong>Penas conferidas em 03/10/2026</strong>, dispositivo por dispositivo, no <a href="https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm" rel="noopener" style="color:var(--accent)">texto compilado do Planalto</a>, já com as alterações das Leis 15.163/2025 e 15.397/2026. Em 13/10/2026, a régua passou a cobrir toda a Parte Especial (374 dispositivos, arts. 121 a 359-R), a partir da planilha de classificação dos tipos penais conferida no texto compilado em 04/10/2026; em 13/10/2026 confirmou-se no Planalto que nenhuma lei posterior alterou a Parte Especial. Em 29/11/2026 e em 20/12/2026, novas extrações do texto compilado confirmaram que a Parte Especial segue sem alteração; em 30/11/2026, uma conferência independente das classificações em revisão, feita contra esse texto, levou à correção de treze marcações de violência ou grave ameaça e de algumas denominações; em 27/12/2026, o autor concluiu a validação de todas as marcações e denominações. Critério da marcação: "sim" quando a violência ou a grave ameaça à pessoa é o único meio de execução previsto ou é inerente à conduta, incluída a redução da capacidade de resistência por outro meio, que a lei equipara à violência (arts. 146 e 157); "conforme o caso" quando o próprio artigo a prevê como meio alternativo, como causa de aumento ou com a ressalva da pena correspondente à violência, e no sequestro (arts. 148 e 159), que admite execução por fraude; "não" nos demais, inclusive nas formas qualificadas pelo resultado de tipo cuja conduta não a exige, porque o resultado não é meio de execução. Ficaram de fora o art. 146-A, caput (só multa), e o art. 304 (pena remetida a outro tipo). Nos dispositivos incluídos em 13/10/2026, a marcação de violência ou grave ameaça como elementar foi feita pela leitura do texto do tipo e validada pelo autor, assim como as denominações descritivas atribuídas pelo site a dispositivos sem rubrica própria; "conforme o caso" indica tipos em que a violência é uma das formas de execução. Em 08/10/2026, conferidos no mesmo texto, entraram os dispositivos criados pelas Leis 15.358/2026, 15.384/2026 e 15.517/2026 (arts. 121, § 2º-D; 121-B; 129, § 3º-A; 147-C; 148, § 3º; 155, §§ 9º e 10; 157, § 5º) e o art. 171-A. Ação penal revista em 08/10/2026: o estelionato passou a ser de ação pública incondicionada com a revogação do § 5º do art. 171 (Lei 15.397/2026, art. 3º). A ficha de cada crime indica a redação vigente, segundo as anotações do texto compilado; "redação original" significa que o dispositivo não traz anotação de alteração. Consulte sempre a lei. Majorantes e minorantes (como o § 2º do art. 157) não alteram a régua, que mostra só a pena cominada no preceito secundário.</p>
   <p>Critérios: Juizado Especial Criminal quando a pena máxima não supera 2 anos (art. 61 da Lei 9.099/1995); suspensão condicional do processo quando a pena mínima não supera 1 ano (art. 89 da Lei 9.099/1995); acordo de não persecução penal quando a pena mínima é inferior a 4 anos e o crime é cometido sem violência ou grave ameaça (art. 28-A do Código de Processo Penal), sem considerar as demais vedações do § 2º.</p>
-  <p>Luiz Eduardo Dias Cardoso · Direito Penal</p>
-</footer>
+</section>
 </div>
+<footer class="site-footer"><div class="in">
+  <p>Luiz Eduardo Dias Cardoso · Florianópolis/SC</p>
+  <p>Site de conteúdo acadêmico, sem oferta de serviços jurídicos.</p>
+</div></footer>
 
 <script>
 // m = meses. pr: R reclusão, D detenção. mu: multa "e" (cumulativa) | "ou" (alternativa) | "". v: violência ou grave ameaça como elementar: s (sim), n (não), c (conforme o caso)

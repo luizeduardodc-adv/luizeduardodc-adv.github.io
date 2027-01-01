@@ -108,10 +108,10 @@ details[open]::details-content{block-size:auto}
 .tip{position:fixed;pointer-events:none;background:var(--fg);color:var(--bg);font-size:12.5px;line-height:1.4;padding:8px 10px;border-radius:6px;max-width:260px;z-index:10;font-variant-numeric:tabular-nums;display:none}
 .acoes{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .acoes a,.acoes button{font:500 13px var(--body);border:1px solid var(--rule-ctrl);background:var(--surface);color:var(--accent);border-radius:999px;padding:5px 12px;cursor:pointer;text-decoration:none}
-footer{margin-top:32px;font-size:13px;color:var(--muted);max-width:78ch}
-footer h2{font-size:18px;color:var(--fg);margin-top:18px}
-footer p,footer li{margin:0 0 8px}
-footer a{color:var(--accent)}
+.notas{margin-top:32px;font-size:13px;color:var(--muted);max-width:78ch}
+.notas h2{font-size:18px;color:var(--fg);margin-top:18px}
+.notas p,.notas li{margin:0 0 8px}
+.notas a{color:var(--accent)}
 .cite{font-size:13px;background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:10px 14px}
 
 .site-header{background:var(--bg);border-bottom:1px solid var(--rule);position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
@@ -129,6 +129,10 @@ footer a{color:var(--accent)}
 .site-header .brand{line-height:1.25}
 .site-header .brand small{margin-top:6px;line-height:1.3}
 @media (max-width:760px){.site-header{position:static}.site-header .brand small{display:none}.site-header .brand{font-size:20px}.site-header .nav{flex-wrap:nowrap;overflow-x:auto}.site-header .nav a{white-space:nowrap}}
+/* Rodapé padrão do site (cópia das regras de site.css) */
+.site-footer{border-top:1px solid var(--rule);background:var(--bg)}
+.site-footer .in{max-width:1080px;margin:0 auto;padding:24px 16px 32px;font-size:13.5px;line-height:1.6;color:var(--muted);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.site-footer p{margin:0}
 </style>
 </head>
 <body>
@@ -186,15 +190,18 @@ footer a{color:var(--accent)}
   <div class="acoes"><a href="../data/datajud/sc.json" download>Baixar os dados (JSON)</a><button type="button" id="csv">Baixar classes por ano (CSV)</button></div>
 </section>
 
-<footer>
+<section class="notas" aria-label="Nota de método">
   <h2>Nota de método</h2>
   <p><strong>Fonte.</strong> <a href="https://datajud-wiki.cnj.jus.br/api-publica/" rel="noopener">API Pública do DataJud</a>, do Conselho Nacional de Justiça (Resolução CNJ 331/2020 e Portaria CNJ 160/2020), índice do TJSC. A API reúne os metadados de capa e os movimentos dos processos enviados pelo tribunal. Dados coletados em <span id="gerado"></span>; a base do CNJ chegava a <span id="base2"></span>. A coleta é refeita semanalmente por rotina automática.</p>
   <p><strong>Contagem.</strong> Processos por data de ajuizamento e classe processual da Tabela Processual Unificada. "Ações penais" reúne os procedimentos ordinário, sumário e sumaríssimo, a ação penal de competência do Júri, o procedimento especial da Lei de Drogas e os crimes contra a honra de competência do juiz singular. "Execuções penais" reúne a execução da pena, a execução de pena de multa e a execução de medidas alternativas. "Recursos e HC" reúne apelação criminal, habeas corpus, agravo de execução penal, recurso em sentido estrito e revisão criminal, julgados no segundo grau. Assuntos e comarcas referem-se só às ações penais; a comarca é lida no nome do órgão julgador, e órgãos sem comarca no nome (varas estaduais e regionais) aparecem à parte.</p>
   <p><strong>Limitações.</strong> (1) Classe atual e data de ajuizamento: denúncias oferecidas nos autos do inquérito entram com a data do inquérito, o que subestima as ações penais recentes; pelo mesmo motivo, os inquéritos de anos anteriores que já viraram ação penal deixam de ser contados como inquéritos, e os anos recentes concentram mais inquéritos. Esse efeito provavelmente explica boa parte da alta de inquéritos em 2025 e 2026. (2) Processos sigilosos ficam fora da base, o que afeta sobretudo violência doméstica e crimes sexuais. (3) A classificação e os assuntos são cadastrados pelos cartórios e podem conter erros; um processo pode ter mais de um assunto. (4) Mudanças de sistema ou de cadastro no tribunal também podem produzir saltos que não correspondem à realidade; variações de um ano para outro devem ser lidas com essas ressalvas. (5) Os números não equivalem às estatísticas oficiais do Justiça em Números, que usam outra metodologia. (6) A base do CNJ chega com atraso de um a dois meses; por isso, os meses encerrados menos de 60 dias antes da data-base aparecem como parciais na série mensal. Contagens por comarca não estão ajustadas pela população.</p>
   <p class="cite"><strong>Como citar.</strong> CARDOSO, Luiz Eduardo Dias. <em>Justiça Criminal em SC</em>: dados da API Pública do DataJud (CNJ). Florianópolis, <span id="ano-cit"></span>. Disponível em: https://luizeduardodc.com.br/ferramentas/justica-criminal-sc.html. Acesso em: dia mês ano.</p>
-  <p>Luiz Eduardo Dias Cardoso · Direito Penal e Processo Penal</p>
-</footer>
+</section>
 </div>
+<footer class="site-footer"><div class="in">
+  <p>Luiz Eduardo Dias Cardoso · Florianópolis/SC</p>
+  <p>Site de conteúdo acadêmico, sem oferta de serviços jurídicos.</p>
+</div></footer>
 <div class="tip" id="tip" role="tooltip"></div>
 <script>
 (function(){
